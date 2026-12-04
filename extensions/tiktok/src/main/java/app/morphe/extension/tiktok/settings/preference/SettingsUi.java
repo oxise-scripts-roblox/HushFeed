@@ -61,68 +61,45 @@ public final class SettingsUi {
      */
 
     /** TikTok's red: 5.71:1 on the black page and card, 5.12:1 on the dark surface, 4.66:1 lifted. */
-    public static final @ColorInt int ACCENT = Color.rgb(254, 44, 85);
-    public static final @ColorInt int DARK_BACKGROUND = Color.BLACK;
-    public static final @ColorInt int DARK_SURFACE = Color.rgb(17, 17, 21);
-    public static final @ColorInt int DARK_SURFACE_LIFTED = Color.rgb(27, 27, 33);
-    public static final @ColorInt int DARK_BORDER = Color.rgb(53, 53, 62);
-    public static final @ColorInt int DARK_DIVIDER = Color.rgb(41, 41, 48);
-    public static final @ColorInt int DARK_TEXT_PRIMARY = Color.rgb(245, 245, 247);
-    public static final @ColorInt int DARK_TEXT_SECONDARY = Color.rgb(168, 168, 179);
-    public static final @ColorInt int DARK_TEXT_DISABLED = Color.argb(255, 109, 109, 118);
-    public static final @ColorInt int DARK_ERROR = Color.rgb(255, 138, 147);
+        public static final @ColorInt int ACCENT = Color.rgb(113, 134, 117);
+    public static final @ColorInt int DARK_BACKGROUND = Color.rgb(41, 46, 43);
+    public static final @ColorInt int DARK_SURFACE = Color.rgb(52, 58, 54);
+    public static final @ColorInt int DARK_SURFACE_LIFTED = Color.rgb(61, 68, 63);
+    public static final @ColorInt int DARK_BORDER = Color.rgb(83, 94, 85);
+    public static final @ColorInt int DARK_DIVIDER = Color.rgb(65, 72, 66);
+    public static final @ColorInt int DARK_TEXT_PRIMARY = Color.rgb(240, 242, 239);
+    public static final @ColorInt int DARK_TEXT_SECONDARY = Color.rgb(190, 199, 190);
+    public static final @ColorInt int DARK_TEXT_DISABLED = Color.rgb(150, 160, 150);
+    public static final @ColorInt int DARK_ERROR = Color.rgb(255, 145, 145);
 
-    public static final @ColorInt int LIGHT_BACKGROUND = Color.rgb(245, 245, 248);
+    public static final @ColorInt int LIGHT_BACKGROUND = Color.rgb(239, 242, 239);
     public static final @ColorInt int LIGHT_SURFACE = Color.WHITE;
-    public static final @ColorInt int LIGHT_SURFACE_LIFTED = Color.argb(255, 250, 250, 250);
-    public static final @ColorInt int LIGHT_BORDER = Color.argb(255, 210, 210, 210);
-    public static final @ColorInt int LIGHT_DIVIDER = Color.argb(255, 224, 224, 224);
-    public static final @ColorInt int LIGHT_TEXT_PRIMARY = Color.rgb(22, 22, 28);
-    /**
-     * 10.24:1 on white and 9.43:1 on the light page. A greyed row's summary is this at 75%, which
-     * still reads at 4.91:1 on a white card; the old (87, 87, 98) came out at 3.86:1 there.
-     */
-    public static final @ColorInt int LIGHT_TEXT_SECONDARY = Color.rgb(64, 64, 74);
-    public static final @ColorInt int LIGHT_TEXT_DISABLED = Color.argb(255, 117, 117, 125);
+    public static final @ColorInt int LIGHT_SURFACE_LIFTED = Color.rgb(248, 250, 248);
+    public static final @ColorInt int LIGHT_BORDER = Color.rgb(190, 200, 191);
+    public static final @ColorInt int LIGHT_DIVIDER = Color.rgb(220, 226, 220);
+    public static final @ColorInt int LIGHT_TEXT_PRIMARY = Color.rgb(35, 43, 37);
+    public static final @ColorInt int LIGHT_TEXT_SECONDARY = Color.rgb(75, 88, 77);
+    public static final @ColorInt int LIGHT_TEXT_DISABLED = Color.rgb(105, 118, 106);
     public static final @ColorInt int LIGHT_ERROR = Color.rgb(180, 35, 61);
 
-    /**
-     * TikTok's red taken down until it carries text on white: 5.39:1 on white, 4.96:1 on the
-     * light page, and white on it is 5.39:1.
-     */
-    public static final @ColorInt int LIGHT_ACCENT = Color.rgb(214, 0, 42);
+    public static final @ColorInt int LIGHT_ACCENT = Color.rgb(83, 107, 88);
 
-    /**
-     * Section headings, the bar's back arrow, row icons and focus outlines. TikTok's cyan, 11.79:1
-     * on black, 10.58:1 on the dark surface and 9.62:1 on the icon tile.
-     */
-    public static final @ColorInt int DARK_HEADING = Color.rgb(32, 213, 236);
-    /** The same cyan darkened for a light page: 7.10:1 on it, 7.72:1 on white, 6.62:1 on its tile. */
-    public static final @ColorInt int LIGHT_HEADING = Color.rgb(5, 93, 90);
-    /** A field's placeholder: 6.16:1 on black, 5.52:1 on the surface, quieter than a summary (8.92:1). */
-    public static final @ColorInt int DARK_HINT = Color.rgb(138, 138, 150);
-    /** 4.63:1 on the light page and 5.04:1 on white, quieter than a summary (9.43:1). */
-    public static final @ColorInt int LIGHT_HINT = Color.rgb(110, 110, 121);
-    /** The tile behind a header icon. */
+    public static final @ColorInt int DARK_HEADING = Color.rgb(160, 184, 164);
+    public static final @ColorInt int LIGHT_HEADING = Color.rgb(65, 91, 70);
+    public static final @ColorInt int DARK_HINT = Color.rgb(180, 190, 181);
+    public static final @ColorInt int LIGHT_HINT = Color.rgb(100, 115, 102);
     public static final @ColorInt int DARK_ICON_SURFACE = DARK_SURFACE_LIFTED;
-    public static final @ColorInt int LIGHT_ICON_SURFACE = Color.rgb(237, 237, 242);
-    /** Text and a switch thumb on the accent: black on TikTok's red is 5.71:1 (white is 3.68:1). */
-    public static final @ColorInt int DARK_ON_ACCENT = Color.BLACK;
-    /** White on {@link #LIGHT_ACCENT}, 5.39:1. */
+    public static final @ColorInt int LIGHT_ICON_SURFACE = Color.rgb(226, 234, 227);
+    public static final @ColorInt int DARK_ON_ACCENT = Color.rgb(20, 27, 21);
     public static final @ColorInt int LIGHT_ON_ACCENT = Color.WHITE;
-    /** Cards and dialogs on the black page are black too, set apart by their outline alone. */
-    public static final @ColorInt int DARK_CARD = Color.BLACK;
-    public static final @ColorInt int DARK_DIALOG = Color.BLACK;
+    public static final @ColorInt int DARK_CARD = DARK_SURFACE;
+    public static final @ColorInt int DARK_DIALOG = DARK_SURFACE_LIFTED;
     public static final @ColorInt int LIGHT_CARD = LIGHT_SURFACE;
     public static final @ColorInt int LIGHT_DIALOG = LIGHT_SURFACE;
 
-    /**
-     * An unchecked switch's track: 3.93:1 on black, 3.21:1 on the lifted surface; white on it
-     * 5.34:1. The old (100, 100, 111) came out at 2.93:1 on the lifted surface.
-     */
-    static final @ColorInt int DARK_SWITCH_TRACK_OFF = Color.rgb(106, 106, 117);
-    /** 4.24:1 on the light page, 4.62:1 on white; white on it 4.62:1. */
-    static final @ColorInt int LIGHT_SWITCH_TRACK_OFF = Color.rgb(116, 116, 127);
+    static final @ColorInt int DARK_SWITCH_TRACK_OFF = Color.rgb(105, 118, 106);
+    static final @ColorInt int LIGHT_SWITCH_TRACK_OFF = Color.rgb(116, 130, 117);
+    static final @ColorInt int SWITCH_THUMB = Color.WHITE;
     /** An unchecked switch's thumb in either theme. */
     static final @ColorInt int SWITCH_THUMB = Color.WHITE;
 
