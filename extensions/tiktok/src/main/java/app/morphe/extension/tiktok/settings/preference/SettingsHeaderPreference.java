@@ -25,8 +25,7 @@ import app.morphe.extension.shared.settings.preference.AbstractPreferenceFragmen
 @SuppressWarnings("deprecation")
 public final class SettingsHeaderPreference extends Preference {
     /** The product name, which reads the same in every language and is not translated. */
-    private static final String BRAND_MARK = "Hushfeed";
-
+    private static final String BRAND_MARK = "TikTok Ghost";
     private enum Kind {
         MASTER,
         SECTION,
