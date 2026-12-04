@@ -148,7 +148,7 @@ public final class SettingsHeaderPreference extends Preference {
         statusView.setCompoundDrawablesRelative(dot, null, null, null);
         statusView.setCompoundDrawablePadding(SettingsUi.dp(getContext(), 6));
         String description = pending ? label
-                : L10n.t(getContext(), paused ? "Hushfeed is paused" : "Hushfeed is active");
+                : L10n.t(getContext(), paused ? "TikTok Ghost is paused" : "TikTok Ghost is active");
         // The press scrolls this page down to the status card, so there's no other page to name.
         statusView.setContentDescription(description);
     }
