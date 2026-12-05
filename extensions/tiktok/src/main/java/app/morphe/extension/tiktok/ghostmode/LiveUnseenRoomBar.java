@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  */
 package app.morphe.extension.tiktok.ghostmode;
@@ -72,7 +72,7 @@ import app.morphe.extension.tiktok.settings.preference.SettingsUi;
  * the room, written whole when Show exact counts or Show exact LIVE viewer counts is on.
  *
  * <p>With the LIVE controls patch in the build, the pill ends in the small window's three dots,
- * which open Hushfeed's LIVE menu over the room (#554): stream quality, Record, Copy username and
+ * which open TikTok Ghost's LIVE menu over the room (#554): stream quality, Record, Copy username and
  * Share. TikTok's own room buttons need the enter, so a room watched unseen has none of them.
  *
  * <p>Redrawn with Ghost mode's eye ({@link LiveUnseenButton}), once a second. Main thread only.
@@ -111,7 +111,7 @@ public final class LiveUnseenRoomBar {
     private static WeakReference<Activity> pausedOn = new WeakReference<>(null);
     /** The host the bar on screen shows, which a tap opens. */
     private static Host drawnHost;
-    /** The room the bar on screen shows, which its menu button opens Hushfeed's menu for. */
+    /** The room the bar on screen shows, which its menu button opens TikTok Ghost's menu for. */
     private static WeakReference<Object> drawnRoom = new WeakReference<>(null);
     /** Whether the bar on screen is laid out for the small window, or null before it's laid out. */
     private static Boolean drawnSmall;
@@ -230,7 +230,7 @@ public final class LiveUnseenRoomBar {
         if (!line.contentEquals(text.getText())) text.setText(line);
         text.setVisibility(line.isEmpty() ? View.GONE : View.VISIBLE);
         place(bar, small);
-        // Clear screen hides the room's controls, and a screen recording hides Hushfeed's own
+        // Clear screen hides the room's controls, and a screen recording hides TikTok Ghost's own
         // buttons so they aren't filmed (#265); the bar goes with them.
         boolean hidden = LiveRecordChip.clearScreenOn() || LiveRecordChip.filmingScreen();
         bar.setVisibility(hidden ? View.INVISIBLE : View.VISIBLE);
@@ -679,7 +679,7 @@ public final class LiveUnseenRoomBar {
     }
 
     /**
-     * Whether the host's pill carries the button for Hushfeed's LIVE menu (#554), the one the small
+     * Whether the host's pill carries the button for TikTok Ghost's LIVE menu (#554), the one the small
      * window's button opens (#413): with the LIVE controls patch in the build, which brings the
      * menu. Full screen only, since the pill is.
      */
@@ -688,7 +688,7 @@ public final class LiveUnseenRoomBar {
     }
 
     /**
-     * Opens Hushfeed's menu for the room the bar shows, over the room in its own window: stream
+     * Opens TikTok Ghost's menu for the room the bar shows, over the room in its own window: stream
      * quality, Record, Copy username and Share. TikTok draws none of its own room buttons for a
      * room watched unseen, and the menu sends nothing, so the room stays unentered.
      */
@@ -746,12 +746,12 @@ public final class LiveUnseenRoomBar {
         nameParams.setMarginStart(SettingsUi.dp(activity, 8));
         pill.addView(name, nameParams);
 
-        // Hushfeed's LIVE menu, the small window's three dots, at the pill's end where TikTok's
+        // TikTok Ghost's LIVE menu, the small window's three dots, at the pill's end where TikTok's
         // own room has its Follow button. A tap on it is its own, not the profile's.
         ImageView menu = new ImageView(activity);
         menu.setImageDrawable(LivePipRecord.menuIcon().loadDrawable(activity));
         menu.setScaleType(ImageView.ScaleType.FIT_CENTER);
-        menu.setContentDescription(L10n.t("Hushfeed menu"));
+        menu.setContentDescription(L10n.t("TikTok Ghost menu"));
         SettingsUi.markAsButton(menu);
         menu.setOnClickListener(LiveUnseenRoomBar::openMenu);
         menu.setVisibility(View.GONE);

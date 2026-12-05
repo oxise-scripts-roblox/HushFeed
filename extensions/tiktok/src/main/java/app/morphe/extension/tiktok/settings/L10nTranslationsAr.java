@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  *
  * Built on icysymmetra/tiktok-patches-for-morphe (GPL-3.0).
@@ -614,8 +614,8 @@ final class L10nTranslationsAr {
                 "تم تخطي %1$s فيديوين حفظتهما من قبل");
         table.put("%1$s you saved before are left out|zero",
                 "تم تخطي %1$s فيديو حفظتها من قبل");
-        table.put("%1$s · Hushfeed's list only",
-                "%1$s · قائمة Hushfeed فقط");
+        table.put("%1$s · TikTok Ghost's list only",
+                "%1$s · قائمة TikTok Ghost فقط");
         table.put("%1$s · current value only",
                 "%1$s · القيمة الحالية فقط");
         table.put("%1$s · declared by TikTok",
@@ -755,8 +755,8 @@ final class L10nTranslationsAr {
                 "النقر المزدوج على رسالة لم يعد يضيف إليها قلبا. النقر المفرد والضغط المطول يعملان كما كانا من قبل.");
         table.put("A few seconds",
                 "بضع ثوان");
-        table.put("A file named hushfeed-safe-mode in TikTok's folder under Android/data paused Hushfeed. Your settings stay as they are.",
-                "ملف باسم hushfeed-safe-mode في مجلد TikTok داخل Android/data أوقف Hushfeed مؤقتًا. تبقى إعداداتك كما هي.");
+        table.put("A file named hushfeed-safe-mode in TikTok's folder under Android/data paused TikTok Ghost. Your settings stay as they are.",
+                "ملف باسم hushfeed-safe-mode في مجلد TikTok داخل Android/data أوقف TikTok Ghost مؤقتًا. تبقى إعداداتك كما هي.");
         table.put("A forced value applies to this copy of TikTok whichever account is signed in. It can't get past a check the server makes.",
                 "تنطبق القيمة المفروضة على نسخة TikTok هذه بغض النظر عن الحساب المسجل الدخول. لا يمكنها تجاوز فحص يجريه الخادم.");
         table.put("A good place to stop, if you want one.",
@@ -842,8 +842,8 @@ final class L10nTranslationsAr {
                 "حول");
         table.put("About %1$s of storage at this limit",
                 "حوالي %1$s من مساحة التخزين عند هذا الحد");
-        table.put("About Hushfeed",
-                "حول Hushfeed");
+        table.put("About TikTok Ghost",
+                "حول TikTok Ghost");
         table.put("About overrides",
                 "حول التجاوزات");
         table.put("Above moves the caption and the buttons up a little so the time fits over the right end of the bar. When something else is in the way, the time goes beside the bar.",
@@ -910,10 +910,10 @@ final class L10nTranslationsAr {
                 "إضافة منشئ");
         table.put("Add a line along the bottom of a sound's cover while its preview plays, with the time played and the preview's length. Tap or drag it to move through the preview.",
                 "أضف خطا على طول الجزء السفلي من غلاف الصوت أثناء تشغيل معاينته، مع الوقت المنقضي وطول المعاينة. اضغط عليه أو اسحبه للتنقل عبر المعاينة.");
-        table.put("Add a seen-history file saved by Hushfeed to the videos @%1$s has seen. A video in both keeps the newer date.",
-                "أضف ملف سجل المشاهدات المحفوظ بواسطة Hushfeed إلى الفيديوهات التي شاهدها @%1$s. الفيديو الموجود في كليهما يحتفظ بالتاريخ الأحدث.");
-        table.put("Add a seen-history file saved by Hushfeed to this account's seen videos. A video in both keeps the newer date.",
-                "أضف ملف سجل المشاهدات المحفوظ بواسطة Hushfeed إلى فيديوهات هذا الحساب التي تمت مشاهدتها. الفيديو الموجود في كليهما يحتفظ بالتاريخ الأحدث.");
+        table.put("Add a seen-history file saved by TikTok Ghost to the videos @%1$s has seen. A video in both keeps the newer date.",
+                "أضف ملف سجل المشاهدات المحفوظ بواسطة TikTok Ghost إلى الفيديوهات التي شاهدها @%1$s. الفيديو الموجود في كليهما يحتفظ بالتاريخ الأحدث.");
+        table.put("Add a seen-history file saved by TikTok Ghost to this account's seen videos. A video in both keeps the newer date.",
+                "أضف ملف سجل المشاهدات المحفوظ بواسطة TikTok Ghost إلى فيديوهات هذا الحساب التي تمت مشاهدتها. الفيديو الموجود في كليهما يحتفظ بالتاريخ الأحدث.");
         table.put("Add a separate button that skips videos using the current sound.",
                 "أضف زر منفصل يتخطى الفيديوهات التي تستخدم الصوت الحالي.");
         table.put("Add a thin line along the bottom of a video story that you can drag to go back or skip ahead. The time shows while you drag, and a tap on it still moves between stories.",
@@ -993,8 +993,8 @@ final class L10nTranslationsAr {
                 "يضيف زر «بحث» أعلى شبكتي «أعجبني» و«المفضلات». اكتب كلمة من الوصف أو اسم المنشئ أو صوت لترى فقط المقاطع المحملة التي تحتويها.");
         table.put("Adds a Search tab after your last bottom tab. A tap opens TikTok's search, and Home, Friends, Inbox and Profile stay where they are. Search instead of Home replaces it while that's on.",
                 "يضيف تبويب «بحث» بعد آخر تبويب في الشريط السفلي. النقر عليه يفتح بحث TikTok، وتبقى الرئيسية والأصدقاء وصندوق الوارد والملف الشخصي في أماكنها. يحل «البحث بدلاً من الرئيسية» محله ما دام مفعلا.");
-        table.put("Adds a button to a LIVE's small window that opens Hushfeed's menu or your phone's share sheet while the LIVE keeps playing in the window. Nothing goes to TikTok, so it works with Ghost mode on.",
-                "يضيف زرًا إلى نافذة LIVE الصغيرة يفتح قائمة Hushfeed أو قائمة المشاركة في هاتفك بينما يستمر LIVE في النافذة. لا يُرسل شيء إلى TikTok، لذلك يعمل مع تشغيل وضع الشبح.");
+        table.put("Adds a button to a LIVE's small window that opens TikTok Ghost's menu or your phone's share sheet while the LIVE keeps playing in the window. Nothing goes to TikTok, so it works with Ghost mode on.",
+                "يضيف زرًا إلى نافذة LIVE الصغيرة يفتح قائمة TikTok Ghost أو قائمة المشاركة في هاتفك بينما يستمر LIVE في النافذة. لا يُرسل شيء إلى TikTok، لذلك يعمل مع تشغيل وضع الشبح.");
         table.put("Adds a button to the Favorites grid's top corner that starts your saved videos at a year or month you pick, so older saves load without scrolling past newer ones. Pick Newest saves there to go back.",
                 "يضيف زرًا إلى الزاوية العلوية لشبكة المفضلات يبدأ عرض فيديوهاتك المحفوظة من سنة أو شهر تختاره، بحيث يتم تحميل المحفوظات القديمة دون التمرير عبر الأحدث. اختر أحدث المحفوظات هناك للعودة.");
         table.put("Adds a button to the Liked grid's top corner that starts your likes at a year or month you pick, so older ones load without scrolling past newer ones. Pick Newest likes there to go back.",
@@ -1011,8 +1011,8 @@ final class L10nTranslationsAr {
                 "يضيف زر النقر التلقائي إلى غرف LIVE. انقر عليه لإرسال نقرات إلى البث بوتيرة ثابتة، وانقر عليه مرة أخرى للإيقاف. يتوقف أيضا عند مغادرتك الغرفة أو الانتقال إلى غرفة أخرى، أو مغادرة TikTok، أو قفل الشاشة.");
         table.put("Adds an Edit on this phone button under the @username on someone else's profile. Set their follower, following and likes counts, and pick a profile picture and a cover for them. The cover shows as a banner at the top of their profile, even if they never set one. It's all kept on this phone, nothing is sent to TikTok, and Use TikTok's in the editor puts a profile back.",
                 "يضيف زر «تعديل على هذا الهاتف» أسفل اسم المستخدم @ في ملف شخص آخر. اضبط أعداد المتابعين والمتابَعين والإعجابات، واختر له صورة ملف شخصي وغلافا. يظهر الغلاف كلافتة أعلى ملفه الشخصي، حتى لو لم يضع واحدة قط. يُحفظ كل ذلك على هذا الهاتف، ولا يُرسل شيء إلى TikTok، ويعيد زر «قيم TikTok» في المحرر الملف كما كان.");
-        table.put("Adds an Export button to anyone's Followers and Following lists. It scrolls the list at a person's pace to load more accounts, then saves each one's username, name, user ID and follow status in Download/Hushfeed. A private list stays private, and anything that opens over the list, like a CAPTCHA, stops it.",
-                "يضيف زر تصدير إلى قائمتي «المتابعون» و«أتابعه» لأي شخص. يمرّر القائمة بوتيرة شخص عادي لتحميل مزيد من الحسابات، ثم يحفظ اسم المستخدم والاسم ومعرّف المستخدم وحالة المتابعة لكل حساب في Download/Hushfeed. تبقى القائمة الخاصة خاصة، وأي شيء يُفتح فوق القائمة، مثل اختبار CAPTCHA، يوقفه.");
+        table.put("Adds an Export button to anyone's Followers and Following lists. It scrolls the list at a person's pace to load more accounts, then saves each one's username, name, user ID and follow status in Download/TikTok Ghost. A private list stays private, and anything that opens over the list, like a CAPTCHA, stops it.",
+                "يضيف زر تصدير إلى قائمتي «المتابعون» و«أتابعه» لأي شخص. يمرّر القائمة بوتيرة شخص عادي لتحميل مزيد من الحسابات، ثم يحفظ اسم المستخدم والاسم ومعرّف المستخدم وحالة المتابعة لكل حساب في Download/TikTok Ghost. تبقى القائمة الخاصة خاصة، وأي شيء يُفتح فوق القائمة، مثل اختبار CAPTCHA، يوقفه.");
         table.put("Adds space between the videos on profile grids, on top of TikTok's own thin line. Use 0 for TikTok's spacing.",
                 "يضيف مسافة بين الفيديوهات في شبكات الملف الشخصي فوق الخط الرفيع الذي يرسمه TikTok. استخدم 0 لمسافات TikTok.");
         table.put("Adds the Main, Requests, Unread and Starred tabs above your chats, the ones TikTok gives creator accounts.",
@@ -1269,8 +1269,8 @@ final class L10nTranslationsAr {
                 "الصوت في الخلفية");
         table.put("Background play in the long-press menu",
                 "تشغيل الخلفية في قائمة الضغط المطول");
-        table.put("Background play in the long-press menu is on in Hushfeed's Playback settings, so TikTok gets 1 for this key and an override here has no effect until that switch is off.",
-                "تشغيل الخلفية في قائمة الضغط المطول مفعّل في إعدادات التشغيل في Hushfeed، لذلك يحصل TikTok على القيمة 1 لهذا المفتاح، ولا يؤثر أي تجاوز هنا حتى يتم إيقاف تشغيل هذا التبديل.");
+        table.put("Background play in the long-press menu is on in TikTok Ghost's Playback settings, so TikTok gets 1 for this key and an override here has no effect until that switch is off.",
+                "تشغيل الخلفية في قائمة الضغط المطول مفعّل في إعدادات التشغيل في TikTok Ghost، لذلك يحصل TikTok على القيمة 1 لهذا المفتاح، ولا يؤثر أي تجاوز هنا حتى يتم إيقاف تشغيل هذا التبديل.");
         table.put("Backup and restore",
                 "النسخ الاحتياطي والاستعادة");
         table.put("Badge picture",
@@ -1372,8 +1372,8 @@ final class L10nTranslationsAr {
                 "قوة الضبابية");
         table.put("Blur the part of the video that sits behind the glass pill on the main feed, so it looks like frosted glass. Needs Liquid glass look and Android 12 and up.",
                 "يجعل الجزء من الفيديو الذي يقع خلف الكبسولة الزجاجية في الخلاصة الرئيسية ضبابيا، بحيث يبدو كزجاج مصنفر. يتطلب «مظهر الزجاج السائل» ونظام Android 12 أو أحدث.");
-        table.put("Blur the video behind Hushfeed's notices so they look like frosted glass. Needs Android 12 and up. Away from a video they keep the plain dark look.",
-                "يجعل الفيديو خلف إشعارات Hushfeed ضبابيا لتبدو كزجاج مصنفر. يتطلب Android 12 أو أحدث. بعيدا عن الفيديو تحتفظ بمظهرها الداكن العادي.");
+        table.put("Blur the video behind TikTok Ghost's notices so they look like frosted glass. Needs Android 12 and up. Away from a video they keep the plain dark look.",
+                "يجعل الفيديو خلف إشعارات TikTok Ghost ضبابيا لتبدو كزجاج مصنفر. يتطلب Android 12 أو أحدث. بعيدا عن الفيديو تحتفظ بمظهرها الداكن العادي.");
         table.put("Blur the video behind the bar",
                 "ضبابية الفيديو خلف الشريط");
         table.put("Bold",
@@ -1463,12 +1463,12 @@ final class L10nTranslationsAr {
                 "التقاط الخلاصة");
         table.put("Capturing. Find the problem, then come back to stop.",
                 "جار التسجيل. ابحث عن المشكلة ثم عد للتوقف.");
-        table.put("Changes in Hushfeed %1$s",
-                "تغييرات في Hushfeed %1$s");
+        table.put("Changes in TikTok Ghost %1$s",
+                "تغييرات في TikTok Ghost %1$s");
         table.put("Changes to %1$s at %2$s",
                 "يتغير إلى %1$s في %2$s");
-        table.put("Check for Hushfeed updates",
-                "التحقق من تحديثات Hushfeed");
+        table.put("Check for TikTok Ghost updates",
+                "التحقق من تحديثات TikTok Ghost");
         table.put("Check for already-saved videos",
                 "تحقق من الفيديوهات المحفوظة مسبقا");
         table.put("Check for updates",
@@ -1582,8 +1582,8 @@ final class L10nTranslationsAr {
                 "يلون الوصف واسم المؤلف وتاريخ النشر على مقاطع الفيديو.");
         table.put("Colors the text drawn on the card itself. Automatic picks white or black, whichever stands out from the card.",
                 "يلوّن النص المكتوب على البطاقة نفسها. يختار «تلقائي» الأبيض أو الأسود، أيهما أوضح على البطاقة.");
-        table.put("Colors these settings and Hushfeed's own pop-ups.",
-                "يلوّن هذه الإعدادات والنوافذ المنبثقة الخاصة بـ Hushfeed.");
+        table.put("Colors these settings and TikTok Ghost's own pop-ups.",
+                "يلوّن هذه الإعدادات والنوافذ المنبثقة الخاصة بـ TikTok Ghost.");
         table.put("Comma separated names exactly as the row under a profile's bio shows them, such as TikTok Studio or Your orders. Restart TikTok to apply this.",
                 "أسماء مفصولة بفواصل تمامًا كما تظهر في الصف تحت نبذة الملف الشخصي، مثل TikTok Studio أو طلباتك. أعد تشغيل TikTok لتطبيق هذا.");
         table.put("Comment export failed",
@@ -1666,8 +1666,8 @@ final class L10nTranslationsAr {
                 "نسخ الاسم");
         table.put("Copy only the comment text when using TikTok's copy comment action.",
                 "انسخ نص التعليق فقط عند استخدام إجراء نسخ التعليق في TikTok.");
-        table.put("Copy or save which patches and options this Hushfeed was built with.",
-                "انسخ أو احفظ التصحيحات والخيارات المستخدمة في بناء Hushfeed.");
+        table.put("Copy or save which patches and options this TikTok Ghost was built with.",
+                "انسخ أو احفظ التصحيحات والخيارات المستخدمة في بناء TikTok Ghost.");
         table.put("Copy quick report",
                 "نسخ تقرير سريع");
         table.put("Copy report",
@@ -2088,14 +2088,14 @@ final class L10nTranslationsAr {
                 "ارسم الكبسولة العائمة في الخلاصة الرئيسية كزجاج، أخف وأكثر شفافية، مع حافة ساطعة على طول حافتها العلوية. يتطلب شريط سفلي عائم.");
         table.put("Draws a dark shadow under the line's letters so it stays readable on bright videos.",
                 "يرسم ظلا داكنا تحت حروف السطر ليبقى مقروءا على مقاطع الفيديو الساطعة.");
-        table.put("Draws the comment sheet, the share sheet, a video's long-press menu, the profile's side menu and Hushfeed's own windows as glass in their own color, with a thin bright edge. On Android 12 and up what's behind them is blurred. Glass opacity and Pill corners set how solid and how round they are. A LIVE room's own panels stay as they are.",
-                "يعرض لوحة التعليقات ولوحة المشاركة وقائمة الضغط المطوّل على الفيديو والقائمة الجانبية للملف الشخصي ونوافذ Hushfeed نفسها كزجاج بلونها الخاص، مع حافة رفيعة فاتحة. على Android 12 والأحدث يصبح ما خلفها ضبابيًا. شفافية الزجاج وزوايا الحبة تحددان مدى كثافتها واستدارتها. تبقى لوحات غرفة LIVE الخاصة كما هي.");
+        table.put("Draws the comment sheet, the share sheet, a video's long-press menu, the profile's side menu and TikTok Ghost's own windows as glass in their own color, with a thin bright edge. On Android 12 and up what's behind them is blurred. Glass opacity and Pill corners set how solid and how round they are. A LIVE room's own panels stay as they are.",
+                "يعرض لوحة التعليقات ولوحة المشاركة وقائمة الضغط المطوّل على الفيديو والقائمة الجانبية للملف الشخصي ونوافذ TikTok Ghost نفسها كزجاج بلونها الخاص، مع حافة رفيعة فاتحة. على Android 12 والأحدث يصبح ما خلفها ضبابيًا. شفافية الزجاج وزوايا الحبة تحددان مدى كثافتها واستدارتها. تبقى لوحات غرفة LIVE الخاصة كما هي.");
         table.put("Draws the creator's name, the date, the caption and the music line over the video at this level, and they still take taps. At 100 they follow Fade the video controls. At 0 they're hidden.",
                 "يعرض اسم صانع المحتوى والتاريخ والوصف وسطر الموسيقى فوق الفيديو بهذا المستوى، مع بقائها قابلة للنقر. عند 100 تتبع إخفاء عناصر التحكم في الفيديو تدريجيا. وعند 0 تُخفى.");
         table.put("Draws the prompt to pull down and lock the hold speed like the floating bottom bar, a dark see-through pill, so the video shows behind it. It still turns white once letting go locks.",
                 "يرسم تلميح السحب للأسفل لقفل سرعة التثبيت مثل الشريط السفلي العائم، كبسولة داكنة شفافة، فيظهر الفيديو من خلفه. يبقى يتحول إلى الأبيض عندما يصبح الإفلات قفلًا.");
-        table.put("Each area shows how many of the things Hushfeed looks for were found in this TikTok and how many are missing.",
-                "تعرض كل منطقة كم من الأشياء التي يبحث عنها Hushfeed وُجدت في TikTok هذا وكم منها مفقود.");
+        table.put("Each area shows how many of the things TikTok Ghost looks for were found in this TikTok and how many are missing.",
+                "تعرض كل منطقة كم من الأشياء التي يبحث عنها TikTok Ghost وُجدت في TikTok هذا وكم منها مفقود.");
         table.put("Each line on the Account facts sheet sits in a rounded bar of its own, its name small over its value, so long values are easier to read. Tap a bar to copy its value.",
                 "يظهر كل سطر في نافذة حقائق الحساب داخل شريط مستدير خاص به، واسمه بخط صغير فوق قيمته، فتسهل قراءة القيم الطويلة. اضغط على شريط لنسخ قيمته.");
         table.put("Each time TikTok starts, deletes the offline videos you've already watched, so the next download fills their places with new ones. A video counts as watched once it's been on screen.",
@@ -2166,8 +2166,8 @@ final class L10nTranslationsAr {
                 "الأخطاء");
         table.put("Español",
                 "Español");
-        table.put("Every line is hidden. Clear some boxes under Hide lines in Account facts in Hushfeed settings.",
-                "كل الأسطر مخفية. أزل التحديد عن بعض المربعات في إخفاء أسطر من حقائق الحساب في إعدادات Hushfeed.");
+        table.put("Every line is hidden. Clear some boxes under Hide lines in Account facts in TikTok Ghost settings.",
+                "كل الأسطر مخفية. أزل التحديد عن بعض المربعات في إخفاء أسطر من حقائق الحساب في إعدادات TikTok Ghost.");
         table.put("Everyone you follow follows you back",
                 "كل من تتابعهم يتابعونك");
     }
@@ -2340,8 +2340,8 @@ final class L10nTranslationsAr {
                 "قائمة أتابعه");
         table.put("Follows you",
                 "يتابعك");
-        table.put("For Hushfeed's settings and messages. TikTok keeps its own language.",
-                "لإعدادات Hushfeed ورسائله. يبقى TikTok بلغته الخاصة.");
+        table.put("For TikTok Ghost's settings and messages. TikTok keeps its own language.",
+                "لإعدادات TikTok Ghost ورسائله. يبقى TikTok بلغته الخاصة.");
         table.put("For OLED screens. After 5 seconds without a touch, the buttons, caption and tabs over the video dim to the level below, and your next touch brings them back. Shift also moves everything on the feed a few pixels every 2 minutes.",
                 "لشاشات OLED. بعد 5 ثوان بدون لمس، تخفت الأزرار والتسمية والتبويبات فوق الفيديو إلى المستوى أدناه، وتعيدها لمستك التالية. كما تحرك الإزاحة كل شيء في الخلاصة بضعة بكسلات كل دقيقتين.");
         table.put("For You",
@@ -2410,8 +2410,8 @@ final class L10nTranslationsAr {
                 "انس الفيديو الذي شاهده @%2$s.");
         table.put("Forget what has been counted today and end any hold. The budgets themselves are left alone.",
                 "انس ما تم احتسابه اليوم وانه أي إيقاف مؤقت. تترك الميزانيات نفسها دون تغيير.");
-        table.put("Forget which videos Hushfeed saved here, so the already-saved check starts over. The saved files and your settings stay. Turning the check off doesn't erase this record.",
-                "ينسى مقاطع الفيديو التي حفظها Hushfeed هنا، بحيث تبدأ عملية التحقق من المحفوظات من جديد. تبقى الملفات المحفوظة وإعداداتك كما هي. إيقاف تشغيل التحقق لا يمحو هذا السجل.");
+        table.put("Forget which videos TikTok Ghost saved here, so the already-saved check starts over. The saved files and your settings stay. Turning the check off doesn't erase this record.",
+                "ينسى مقاطع الفيديو التي حفظها TikTok Ghost هنا، بحيث تبدأ عملية التحقق من المحفوظات من جديد. تبقى الملفات المحفوظة وإعداداتك كما هي. إيقاف تشغيل التحقق لا يمحو هذا السجل.");
         table.put("Forgetting saved videos",
                 "نسيان مقاطع الفيديو المحفوظة");
         table.put("Forgotten. Tap to put them back.",
@@ -2570,8 +2570,8 @@ final class L10nTranslationsAr {
                 "إخفاء Bulletin board");
         table.put("Hide CAPTCHA popups",
                 "إخفاء نوافذ CAPTCHA المنبثقة");
-        table.put("Hide CAPTCHA popups in Hushfeed skips these",
-                "يتخطاها إخفاء نوافذ CAPTCHA المنبثقة في Hushfeed");
+        table.put("Hide CAPTCHA popups in TikTok Ghost skips these",
+                "يتخطاها إخفاء نوافذ CAPTCHA المنبثقة في TikTok Ghost");
         table.put("Hide Check your sources warnings",
                 "إخفاء تحذيرات «تحقق من مصادرك»");
         table.put("Hide Find your contacts",
@@ -2620,8 +2620,8 @@ final class L10nTranslationsAr {
                 "إخفاء TikTok Shop في البحث");
         table.put("Hide TikTok Shop posts from the feed, and the shop buttons under captions.",
                 "إخفاء TikTok Shop منشورات من الخلاصة، وأزرار المتجر تحت الوصف.");
-        table.put("Hide TikTok's \"Search: ...\" banner above the comment count. This doesn't hide the comments or Hushfeed's comment-search box.",
-                "أخفِ شريط TikTok «بحث: ...» فوق عدد التعليقات. هذا لا يخفي التعليقات أو مربع البحث في التعليقات من Hushfeed.");
+        table.put("Hide TikTok's \"Search: ...\" banner above the comment count. This doesn't hide the comments or TikTok Ghost's comment-search box.",
+                "أخفِ شريط TikTok «بحث: ...» فوق عدد التعليقات. هذا لا يخفي التعليقات أو مربع البحث في التعليقات من TikTok Ghost.");
         table.put("Hide TikTok's Auto scroll button",
                 "إخفاء زر التمرير التلقائي في TikTok");
         table.put("Hide TikTok's short drama episodes and the cards that promote them.",
@@ -2840,8 +2840,8 @@ final class L10nTranslationsAr {
                 "إخفاء زر ملء الشاشة");
         table.put("Hide the Full screen button over videos. Playback and automatic rotation keep working as before.",
                 "إخفاء زر ملء الشاشة فوق مقاطع الفيديو. يستمر التشغيل والتدوير التلقائي في العمل كما كان من قبل.");
-        table.put("Hide the Hushfeed row",
-                "إخفاء صف Hushfeed");
+        table.put("Hide the TikTok Ghost row",
+                "إخفاء صف TikTok Ghost");
         table.put("Hide the Inbox search button",
                 "إخفاء زر البحث في صندوق الوارد");
         table.put("Hide the LIVE bubble",
@@ -3148,47 +3148,47 @@ final class L10nTranslationsAr {
                 "مدى عرض كل شريط حافة، كنسبة مئوية من عرض الشاشة.");
         table.put("Hue",
                 "تدرّج اللون");
-        table.put("Hushfeed",
-                "Hushfeed");
-        table.put("Hushfeed %1$s is out",
-                "Hushfeed %1$s متوفر");
-        table.put("Hushfeed blocked TikTok's reports here. It hasn't confirmed that you stay off viewer lists.",
-                "حظر Hushfeed تقارير TikTok هنا. لم يؤكد بعد أنك لن تظهر في قوائم المشاهدين.");
+        table.put("TikTok Ghost",
+                "TikTok Ghost");
+        table.put("TikTok Ghost %1$s is out",
+                "TikTok Ghost %1$s متوفر");
+        table.put("TikTok Ghost blocked TikTok's reports here. It hasn't confirmed that you stay off viewer lists.",
+                "حظر TikTok Ghost تقارير TikTok هنا. لم يؤكد بعد أنك لن تظهر في قوائم المشاهدين.");
     }
 
     private static void fill25(Map<String, String> table) {
-        table.put("Hushfeed can't read the creator pattern %1$s",
-                "لا يستطيع Hushfeed قراءة نمط المنشئ %1$s");
-        table.put("Hushfeed is active",
-                "Hushfeed نشط");
-        table.put("Hushfeed is paused",
-                "Hushfeed متوقف مؤقتًا");
-        table.put("Hushfeed is paused. Ghost mode isn't active.",
-                "Hushfeed متوقف مؤقتًا. وضع الشبح غير نشط.");
-        table.put("Hushfeed language",
-                "لغة Hushfeed");
-        table.put("Hushfeed menu",
-                "قائمة Hushfeed");
-        table.put("Hushfeed menu in the small window",
-                "قائمة Hushfeed في النافذة الصغيرة");
-        table.put("Hushfeed turns back on when TikTok restarts.",
-                "يعود Hushfeed للعمل عند إعادة تشغيل TikTok.");
-        table.put("Hushfeed's downloader doesn't fill this in, so it's kept as typed: %1$s",
-                "لا تملأ أداة تنزيل Hushfeed هذا، لذا يحتفظ به كما كتب: %1$s");
-        table.put("Hushfeed's downloader: %1$s",
-                "أداة تنزيل Hushfeed: %1$s");
-        table.put("Hushfeed's menu switches the stream quality, records, copies the host's username, shares the LIVE and sets the recording quality. The share sheet has Record too on Android 14 or later.",
-                "تبدّل قائمة Hushfeed جودة البث وتسجّل وتنسخ اسم مستخدم المضيف وتشارك LIVE وتضبط جودة التسجيل. تحتوي قائمة المشاركة على تسجيل أيضًا في Android 14 أو أحدث.");
-        table.put("Hushfeed's switches are paused. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay.",
-                "مفاتيح Hushfeed متوقفة مؤقتا. إعداداتك تبقى محفوظة. التغييرات التي أجريتها عند التعديل، مثل اسم التطبيق أو أيقونته، تبقى.");
+        table.put("TikTok Ghost can't read the creator pattern %1$s",
+                "لا يستطيع TikTok Ghost قراءة نمط المنشئ %1$s");
+        table.put("TikTok Ghost is active",
+                "TikTok Ghost نشط");
+        table.put("TikTok Ghost is paused",
+                "TikTok Ghost متوقف مؤقتًا");
+        table.put("TikTok Ghost is paused. Ghost mode isn't active.",
+                "TikTok Ghost متوقف مؤقتًا. وضع الشبح غير نشط.");
+        table.put("TikTok Ghost language",
+                "لغة TikTok Ghost");
+        table.put("TikTok Ghost menu",
+                "قائمة TikTok Ghost");
+        table.put("TikTok Ghost menu in the small window",
+                "قائمة TikTok Ghost في النافذة الصغيرة");
+        table.put("TikTok Ghost turns back on when TikTok restarts.",
+                "يعود TikTok Ghost للعمل عند إعادة تشغيل TikTok.");
+        table.put("TikTok Ghost's downloader doesn't fill this in, so it's kept as typed: %1$s",
+                "لا تملأ أداة تنزيل TikTok Ghost هذا، لذا يحتفظ به كما كتب: %1$s");
+        table.put("TikTok Ghost's downloader: %1$s",
+                "أداة تنزيل TikTok Ghost: %1$s");
+        table.put("TikTok Ghost's menu switches the stream quality, records, copies the host's username, shares the LIVE and sets the recording quality. The share sheet has Record too on Android 14 or later.",
+                "تبدّل قائمة TikTok Ghost جودة البث وتسجّل وتنسخ اسم مستخدم المضيف وتشارك LIVE وتضبط جودة التسجيل. تحتوي قائمة المشاركة على تسجيل أيضًا في Android 14 أو أحدث.");
+        table.put("TikTok Ghost's switches are paused. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay.",
+                "مفاتيح TikTok Ghost متوقفة مؤقتا. إعداداتك تبقى محفوظة. التغييرات التي أجريتها عند التعديل، مثل اسم التطبيق أو أيقونته، تبقى.");
         table.put("Icon changed",
                 "تم تغيير الأيقونة");
         table.put("Identify the song with Shazam",
                 "التعرف على الأغنية عبر Shazam");
         table.put("If that name is taken, Android adds a number to the new file.",
                 "إذا كان هذا الاسم مستخدما، يضيف Android رقما إلى الملف الجديد.");
-        table.put("If that name is taken, Hushfeed adds a number to the new file.",
-                "إذا كان هذا الاسم مستخدما، يضيف Hushfeed رقما إلى الملف الجديد.");
+        table.put("If that name is taken, TikTok Ghost adds a number to the new file.",
+                "إذا كان هذا الاسم مستخدما، يضيف TikTok Ghost رقما إلى الملف الجديد.");
         table.put("If the feed's video blinks as you swipe with See-through bottom bar on, this draws it inside TikTok instead of on a layer of its own. It can use a little more battery. Needs See-through bottom bar.",
                 "إذا كان فيديو الخلاصة يومض أثناء التمرير مع تفعيل شريط سفلي شفاف، فهذا يرسمه داخل TikTok بدلًا من طبقة خاصة به. قد يستهلك بطارية أكثر قليلًا. يتطلب شريط سفلي شفاف.");
         table.put("Import a font file",
@@ -3314,8 +3314,8 @@ final class L10nTranslationsAr {
                 "الاحتفاظ بالصور كما أرسلها TikTok");
         table.put("Keep playing in the background",
                 "مواصلة التشغيل في الخلفية");
-        table.put("Keep playing in the background is on in Hushfeed's Playback settings, so TikTok gets 2 for this key and an override here has no effect until that switch is off.",
-                "«مواصلة التشغيل في الخلفية» مفعلة في إعدادات التشغيل في Hushfeed، لذلك يحصل TikTok على 2 لهذا المفتاح ولا يؤثر أي تجاوز هنا حتى يتم إيقاف ذلك المفتاح.");
+        table.put("Keep playing in the background is on in TikTok Ghost's Playback settings, so TikTok gets 2 for this key and an override here has no effect until that switch is off.",
+                "«مواصلة التشغيل في الخلفية» مفعلة في إعدادات التشغيل في TikTok Ghost، لذلك يحصل TikTok على 2 لهذا المفتاح ولا يؤثر أي تجاوز هنا حتى يتم إيقاف ذلك المفتاح.");
         table.put("Keep suggestions on profiles",
                 "إبقاء الاقتراحات في الملفات الشخصية");
         table.put("Keep the Favorites tab",
@@ -3683,8 +3683,8 @@ final class L10nTranslationsAr {
                 "الضغط المطول على «لك» يفتح سجل مشاهداتي");
         table.put("Long press on Profile opens my watch history",
                 "الضغط المطول على «الملف الشخصي» يفتح سجل مشاهداتي");
-        table.put("Long-press Home for Hushfeed settings",
-                "اضغط باستمرار على «الرئيسية» لفتح إعدادات Hushfeed");
+        table.put("Long-press Home for TikTok Ghost settings",
+                "اضغط باستمرار على «الرئيسية» لفتح إعدادات TikTok Ghost");
         table.put("Long-press Inbox for read receipts",
                 "اضغط باستمرار على صندوق الوارد لإيصالات القراءة");
         table.put("Long-press Profile for Activity center",
@@ -4054,8 +4054,8 @@ final class L10nTranslationsAr {
                 "عادي");
         table.put("Not a handle or id, so ignored: %1$s",
                 "ليس اسم مستخدم أو معرف، لذا تم تجاهله: %1$s");
-        table.put("Not a part Hushfeed fills in, so it's kept as typed: %1$s",
-                "ليست جزءًا يملؤه Hushfeed، لذا تبقى كما كتبت: %1$s");
+        table.put("Not a part TikTok Ghost fills in, so it's kept as typed: %1$s",
+                "ليست جزءًا يملؤه TikTok Ghost، لذا تبقى كما كتبت: %1$s");
         table.put("Not available on this TikTok version",
                 "غير متاح في إصدار TikTok هذا");
         table.put("Not blocked",
@@ -4112,8 +4112,8 @@ final class L10nTranslationsAr {
                 "إيقاف");
         table.put("Off forces the value to false, on forces it to true. Reset lets TikTok decide again.",
                 "إيقاف تشغيل يفرض القيمة false، وتشغيل يفرض القيمة true. إعادة تعيين تتيح لـ TikTok القرار مرة أخرى.");
-        table.put("Off until you tap it. Wipes TikTok's data once, on the next start, and gives it a new Android ID and advertising ID, so it sees a phone it hasn't met. You'll be signed out and lose your drafts. Hushfeed's settings stay.",
-                "متوقف حتى تنقر عليه. يمسح بيانات TikTok مرة واحدة، عند بدء التشغيل التالي، ويمنحه معرف Android جديد ومعرف ID للإعلانات جديد، فيرى هاتفا لم يعرفه من قبل. سيتم تسجيل خروجك وستفقد مسوداتك. تظل إعدادات Hushfeed محفوظة.");
+        table.put("Off until you tap it. Wipes TikTok's data once, on the next start, and gives it a new Android ID and advertising ID, so it sees a phone it hasn't met. You'll be signed out and lose your drafts. TikTok Ghost's settings stay.",
+                "متوقف حتى تنقر عليه. يمسح بيانات TikTok مرة واحدة، عند بدء التشغيل التالي، ويمنحه معرف Android جديد ومعرف ID للإعلانات جديد، فيرى هاتفا لم يعرفه من قبل. سيتم تسجيل خروجك وستفقد مسوداتك. تظل إعدادات TikTok Ghost محفوظة.");
         table.put("Off, only its button closes it.",
                 "إيقاف التشغيل، زرّه فقط يغلقه.");
         table.put("Off. TikTok can report views and typing.",
@@ -4165,10 +4165,10 @@ final class L10nTranslationsAr {
                 "في الخلاصة الرئيسية، أبقِ إصبعك على التبويبات فتنزلق العدسة الزجاجية تحته وتنتفخ، ويكبر التبويب الذي تحتها، ثم تعود متمايلة عندما ترفع إصبعك. على Android 13 وأحدث تنحني التبويبات عند حافة العدسة وتنقسم إلى ألوان، ومع ضبابية الفيديو خلف الشريط يحدث ذلك للفيديو أيضًا. يتطلب عدسة زجاجية على التبويب الحالي.");
         table.put("On the main feed, slide a finger along the tabs and the lens follows it. Let go and that tab opens. Taps and long presses work as before. Needs Glass lens on the current tab.",
                 "في الخلاصة الرئيسية، مرر إصبعك على التبويبات وستتبعه العدسة. اترك إصبعك وسيفتح هذا التبويب. النقرات والضغط المطول يعملان كما في السابق. يتطلب عدسة زجاجية على التبويب الحالي.");
-        table.put("On. Hushfeed hasn't seen TikTok send any reports since it started.",
-                "مفعّل. لم يلاحظ Hushfeed أي تقارير يرسلها TikTok منذ بدء تشغيله.");
-        table.put("Once a day when TikTok opens, ask GitHub if a newer Hushfeed is out and show a card when it is. The request carries your Hushfeed version and nothing else.",
-                "مرة واحدة يوميا عند فتح TikTok، اسأل GitHub عما إذا كان هناك إصدار أحدث من Hushfeed وأظهر بطاقة عند وجوده. يحمل الطلب إصدار Hushfeed لديك ولا شيء آخر.");
+        table.put("On. TikTok Ghost hasn't seen TikTok send any reports since it started.",
+                "مفعّل. لم يلاحظ TikTok Ghost أي تقارير يرسلها TikTok منذ بدء تشغيله.");
+        table.put("Once a day when TikTok opens, ask GitHub if a newer TikTok Ghost is out and show a card when it is. The request carries your TikTok Ghost version and nothing else.",
+                "مرة واحدة يوميا عند فتح TikTok، اسأل GitHub عما إذا كان هناك إصدار أحدث من TikTok Ghost وأظهر بطاقة عند وجوده. يحمل الطلب إصدار TikTok Ghost لديك ولا شيء آخر.");
         table.put("Once today's budget runs out, the hold stays and can't be dismissed. The budget settings are locked until the day starts over. Turn this off any time before the budget runs out.",
                 "بمجرد نفاد ميزانية اليوم، يبقى الإيقاف المؤقت ولا يمكن إغلاقه. تظل إعدادات الميزانية مقفلة حتى يبدأ اليوم من جديد. يمكنك إيقاف هذا في أي وقت قبل نفاد الميزانية.");
         table.put("Once you stretch the comments over the whole screen with the expand button, they open that way on the next videos too, until you shrink them again.",
@@ -4239,8 +4239,8 @@ final class L10nTranslationsAr {
                 "فتح");
         table.put("Open %1$s's profile",
                 "فتح الملف الشخصي لـ %1$s");
-        table.put("Open Hushfeed settings",
-                "فتح إعدادات Hushfeed");
+        table.put("Open TikTok Ghost settings",
+                "فتح إعدادات TikTok Ghost");
         table.put("Open TikTok on",
                 "فتح TikTok على");
         table.put("Open a share sheet once, then return here to choose its actions.",
@@ -4272,10 +4272,10 @@ final class L10nTranslationsAr {
                 "افتح الخلاصة على أي حال، تبقى %1$d اليوم");
         table.put("Open the feed anyway, the last time today",
                 "افتح الخلاصة على أي حال، آخر مرة اليوم");
-        table.put("Open the feed once so Hushfeed can see which bottom tabs TikTok loaded.",
-                "افتح الخلاصة مرة واحدة حتى يتمكن Hushfeed من معرفة علامات التبويب السفلية التي قام TikTok بتحميلها.");
-        table.put("Open the feed once so Hushfeed can see which tabs TikTok loaded.",
-                "افتح الخلاصة مرة واحدة حتى يتمكن Hushfeed من رؤية التبويبات التي حملها TikTok.");
+        table.put("Open the feed once so TikTok Ghost can see which bottom tabs TikTok loaded.",
+                "افتح الخلاصة مرة واحدة حتى يتمكن TikTok Ghost من معرفة علامات التبويب السفلية التي قام TikTok بتحميلها.");
+        table.put("Open the feed once so TikTok Ghost can see which tabs TikTok loaded.",
+                "افتح الخلاصة مرة واحدة حتى يتمكن TikTok Ghost من رؤية التبويبات التي حملها TikTok.");
         table.put("Open the profile again and try once more",
                 "افتح الملف الشخصي مرة أخرى وحاول مجددا");
         table.put("Open the search page",
@@ -4360,10 +4360,10 @@ final class L10nTranslationsAr {
                 "اجتياز فحوصات تثبيت TikTok");
         table.put("Pause",
                 "إيقاف مؤقت");
-        table.put("Pause Hushfeed",
-                "إيقاف Hushfeed مؤقتا");
-        table.put("Pause Hushfeed's switches after TikTok restarts. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay.",
-                "أوقف مفاتيح «إيقاف Hushfeed مؤقتا» بعد إعادة تشغيل TikTok. تبقى إعداداتك محفوظة. التغييرات التي أجريتها عند التعديل، مثل اسم التطبيق أو الرمز، تبقى.");
+        table.put("Pause TikTok Ghost",
+                "إيقاف TikTok Ghost مؤقتا");
+        table.put("Pause TikTok Ghost's switches after TikTok restarts. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay.",
+                "أوقف مفاتيح «إيقاف TikTok Ghost مؤقتا» بعد إعادة تشغيل TikTok. تبقى إعداداتك محفوظة. التغييرات التي أجريتها عند التعديل، مثل اسم التطبيق أو الرمز، تبقى.");
         table.put("Pause before the feed",
                 "إيقاف مؤقت قبل الخلاصة");
         table.put("Pause the video while comments are open",
@@ -4429,8 +4429,8 @@ final class L10nTranslationsAr {
                 "اختر الحلقات المراد حفظها");
         table.put("Pick for saving",
                 "اختر للحفظ");
-        table.put("Pick one of %1$s fonts that come with Hushfeed. Each is shown in its own style.",
-                "اختر واحدًا من %1$s خطًا مضمّنة مع Hushfeed. يظهر كل خط بأسلوبه الخاص.");
+        table.put("Pick one of %1$s fonts that come with TikTok Ghost. Each is shown in its own style.",
+                "اختر واحدًا من %1$s خطًا مضمّنة مع TikTok Ghost. يظهر كل خط بأسلوبه الخاص.");
         table.put("Pick stories to save",
                 "اختر القصص المراد حفظها");
         table.put("Pick the actions to remove from the share sheet. Names you typed by hand that TikTok hasn't shown yet stay in the list above.",
@@ -4689,8 +4689,8 @@ final class L10nTranslationsAr {
                 "بنفسجي");
         table.put("Put %1$s in %2$s first.",
                 "ضع %1$s في %2$s أولا.");
-        table.put("Put Hushfeed's notices, like a finished save or a block's Undo, just under the status bar instead of above the tab bar. Swipe a notice left or right to close it.",
-                "يضع إشعارات Hushfeed، مثل اكتمال الحفظ أو «تراجع» بعد الحظر، أسفل شريط الحالة مباشرة بدلا من فوق شريط التبويبات. اسحب الإشعار يسارا أو يمينا لإغلاقه.");
+        table.put("Put TikTok Ghost's notices, like a finished save or a block's Undo, just under the status bar instead of above the tab bar. Swipe a notice left or right to close it.",
+                "يضع إشعارات TikTok Ghost، مثل اكتمال الحفظ أو «تراجع» بعد الحظر، أسفل شريط الحالة مباشرة بدلا من فوق شريط التبويبات. اسحب الإشعار يسارا أو يمينا لإغلاقه.");
         table.put("Put back the settings saved before the last restore or reset.",
                 "أعد الإعدادات المحفوظة قبل آخر استعادة أو إعادة تعيين.");
         table.put("Put every setting back to its default straight away. Your current settings are kept for Undo.",
@@ -4699,14 +4699,14 @@ final class L10nTranslationsAr {
                 "إخفاء البحث في التعليقات");
         table.put("Puts a band of color behind the description, the author's name and the post date, so they stay readable on bright videos.",
                 "يضع شريطا ملونا خلف الوصف واسم المؤلف وتاريخ النشر، لتبقى مقروءة على الفيديوهات الساطعة.");
-        table.put("Puts a button in a video's small window that opens Hushfeed's menu with Save video, Copy username and Share. Previous moves into the menu, and Next too while the window is at its smallest. The video keeps playing in the window.",
-                "يضع في نافذة الفيديو الصغيرة زرا يفتح قائمة Hushfeed مع حفظ الفيديو ونسخ اسم المستخدم ومشاركة. ينتقل الفيديو السابق إلى القائمة، والفيديو التالي أيضا عندما تكون النافذة بأصغر حجم. يستمر تشغيل الفيديو في النافذة.");
+        table.put("Puts a button in a video's small window that opens TikTok Ghost's menu with Save video, Copy username and Share. Previous moves into the menu, and Next too while the window is at its smallest. The video keeps playing in the window.",
+                "يضع في نافذة الفيديو الصغيرة زرا يفتح قائمة TikTok Ghost مع حفظ الفيديو ونسخ اسم المستخدم ومشاركة. ينتقل الفيديو السابق إلى القائمة، والفيديو التالي أيضا عندما تكون النافذة بأصغر حجم. يستمر تشغيل الفيديو في النافذة.");
         table.put("Puts a circle on each video in a profile, Liked or Favorites grid. Pick up to %1$s, then tap Save to save them one after another, with a count and Cancel.",
                 "يضع دائرة على كل فيديو في شبكة ملف شخصي أو أعجبني أو المفضلات. اختر حتى %1$s، ثم انقر على حفظ لحفظها واحدا تلو الآخر، مع عداد وزر إلغاء.");
         table.put("Puts a save button in the sheet a story's Share button opens. It saves the story you're watching, and holding a story still pauses it.",
                 "يضع زر حفظ في اللوحة التي يفتحها زر مشاركة في القصة. يحفظ القصة التي تشاهدها، والضغط المطوّل على القصة يوقفها مؤقتًا.");
-        table.put("Puts a ✓ by videos and photo posts you saved with Hushfeed, on profile grids and next to the time in the feed. Works only while Check for already-saved videos is on.",
-                "يضع ✓ بجانب الفيديوهات ومنشورات الصور التي حفظتها باستخدام Hushfeed، في شبكات الملفات الشخصية وبجانب الوقت في البث. يعمل فقط عندما يكون «تحقق من الفيديوهات المحفوظة مسبقا» مفعلا.");
+        table.put("Puts a ✓ by videos and photo posts you saved with TikTok Ghost, on profile grids and next to the time in the feed. Works only while Check for already-saved videos is on.",
+                "يضع ✓ بجانب الفيديوهات ومنشورات الصور التي حفظتها باستخدام TikTok Ghost، في شبكات الملفات الشخصية وبجانب الوقت في البث. يعمل فقط عندما يكون «تحقق من الفيديوهات المحفوظة مسبقا» مفعلا.");
         table.put("Puts the button that stretches the comments over the whole screen on every video. TikTok only gives it to some accounts. Hide the expand button in comments wins if both are on.",
                 "يضع الزر الذي يمدد التعليقات على كامل الشاشة في كل فيديو. لا يمنحه TikTok إلا لبعض الحسابات. إذا كان الخياران مفعّلين، يتغلب إخفاء زر التوسيع في التعليقات.");
         table.put("Puts the time each message was sent under it in a chat. TikTok's own timestamps stay where they are.",
@@ -4901,8 +4901,8 @@ final class L10nTranslationsAr {
                 "إزالة الرسائل المحفوظة");
         table.put("Removing the picked comments in %1$d",
                 "إزالة التعليقات المختارة خلال %1$d");
-        table.put("Reopen Hushfeed settings, then choose the file",
-                "أعد فتح إعدادات Hushfeed، ثم اختر الملف");
+        table.put("Reopen TikTok Ghost settings, then choose the file",
+                "أعد فتح إعدادات TikTok Ghost، ثم اختر الملف");
         table.put("Replace values when TikTok asks for them",
                 "استبدل القيم عندما يطلبها TikTok");
         table.put("Replay a story from the start when it ends instead of moving to the next one. Tap or swipe to move on.",
@@ -5278,8 +5278,8 @@ final class L10nTranslationsAr {
                 "تم نسيان مقاطع الفيديو المحفوظة. الملفات لا تزال موجودة.");
         table.put("Saved videos put back",
                 "تمت استعادة الفيديوهات المحفوظة");
-        table.put("Saved videos show the @username and the first line of the caption in the bottom left corner. The phone encodes the whole video again to do it, so saving takes longer. Applies to saves made by Hushfeed.",
-                "تعرض الفيديوهات المحفوظة @اسم المستخدم والسطر الأول من الوصف في الزاوية السفلية اليسرى. يعيد الهاتف ترميز الفيديو كاملا للقيام بذلك، فيستغرق الحفظ وقتا أطول. ينطبق على عمليات الحفظ التي يقوم بها Hushfeed.");
+        table.put("Saved videos show the @username and the first line of the caption in the bottom left corner. The phone encodes the whole video again to do it, so saving takes longer. Applies to saves made by TikTok Ghost.",
+                "تعرض الفيديوهات المحفوظة @اسم المستخدم والسطر الأول من الوصف في الزاوية السفلية اليسرى. يعيد الهاتف ترميز الفيديو كاملا للقيام بذلك، فيستغرق الحفظ وقتا أطول. ينطبق على عمليات الحفظ التي يقوم بها TikTok Ghost.");
         table.put("Saved videos that go away show up here",
                 "الفيديوهات المحفوظة التي تختفي تظهر هنا");
         table.put("Saved, but a later save may make a second copy",
@@ -5302,16 +5302,16 @@ final class L10nTranslationsAr {
                 "عمليات الحفظ الآن");
         table.put("Saves subtitle (SRT) files with the video. They go to Movies on Android 11 and newer, Download on Android 10, and your video folder on older versions. On Android 11 and newer with Save details on, the video moves to Download or Documents and the subtitles stay in Movies.",
                 "يحفظ ملفات الترجمة (SRT) مع الفيديو. تنتقل إلى Movies على Android 11 والأحدث، وإلى Download على Android 10، وإلى مجلد الفيديو الخاص بك على الإصدارات الأقدم. على Android 11 والأحدث مع تفعيل حفظ التفاصيل، ينتقل الفيديو إلى Download أو Documents وتبقى الترجمات في Movies.");
-        table.put("Saves the accounts that follow you, or the ones you follow, as a CSV, JSON or plain text file in Download/Hushfeed. They're read at about the pace of scrolling the list, up to %1$s at a time.",
-                "يحفظ الحسابات التي تتابعك، أو التي تتابعها، كملف CSV أو JSON أو نص عادي في Download/Hushfeed. تُقرأ بسرعة تقارب سرعة تمرير القائمة، حتى %1$s في المرة الواحدة.");
-        table.put("Saves the caption, creator, link and post date in a text file next to the video, or one file for a photo post's original photos. On Android 10 and later, they go in Download or Documents under the same folder name. Applies to saves made by Hushfeed.",
-                "يحفظ الوصف والمنشئ والرابط وتاريخ النشر في ملف نصي بجانب الفيديو، أو ملف واحد لصور منشور الصور الأصلية. في Android 10 والإصدارات الأحدث، تذهب إلى Download أو Documents تحت اسم المجلد نفسه. ينطبق على الحفظ الذي يقوم به Hushfeed.");
+        table.put("Saves the accounts that follow you, or the ones you follow, as a CSV, JSON or plain text file in Download/TikTok Ghost. They're read at about the pace of scrolling the list, up to %1$s at a time.",
+                "يحفظ الحسابات التي تتابعك، أو التي تتابعها، كملف CSV أو JSON أو نص عادي في Download/TikTok Ghost. تُقرأ بسرعة تقارب سرعة تمرير القائمة، حتى %1$s في المرة الواحدة.");
+        table.put("Saves the caption, creator, link and post date in a text file next to the video, or one file for a photo post's original photos. On Android 10 and later, they go in Download or Documents under the same folder name. Applies to saves made by TikTok Ghost.",
+                "يحفظ الوصف والمنشئ والرابط وتاريخ النشر في ملف نصي بجانب الفيديو، أو ملف واحد لصور منشور الصور الأصلية. في Android 10 والإصدارات الأحدث، تذهب إلى Download أو Documents تحت اسم المجلد نفسه. ينطبق على الحفظ الذي يقوم به TikTok Ghost.");
         table.put("Saves the details file in JSON format instead of plain text. Useful if another tool will read it.",
                 "يحفظ ملف التفاصيل بتنسيق JSON بدلاً من النص العادي. مفيد إذا كانت أداة أخرى ستقرأه.");
         table.put("Saves wait for Wi-Fi or another network that isn't metered, for up to 30 minutes, and stop if you leave it. Saving a frame still works anywhere.",
                 "تنتظر عمليات الحفظ اتصال Wi-Fi أو شبكة أخرى غير محسوبة الاستهلاك لمدة تصل إلى 30 دقيقة، وتتوقف إذا غادرتها. لا يزال حفظ إطار واحد يعمل في أي مكان.");
-        table.put("Saves your Hushfeed settings and Feature Gate Lab rules to a file.",
-                "يحفظ إعدادات Hushfeed وقواعد Feature Gate Lab في ملف.");
+        table.put("Saves your TikTok Ghost settings and Feature Gate Lab rules to a file.",
+                "يحفظ إعدادات TikTok Ghost وقواعد Feature Gate Lab في ملف.");
         table.put("Saving",
                 "جار الحفظ");
         table.put("Saving %1$s of %2$s",
@@ -5431,8 +5431,8 @@ final class L10nTranslationsAr {
                 "بالثواني. الصفر يحافظ على كل طول. تبقى منشورات الصور ومقاطع الفيديو ذات الطول غير المعروف. إذا كان سيتم تصفية كل ما أرسلته الخلاصة للتو، يتم الاحتفاظ بالفيديو الأقرب إلى الحد الخاص بك.");
         table.put("Security & permissions",
                 "الأمان والأذونات");
-        table.put("See the saved videos that went away after Hushfeed remembered them",
-                "اعرض الفيديوهات المحفوظة التي اختفت بعد أن تذكرها Hushfeed");
+        table.put("See the saved videos that went away after TikTok Ghost remembered them",
+                "اعرض الفيديوهات المحفوظة التي اختفت بعد أن تذكرها TikTok Ghost");
         table.put("See-through bottom bar",
                 "شريط سفلي شفاف");
         table.put("See-through lock prompt",
@@ -5481,8 +5481,8 @@ final class L10nTranslationsAr {
                 "يتم إرسال الملاحظات");
         table.put("Sending the message",
                 "يتم إرسال الرسالة");
-        table.put("Sends TikTok's feed, search, comments and other app traffic through the proxy below. Videos and LIVE streams still connect directly. Saves and short-link lookups from Hushfeed also connect directly, after their own address checks. Other apps aren't affected.",
-                "يوجه خلاصة TikTok والبحث والتعليقات وحركة مرور التطبيق الأخرى عبر الوكيل أدناه. لا تزال الفيديوهات وبث مباشر LIVE تتصل مباشرة. يتصل أيضا الحفظ وعمليات فحص الروابط القصيرة من Hushfeed مباشرة، بعد عمليات التحقق من العنوان الخاصة بها. لا تتأثر التطبيقات الأخرى.");
+        table.put("Sends TikTok's feed, search, comments and other app traffic through the proxy below. Videos and LIVE streams still connect directly. Saves and short-link lookups from TikTok Ghost also connect directly, after their own address checks. Other apps aren't affected.",
+                "يوجه خلاصة TikTok والبحث والتعليقات وحركة مرور التطبيق الأخرى عبر الوكيل أدناه. لا تزال الفيديوهات وبث مباشر LIVE تتصل مباشرة. يتصل أيضا الحفظ وعمليات فحص الروابط القصيرة من TikTok Ghost مباشرة، بعد عمليات التحقق من العنوان الخاصة بها. لا تتأثر التطبيقات الأخرى.");
         table.put("Sends at a different time each day, somewhere between When to send and Latest time.",
                 "يرسل في وقت مختلف كل يوم، في وقت ما بين وقت الإرسال وآخر وقت.");
         table.put("Sends one message a day to each person below at the time below, so your streaks keep going on days you don't open TikTok.",
@@ -6167,8 +6167,8 @@ final class L10nTranslationsAr {
                 "مساحة التخزين شبه ممتلئة. تم حفظ التسجيل في %1$s");
         table.put("Store TikTok thinks it came from",
                 "المتجر الذي يعتقد TikTok أنه قادم منه");
-        table.put("Stores the caption, creator, post date and link inside the video file, where media players can read them. Applies to saves made by Hushfeed.",
-                "يخزن الوصف واسم المنشئ وتاريخ النشر والرابط داخل ملف الفيديو، حيث يمكن لمشغلات الوسائط قراءتها. يسري على الحفظ الذي يتم عبر Hushfeed.");
+        table.put("Stores the caption, creator, post date and link inside the video file, where media players can read them. Applies to saves made by TikTok Ghost.",
+                "يخزن الوصف واسم المنشئ وتاريخ النشر والرابط داخل ملف الفيديو، حيث يمكن لمشغلات الوسائط قراءتها. يسري على الحفظ الذي يتم عبر TikTok Ghost.");
         table.put("Stories",
                 "القصص");
         table.put("Stories from accounts you don't follow leave the stories tray. Stories from accounts you follow stay.",
@@ -6207,8 +6207,8 @@ final class L10nTranslationsAr {
                 "الترجمات: %1$s");
         table.put("Support",
                 "الدعم");
-        table.put("Support Hushfeed",
-                "دعم Hushfeed");
+        table.put("Support TikTok Ghost",
+                "دعم TikTok Ghost");
         table.put("Swap lists",
                 "تبديل القائمتين");
         table.put("Swap the website in shared links",
@@ -6240,8 +6240,8 @@ final class L10nTranslationsAr {
                 "إشعارات النظام وغيرها");
         table.put("Tag saved videos with their details",
                 "إضافة تفاصيل إلى الفيديوهات المحفوظة");
-        table.put("Take Hushfeed out of TikTok's Settings and privacy. To open these settings, press and hold For You at the top of the feed, or Home if Long-press Home for Hushfeed settings is on. If neither press can open them, the row stays.",
-                "أخرج Hushfeed من الإعدادات والخصوصية في TikTok. لفتح هذه الإعدادات، اضغط باستمرار على «لك» أعلى الخلاصة، أو «الرئيسية» إذا كان خيار اضغط باستمرار على «الرئيسية» لفتح إعدادات Hushfeed قيد التشغيل. إذا لم يتمكن أي منهما من فتحها، يبقى الصف.");
+        table.put("Take TikTok Ghost out of TikTok's Settings and privacy. To open these settings, press and hold For You at the top of the feed, or Home if Long-press Home for TikTok Ghost settings is on. If neither press can open them, the row stays.",
+                "أخرج TikTok Ghost من الإعدادات والخصوصية في TikTok. لفتح هذه الإعدادات، اضغط باستمرار على «لك» أعلى الخلاصة، أو «الرئيسية» إذا كان خيار اضغط باستمرار على «الرئيسية» لفتح إعدادات TikTok Ghost قيد التشغيل. إذا لم يتمكن أي منهما من فتحها، يبقى الصف.");
         table.put("Take the Add comment bar off videos you open from a profile, a hashtag, a sound or search, so the video fills the screen down to the bottom. The comment button on the right still opens comments.",
                 "أزل شريط إضافة التعليق من الفيديوهات التي تفتحها من ملف شخصي أو هاشتاج أو صوت أو بحث، ليملأ الفيديو الشاشة حتى الأسفل. زر التعليقات على اليمين ما زال يفتح التعليقات.");
         table.put("Take the pulsing LIVE ring off profile pictures on the feed, in comments and on profiles. Tapping the picture of a creator who's live opens their profile instead of the LIVE.",
@@ -6300,8 +6300,8 @@ final class L10nTranslationsAr {
                 "اضغط لبدء الموجز");
         table.put("Tap to start, then scroll until the feed problem shows up and come back here to save it. The file has no captions or names, and videos and creators appear only as short codes. Read it before you share it.",
                 "انقر للبدء، ثم مرر حتى تظهر مشكلة الخلاصة وعد إلى هنا لحفظها. لا يحتوي الملف على أي أوصاف أو أسماء، وتظهر الفيديوهات والمنشئون فقط كرموز قصيرة. اقرأه قبل مشاركته.");
-        table.put("Tap, then go to the screen with what you want hidden. After %1$d seconds Hushfeed records how that screen is built, without any of its text, for the diagnostic report.",
-                "اضغط، ثم انتقل إلى الشاشة التي تريد إخفاء ما فيها. بعد %1$d ثانية يسجل Hushfeed كيفية بناء تلك الشاشة، دون أي نص منها، لتقرير التشخيص.");
+        table.put("Tap, then go to the screen with what you want hidden. After %1$d seconds TikTok Ghost records how that screen is built, without any of its text, for the diagnostic report.",
+                "اضغط، ثم انتقل إلى الشاشة التي تريد إخفاء ما فيها. بعد %1$d ثانية يسجل TikTok Ghost كيفية بناء تلك الشاشة، دون أي نص منها، لتقرير التشخيص.");
         table.put("Tapping a sticker someone sent you in a chat opens a box with Save media. Holding one of TikTok's own stickers in a chat puts Save media in its menu too. Turn this off to skip both.",
                 "النقر على ملصق أرسله لك شخص ما في محادثة يفتح صندوقا يحتوي على حفظ الوسائط. والضغط المطوّل على أحد ملصقات TikTok نفسه في محادثة يضع حفظ الوسائط في قائمته أيضًا. أوقف هذا الخيار لتجاوز الاثنين.");
         table.put("Tapping more under a video opens its comments with the whole caption at the top instead of spreading the caption over the video. A tap on the caption itself does the same. Photo posts keep TikTok's own page for this.",
@@ -6320,8 +6320,8 @@ final class L10nTranslationsAr {
                 "كلمات ملصقات النص");
         table.put("That JSON file doesn't contain the supported TikTok watch history.",
                 "ملف JSON هذا لا يحتوي على سجل مشاهدة TikTok المدعوم.");
-        table.put("That backup was written by a newer Hushfeed than this one. Nothing was altered.",
-                "تمت كتابة هذه النسخة الاحتياطية بواسطة Hushfeed أحدث من هذا. لم يتم تغيير أي شيء.");
+        table.put("That backup was written by a newer TikTok Ghost than this one. Nothing was altered.",
+                "تمت كتابة هذه النسخة الاحتياطية بواسطة TikTok Ghost أحدث من هذا. لم يتم تغيير أي شيء.");
         table.put("That creator is already in the list",
                 "هذا المنشئ موجود بالفعل في القائمة");
         table.put("That creator pattern could stall the feed, so it wasn't added: %1$s",
@@ -6332,8 +6332,8 @@ final class L10nTranslationsAr {
                 "هذا التصدير لا يتضمن فيديوهات أعجبتك أو مفضلة");
         table.put("That file has more than %1$s watch-history entries.",
                 "يحتوي ذلك الملف على أكثر من %1$s إدخال في سجل المشاهدة.");
-        table.put("That file is larger than %1$s MB. Choose a seen-history file saved by Hushfeed.",
-                "هذا الملف أكبر من %1$s MB. اختر ملف سجل مشاهدات محفوظاً بواسطة Hushfeed.");
+        table.put("That file is larger than %1$s MB. Choose a seen-history file saved by TikTok Ghost.",
+                "هذا الملف أكبر من %1$s MB. اختر ملف سجل مشاهدات محفوظاً بواسطة TikTok Ghost.");
         table.put("That file is larger than %1$s MB. Choose a smaller font file.",
                 "هذا الملف أكبر من %1$s MB. اختر ملف خط أصغر.");
         table.put("That file is larger than %1$s MB. Choose a smaller watch-history export.",
@@ -6355,8 +6355,8 @@ final class L10nTranslationsAr {
     }
 
     private static void fill51(Map<String, String> table) {
-        table.put("That file was saved by a newer Hushfeed. Update Hushfeed, then try again.",
-                "تم حفظ هذا الملف بواسطة إصدار أحدث من Hushfeed. قم بتحديث Hushfeed ثم حاول مرة أخرى.");
+        table.put("That file was saved by a newer TikTok Ghost. Update TikTok Ghost, then try again.",
+                "تم حفظ هذا الملف بواسطة إصدار أحدث من TikTok Ghost. قم بتحديث TikTok Ghost ثم حاول مرة أخرى.");
         table.put("That folder name has a character Android doesn't allow. Use letters, numbers, spaces or dashes.",
                 "يحتوي اسم ذلك المجلد على حرف لا يسمح به Android. استخدم الحروف والأرقام والمسافات أو الشرطات.");
         table.put("That is %1$d minutes today",
@@ -6383,12 +6383,12 @@ final class L10nTranslationsAr {
                 "هذه دقيقة واحدة اليوم");
         table.put("That is one video today",
                 "هذا فيديو واحد اليوم");
-        table.put("That isn't a Hushfeed settings backup. Nothing was altered.",
-                "هذه ليست نسخة احتياطية لإعدادات Hushfeed. لم يتغير أي شيء.");
+        table.put("That isn't a TikTok Ghost settings backup. Nothing was altered.",
+                "هذه ليست نسخة احتياطية لإعدادات TikTok Ghost. لم يتغير أي شيء.");
         table.put("That isn't a TikTok data export in JSON format. Choose user_data_tiktok.json or the zip it came in.",
                 "هذا ليس تصدير بيانات TikTok بتنسيق JSON. اختر user_data_tiktok.json أو ملف zip الذي وصل فيه.");
-        table.put("That isn't a seen-history file saved by Hushfeed. For TikTok's own data export, use Import watch history.",
-                "هذا ليس ملف سجل مشاهدة محفوظا بواسطة Hushfeed. لتصدير بيانات TikTok الخاصة، استخدم استيراد سجل المشاهدة.");
+        table.put("That isn't a seen-history file saved by TikTok Ghost. For TikTok's own data export, use Import watch history.",
+                "هذا ليس ملف سجل مشاهدة محفوظا بواسطة TikTok Ghost. لتصدير بيانات TikTok الخاصة، استخدم استيراد سجل المشاهدة.");
         table.put("That isn't an app name. Try something like com.example.downloader, or leave the box empty to keep saving in TikTok.",
                 "هذا ليس اسم تطبيق. جرب شيئا مثل com.example.downloader، أو اترك الحقل فارغا لمواصلة الحفظ في TikTok.");
         table.put("That list has too many entries. Keep it to %1$s or fewer.",
@@ -6407,10 +6407,10 @@ final class L10nTranslationsAr {
                 "إعداد مسبق غير معروف. اختر غيره.");
         table.put("That seen-history file is damaged or was edited. Nothing was restored.",
                 "ملف سجل المشاهدات تالف أو تم تعديله. لم تتم استعادة أي شيء.");
-        table.put("That settings backup contains a feed rule list larger than Hushfeed accepts. Nothing was altered.",
-                "تحتوي نسخة الإعدادات الاحتياطية هذه على قائمة قواعد الخلاصة أكبر مما يقبله Hushfeed. لم يتم تغيير أي شيء.");
-        table.put("That settings backup holds a value Hushfeed can't read. Nothing was altered.",
-                "نسخة الإعدادات الاحتياطية هذه تحتوي على قيمة لا يستطيع Hushfeed قراءتها. لم يتم تغيير أي شيء.");
+        table.put("That settings backup contains a feed rule list larger than TikTok Ghost accepts. Nothing was altered.",
+                "تحتوي نسخة الإعدادات الاحتياطية هذه على قائمة قواعد الخلاصة أكبر مما يقبله TikTok Ghost. لم يتم تغيير أي شيء.");
+        table.put("That settings backup holds a value TikTok Ghost can't read. Nothing was altered.",
+                "نسخة الإعدادات الاحتياطية هذه تحتوي على قيمة لا يستطيع TikTok Ghost قراءتها. لم يتم تغيير أي شيء.");
         table.put("That settings backup holds more Feature Gate Lab rules than the Lab takes. Nothing was altered.",
                 "تحتوي نسخة الإعدادات الاحتياطية هذه على قواعد Feature Gate Lab أكثر مما يقبله المختبر. لم يتم تغيير أي شيء.");
         table.put("That settings backup is damaged or only partly downloaded. Nothing was altered.",
@@ -6419,8 +6419,8 @@ final class L10nTranslationsAr {
                 "تلك النسخة الاحتياطية من الإعدادات غير مكتملة، لذا ربما تكون مقتطعة. لم يتم تغيير أي شيء.");
         table.put("That settings change didn't go through. Nothing was altered.",
                 "لم يتم تطبيق تغيير الإعدادات هذا. لم يتم تغيير أي شيء.");
-        table.put("That sticker is in a format Hushfeed can't read",
-                "هذا الملصق بصيغة لا يمكن لـ Hushfeed قراءتها");
+        table.put("That sticker is in a format TikTok Ghost can't read",
+                "هذا الملصق بصيغة لا يمكن لـ TikTok Ghost قراءتها");
         table.put("That watch-history file is damaged. Nothing was imported.",
                 "ملف سجل المشاهدة تالف. لم يتم استيراد أي شيء.");
         table.put("The Activity row of likes and comments on your posts leaves the Inbox. Notifications about them still arrive.",
@@ -6455,8 +6455,8 @@ final class L10nTranslationsAr {
                 "يبقى صف الحسابات المقترحة أسفل زر المتابعة في الملف الشخصي ظاهرًا، لتجد حسابات مشابهة بعد أن تتابع شخصًا.");
         table.put("The Tako assistant's conversation leaves the Inbox list. The Tako bubble on the feed has its own switch under Feed tabs.",
                 "تغادر محادثة مساعد Tako قائمة صندوق الوارد. فقاعة Tako في الخلاصة لها مفتاح خاص بها ضمن تبويبات الخلاصة.");
-        table.put("The Translate comments button in a LIVE room also needs a Japanese SIM. Turn on Override SIM details in Hushfeed settings > Region, set SIM country preset to Japan, NTT DOCOMO (44010), then restart TikTok.",
-                "زر «ترجمة التعليقات» في غرفة LIVE يحتاج أيضًا إلى شريحة SIM يابانية. فعّل تجاوز تفاصيل SIM في إعدادات Hushfeed > المنطقة، واضبط إعداد الدولة لبطاقة SIM على Japan، NTT DOCOMO (44010)، ثم أعد تشغيل TikTok.");
+        table.put("The Translate comments button in a LIVE room also needs a Japanese SIM. Turn on Override SIM details in TikTok Ghost settings > Region, set SIM country preset to Japan, NTT DOCOMO (44010), then restart TikTok.",
+                "زر «ترجمة التعليقات» في غرفة LIVE يحتاج أيضًا إلى شريحة SIM يابانية. فعّل تجاوز تفاصيل SIM في إعدادات TikTok Ghost > المنطقة، واضبط إعداد الدولة لبطاقة SIM على Japan، NTT DOCOMO (44010)، ثم أعد تشغيل TikTok.");
         table.put("The Widget circle at the end of the stories tray goes. TikTok's home screen widget still works.",
                 "تختفي دائرة الأداة (Widget) في نهاية شريط القصص. تبقى أداة TikTok على الشاشة الرئيسية تعمل.");
         table.put("The accounts TikTok suggests you follow no longer take up rows in the Inbox.",
@@ -6522,8 +6522,8 @@ final class L10nTranslationsAr {
                 "ما يزال تطبيق الملفات يحتفظ بالملف الأخير. حاول مرة أخرى عندما يحرره، أو أعد تشغيل TikTok.");
         table.put("The file couldn't be saved. Try again.",
                 "تعذّر حفظ الملف. حاول مرة أخرى.");
-        table.put("The file hushfeed-safe-mode couldn't be removed. Delete it from TikTok's folder under Android/data to turn Hushfeed back on.",
-                "تعذرت إزالة الملف hushfeed-safe-mode. احذفه من مجلد TikTok الموجود ضمن Android/data لإعادة تشغيل Hushfeed.");
+        table.put("The file hushfeed-safe-mode couldn't be removed. Delete it from TikTok's folder under Android/data to turn TikTok Ghost back on.",
+                "تعذرت إزالة الملف hushfeed-safe-mode. احذفه من مجلد TikTok الموجود ضمن Android/data لإعادة تشغيل TikTok Ghost.");
         table.put("The frame couldn't be read. Try again.",
                 "تعذر قراءة الإطار. حاول مرة أخرى.");
         table.put("The frame couldn't be saved. Try again.",
@@ -6685,8 +6685,8 @@ final class L10nTranslationsAr {
                 "هذا الملف ليس تصديرًا للقيم المحملة");
         table.put("This gate type isn't supported",
                 "نوع البوابة هذا غير مدعوم");
-        table.put("This key isn't in Hushfeed's list, so its type can't be checked. Reset the override.",
-                "هذا المفتاح غير موجود في قائمة Hushfeed، لذا لا يمكن التحقق من نوعه. أعد تعيين التجاوز.");
+        table.put("This key isn't in TikTok Ghost's list, so its type can't be checked. Reset the override.",
+                "هذا المفتاح غير موجود في قائمة TikTok Ghost، لذا لا يمكن التحقق من نوعه. أعد تعيين التجاوز.");
         table.put("This key touches account safety. Forcing it can change login, region, payment or security checks.",
                 "يؤثر هذا المفتاح على أمان الحساب. قد يؤدي فرضه إلى تغيير فحوصات تسجيل الدخول أو المنطقة أو الدفع أو الأمان.");
         table.put("This line opens a rule and doesn't finish it: %1$s. Write two phrases as \"a\" & \"b\" for both, or \"a\" !& \"b\" for the first without the second.",
@@ -6762,8 +6762,8 @@ final class L10nTranslationsAr {
                 "يتحقق TikTok من كيفية توقيعه وتثبيته. يجيب هذا الإعداد عن تلك الفحوصات بالطريقة التي ستفعلها نسخة Play Store. جربه إذا كانت المتابعات أو الإعجابات تلغى من تلقاء نفسها بعد التحديث. قد لا يفيد، لأن TikTok لديه فحوصات أخرى.");
         table.put("TikTok closed during these saves",
                 "تم إغلاق TikTok أثناء هذه الحفظات");
-        table.put("TikTok closed three times within a minute of starting, so Hushfeed paused itself. Your settings stay as they are.",
-                "أغلق TikTok ثلاث مرات خلال دقيقة من التشغيل، لذا أوقف Hushfeed نفسه مؤقتا. إعداداتك تبقى كما هي.");
+        table.put("TikTok closed three times within a minute of starting, so TikTok Ghost paused itself. Your settings stay as they are.",
+                "أغلق TikTok ثلاث مرات خلال دقيقة من التشغيل، لذا أوقف TikTok Ghost نفسه مؤقتا. إعداداتك تبقى كما هي.");
         table.put("TikTok closed. What was recorded is saved to %1$s",
                 "تم إغلاق TikTok. تم حفظ ما تم تسجيله في %1$s");
         table.put("TikTok closes at %1$s",
@@ -6887,8 +6887,8 @@ final class L10nTranslationsAr {
                 "يختار خادم TikTok الجودات التي يمكن بث LIVE الألعاب بها، وتحصل بعض الهواتف على أقل مما تستطيع. أثناء إعداد LIVE، يخبر هذا خادم LIVE أن لديك Galaxy S25 Ultra. لا يزال تسجيل الدخول وكل شيء آخر يريان هاتفك الحقيقي. قد تتقطع جودة لا يستطيع هاتفك مجاراتها.");
         table.put("TikTok's servers keep sending it new settings, which is how it tests new layouts and features on people. With this on, TikTok keeps the ones it has now and ignores new ones. If something in TikTok stops working, turn this off so it can get fixes.",
                 "تستمر خوادم TikTok في إرسال إعدادات جديدة إليه، وهكذا يختبر تخطيطات وميزات جديدة على الناس. مع تفعيل هذا، يحتفظ TikTok بالإعدادات الحالية ويتجاهل الجديدة. إذا توقف شيء في TikTok عن العمل، فقم بإيقاف هذا حتى يتمكن من الحصول على الإصلاحات.");
-        table.put("TikTok's servers pick which country's TikTok you get by the SIM they're told about. Hushfeed tells them your real SIM so pictures load where you are, except in countries where TikTok is blocked or restricted. Turn this on if your region won't change or you can't post. Pictures may then not load without a VPN.",
-                "تختار خوادم TikTok نسخة البلد التي تحصل عليها من TikTok حسب شريحة SIM التي تُبلَّغ بها. يبلغها Hushfeed بشريحتك الحقيقية لكي تُحمَّل الصور حيث أنت، إلا في البلدان التي يكون فيها TikTok محظورًا أو مقيّدًا. فعّل هذا إذا لم تتغير منطقتك أو لم تتمكن من النشر. قد لا تُحمَّل الصور حينها دون VPN.");
+        table.put("TikTok's servers pick which country's TikTok you get by the SIM they're told about. TikTok Ghost tells them your real SIM so pictures load where you are, except in countries where TikTok is blocked or restricted. Turn this on if your region won't change or you can't post. Pictures may then not load without a VPN.",
+                "تختار خوادم TikTok نسخة البلد التي تحصل عليها من TikTok حسب شريحة SIM التي تُبلَّغ بها. يبلغها TikTok Ghost بشريحتك الحقيقية لكي تُحمَّل الصور حيث أنت، إلا في البلدان التي يكون فيها TikTok محظورًا أو مقيّدًا. فعّل هذا إذا لم تتغير منطقتك أو لم تتمكن من النشر. قد لا تُحمَّل الصور حينها دون VPN.");
         table.put("TikTok's size",
                 "حجم TikTok");
         table.put("TikTok's total: %1$s. Filtered accounts: %2$s.",
@@ -6986,8 +6986,8 @@ final class L10nTranslationsAr {
                 "أعد المحاولة، أو عد إلى TikTok.");
         table.put("Turn Clear display on or off",
                 "تشغيل «عرض نظيف» أو إيقافه");
-        table.put("Turn Hushfeed back on",
-                "أعد تشغيل Hushfeed");
+        table.put("Turn TikTok Ghost back on",
+                "أعد تشغيل TikTok Ghost");
         table.put("Turn off %1$s first.",
                 "قم بإيقاف %1$s أولا.");
         table.put("Turn off Line them up over the right column to move it",
@@ -7324,8 +7324,8 @@ final class L10nTranslationsAr {
                 "مستوى الصوت");
         table.put("Wait a day to loosen the budget",
                 "انتظر يومًا قبل تخفيف الميزانية");
-        table.put("Wait a day to loosen the budget is on, so Hushfeed stays on",
-                "انتظر يومًا قبل تخفيف الميزانية مفعل، لذا يبقى Hushfeed مفعل");
+        table.put("Wait a day to loosen the budget is on, so TikTok Ghost stays on",
+                "انتظر يومًا قبل تخفيف الميزانية مفعل، لذا يبقى TikTok Ghost مفعل");
         table.put("Wait before hiding the controls.",
                 "انتظر قبل إخفاء عناصر التحكم.");
         table.put("Wait for loading to finish",
@@ -7373,8 +7373,8 @@ final class L10nTranslationsAr {
                 "ما الجديد");
         table.put("What's new on TikTok",
                 "الجديد على TikTok");
-        table.put("When Copy link gives a short vt.tiktok.com or vm.tiktok.com link, Hushfeed opens it once in the background to find the full video link and copies that instead. TikTok sees that visit, and it connects directly even when a proxy is on. Links you send to another app go out as they were.",
-                "عندما يعطي نسخ الرابط رابطًا قصيرًا vt.tiktok.com أو vm.tiktok.com، يفتحه Hushfeed مرة واحدة في الخلفية ليجد رابط الفيديو الكامل وينسخه بدلاً منه. يرى TikTok تلك الزيارة، ويتصل مباشرة حتى عند تفعيل وكيل. الروابط التي ترسلها إلى تطبيق آخر تخرج كما كانت.");
+        table.put("When Copy link gives a short vt.tiktok.com or vm.tiktok.com link, TikTok Ghost opens it once in the background to find the full video link and copies that instead. TikTok sees that visit, and it connects directly even when a proxy is on. Links you send to another app go out as they were.",
+                "عندما يعطي نسخ الرابط رابطًا قصيرًا vt.tiktok.com أو vm.tiktok.com، يفتحه TikTok Ghost مرة واحدة في الخلفية ليجد رابط الفيديو الكامل وينسخه بدلاً منه. يرى TikTok تلك الزيارة، ويتصل مباشرة حتى عند تفعيل وكيل. الروابط التي ترسلها إلى تطبيق آخر تخرج كما كانت.");
         table.put("When TikTok is in dark mode, the list of collections you get by holding the Favorites button is dark too instead of white.",
                 "عندما يكون TikTok في الوضع الداكن، تكون قائمة المجموعات التي تحصل عليها بالضغط مع الاستمرار على زر المفضلات داكنة أيضا بدلا من البيضاء.");
         table.put("When TikTok requests this key, return the selected value below",
@@ -7411,8 +7411,8 @@ final class L10nTranslationsAr {
                 "مكان عرض الوقت");
         table.put("While Clear display is on, also hide the progress bar, the close button and the pause and speed buttons at the bottom. You can still drag along the bottom edge to move through the video. To leave Clear display, press and hold the video and tap Restore display, or pinch the screen.",
                 "أثناء تفعيل عرض نظيف، أخفِ أيضًا شريط التقدم وزر الإغلاق وزرَي الإيقاف المؤقت والسرعة في الأسفل. لا يزال بإمكانك السحب على طول الحافة السفلية للتنقل عبر الفيديو. لمغادرة عرض نظيف، اضغط مطولاً على الفيديو وانقر على استعادة العرض، أو اقرص الشاشة.");
-        table.put("While diagnostic logging is on, a message names the part of Hushfeed that failed. Off keeps failures in the report only.",
-                "أثناء تشغيل تسجيل التشخيص، تظهر رسالة تسمي الجزء الذي فشل من Hushfeed. عند إيقاف التشغيل، تظل الأعطال في التقرير فقط.");
+        table.put("While diagnostic logging is on, a message names the part of TikTok Ghost that failed. Off keeps failures in the report only.",
+                "أثناء تشغيل تسجيل التشخيص، تظهر رسالة تسمي الجزء الذي فشل من TikTok Ghost. عند إيقاف التشغيل، تظل الأعطال في التقرير فقط.");
         table.put("While the controls are invisible on the main feed, the creator's name, the caption and the music line stay in sight.",
                 "بينما تكون عناصر التحكم غير مرئية في الخلاصة الرئيسية، يظل اسم المنشئ والتسمية التوضيحية وسطر الموسيقى ظاهرين.");
         table.put("While you hold a video, slide left or right to step through the speed menu's speeds, and a bubble shows the one you're on. Your next hold starts there. Letting go goes back to normal. A pull-down lock keeps the speed you slid to. On a locked video, letting go locks the new speed.",
@@ -7548,16 +7548,16 @@ final class L10nTranslationsAr {
                 "الرمز الرقمي لمشغلك، مثل 310260.");
         table.put("Your other app",
                 "تطبيقك الآخر");
-        table.put("Your other app is the one set in Send links to another app. With Hushfeed, the hold saves here even when that's set. With Your other app, only the hold sends the link there and every other save stays here.",
-                "تطبيقك الآخر هو المحدد في إرسال الروابط إلى تطبيق آخر. مع Hushfeed، يحفظ الضغط المطول هنا حتى عند ضبط ذلك. مع تطبيقك الآخر، يرسل الضغط المطول وحده الرابط إلى هناك وتبقى كل عمليات الحفظ الأخرى هنا.");
+        table.put("Your other app is the one set in Send links to another app. With TikTok Ghost, the hold saves here even when that's set. With Your other app, only the hold sends the link there and every other save stays here.",
+                "تطبيقك الآخر هو المحدد في إرسال الروابط إلى تطبيق آخر. مع TikTok Ghost، يحفظ الضغط المطول هنا حتى عند ضبط ذلك. مع تطبيقك الآخر، يرسل الضغط المطول وحده الرابط إلى هناك وتبقى كل عمليات الحفظ الأخرى هنا.");
         table.put("Your phone's share sheet",
                 "قائمة المشاركة في هاتفك");
         table.put("Your seen history changed before the import finished. Choose the file again.",
                 "تغير سجل المشاهدات لديك قبل اكتمال الاستيراد. اختر الملف مرة أخرى.");
         table.put("Your settings",
                 "إعداداتك");
-        table.put("Zero means no limit. Counts the videos Hushfeed advanced past for you, not the ones you swiped yourself, and starts again when the feed is rebuilt or you change this number.",
-                "الصفر يعني بلا حد. يحسب الفيديوهات التي تجاوزها Hushfeed نيابة عنك، وليس التي مررتها بنفسك، ويبدأ العد من جديد عند إعادة بناء الخلاصة أو عند تغيير هذا الرقم.");
+        table.put("Zero means no limit. Counts the videos TikTok Ghost advanced past for you, not the ones you swiped yourself, and starts again when the feed is rebuilt or you change this number.",
+                "الصفر يعني بلا حد. يحسب الفيديوهات التي تجاوزها TikTok Ghost نيابة عنك، وليس التي مررتها بنفسك، ويبدأ العد من جديد عند إعادة بناء الخلاصة أو عند تغيير هذا الرقم.");
         table.put("Zero means the way out of the hold is always there. Any other number is how many times a day it works. Once they're used up, the hold stays until the day starts over. Ignored while the budget is locked, which removes the way out.",
                 "الصفر يعني أن مخرج التثبيت موجود دائمًا. أي رقم آخر هو عدد مرات عمله في اليوم. عند نفادها، يبقى التثبيت حتى يبدأ يوم جديد. يتم تجاهله عندما تكون الميزانية مقفلة، مما يزيل المخرج.");
         table.put("Zero shows the notice and leaves the feed alone. Anything else covers the feed for that many minutes once a budget is reached. Messages, profiles and search keep working, and nothing in the feed is thrown away.",
@@ -7568,8 +7568,8 @@ final class L10nTranslationsAr {
                 "الصفر يوقف هذه الميزة. بعد هذا العدد من الدقائق دون لمس الشاشة، يتوقف الفيديو وينتقل TikTok إلى الخلفية، عندما تغفو أثناء المشاهدة. أي لمسة تعيد بدء الانتظار.");
         table.put("Zero switches this off. Count the minutes the player spends running in the feed. Time on messages, a profile or search doesn't count.",
                 "الصفر يوقف هذا الخيار. يحسب الدقائق التي يعمل فيها المشغل في الخلاصة. الوقت في الرسائل أو الملف الشخصي أو البحث لا يُحسب.");
-        table.put("Zero switches this off. Counts every video that comes up in the feed and tells you when you reach the limit. Separate from the auto-advance session limit under Playback, which counts only videos Hushfeed moved past for you.",
-                "الصفر يوقف هذا. يحسب كل فيديو يظهر في الخلاصة ويخبرك عند وصولك إلى الحد. منفصل عن حد جلسة «التقدم التلقائي» ضمن «التشغيل»، الذي يحسب فقط مقاطع الفيديو التي تجاوزها Hushfeed نيابة عنك.");
+        table.put("Zero switches this off. Counts every video that comes up in the feed and tells you when you reach the limit. Separate from the auto-advance session limit under Playback, which counts only videos TikTok Ghost moved past for you.",
+                "الصفر يوقف هذا. يحسب كل فيديو يظهر في الخلاصة ويخبرك عند وصولك إلى الحد. منفصل عن حد جلسة «التقدم التلقائي» ضمن «التشغيل»، الذي يحسب فقط مقاطع الفيديو التي تجاوزها TikTok Ghost نيابة عنك.");
         table.put("Zero switches this off. The first time the feed opens after TikTok starts or comes back from the background, a countdown covers it for that many seconds before you can continue, or leave. Messages, profiles and search open without it.",
                 "الصفر يوقف هذا. أول مرة تفتح فيها الخلاصة بعد بدء TikTok أو عودته من الخلفية، يغطيها عداد تنازلي لعدد الثواني المحدد قبل أن تتمكن من المتابعة أو المغادرة. تفتح الرسائل والملفات الشخصية والبحث بدونها.");
         table.put("autoplay auto play",

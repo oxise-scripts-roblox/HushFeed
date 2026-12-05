@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  */
 package app.morphe.extension.tiktok.playback;
@@ -84,7 +84,7 @@ import java.util.WeakHashMap;
  * <p>TikTok opens its LIVE window itself, and with this switch on that window is kept to the
  * room's video too (#413): TikTok leaves the room's chat, gifts and banners in it once the room
  * has been entered, and more come in as they arrive or as the arrows move to another room. Only
- * Hushfeed's own LIVE lines stay beside the video ({@link #keepInLiveWindow}).
+ * TikTok Ghost's own LIVE lines stay beside the video ({@link #keepInLiveWindow}).
  *
  * <p>Read when the reader leaves, so the switch needs no restart. Paused, it answers off.
  */
@@ -93,7 +93,7 @@ public final class PictureInPicture {
     /** The window's arrows (#413): the video before or after this one in the same pager. */
     static final String ACTION_PREVIOUS = "app.morphe.extension.tiktok.PICTURE_IN_PICTURE_PREVIOUS";
     static final String ACTION_NEXT = "app.morphe.extension.tiktok.PICTURE_IN_PICTURE_NEXT";
-    /** The window's Hushfeed menu button (#413), with {@link Settings#PICTURE_IN_PICTURE_MENU} on. */
+    /** The window's TikTok Ghost menu button (#413), with {@link Settings#PICTURE_IN_PICTURE_MENU} on. */
     static final String ACTION_MENU = "app.morphe.extension.tiktok.PICTURE_IN_PICTURE_MENU";
 
     /** TikTok's own vertical pager, the one the feed and a video's own page swipe through. */
@@ -148,7 +148,7 @@ public final class PictureInPicture {
     private static long openedAt;
     private static boolean readerPaused;
     private static final List<SetAside> setAside = new ArrayList<>();
-    /** What stays shown: the video, or in TikTok's LIVE window the room's videos and Hushfeed's LIVE lines. */
+    /** What stays shown: the video, or in TikTok's LIVE window the room's videos and TikTok Ghost's LIVE lines. */
     private static List<WeakReference<View>> asideKept = Collections.emptyList();
     private static WeakReference<View> asideRoot = new WeakReference<>(null);
     private static WeakReference<View> keptOn = new WeakReference<>(null);
@@ -163,7 +163,7 @@ public final class PictureInPicture {
     private static WeakReference<Activity> leftLiveWindow = new WeakReference<>(null);
     /** Whether this window's room page has been kept on its phone layout yet, for the log. */
     private static boolean phoneLayoutKept;
-    /** Hushfeed's own lines over a LIVE that stay in TikTok's LIVE window beside the video (#554). */
+    /** TikTok Ghost's own lines over a LIVE that stay in TikTok's LIVE window beside the video (#554). */
     private static final Map<View, Boolean> OWN_LIVE_VIEWS = new WeakHashMap<>();
     /**
      * A video in TikTok's LIVE window this many times smaller than the largest is a preview, not
@@ -281,7 +281,7 @@ public final class PictureInPicture {
         return SettingsStatus.pictureInPictureEnabled && Settings.PICTURE_IN_PICTURE.get();
     }
 
-    /** Whether the window shows the Hushfeed menu button (#413). */
+    /** Whether the window shows the TikTok Ghost menu button (#413). */
     static boolean menuWanted() {
         return Settings.PICTURE_IN_PICTURE_MENU.get();
     }
@@ -327,7 +327,7 @@ public final class PictureInPicture {
         onMove(1);
     }
 
-    /** Where the note that Hushfeed turned TikTok's own LIVE window on is kept. */
+    /** Where the note that TikTok Ghost turned TikTok's own LIVE window on is kept. */
     public static final String STATE = "hushfeed_picture_in_picture";
     static final String LIVE_WINDOW_OURS = "live_window_ours";
 
@@ -336,7 +336,7 @@ public final class PictureInPicture {
      * (#413). TikTok opens a small window for a LIVE only with that switch on, and it offers the
      * switch to viewers in one place, a prompt after buying coins on the web, so a LIVE left with
      * Keep watching in a small window on closed instead. The switch goes on with this one, and
-     * back off when this one is turned off, only if it was Hushfeed that turned it on. Never throws.
+     * back off when this one is turned off, only if it was TikTok Ghost that turned it on. Never throws.
      */
     public static Boolean liveWindowSwitch() {
         // A room page in front again is past any window it was in.
@@ -356,7 +356,7 @@ public final class PictureInPicture {
         }
     }
 
-    /** On with this switch; off when this switch is off and Hushfeed turned it on; else as it is. */
+    /** On with this switch; off when this switch is off and TikTok Ghost turned it on; else as it is. */
     static Boolean liveWindowSwitch(boolean on, boolean ours) {
         if (on) return Boolean.TRUE;
         return ours ? Boolean.FALSE : null;
@@ -436,7 +436,7 @@ public final class PictureInPicture {
         }
     }
 
-    /** Paused only while no Hushfeed window holds the feed; in the window the step plays on. */
+    /** Paused only while no TikTok Ghost window holds the feed; in the window the step plays on. */
     static boolean pageSelectPaused(boolean paused, boolean windowUp) {
         return paused && !windowUp;
     }
@@ -553,7 +553,7 @@ public final class PictureInPicture {
 
     /**
      * TikTok's own LIVE window opening or closing (#413). With this switch on, only the room's
-     * video and Hushfeed's LIVE lines stay in it, Watch LIVEs unseen on or off, and the rest comes
+     * video and TikTok Ghost's LIVE lines stay in it, Watch LIVEs unseen on or off, and the rest comes
      * back when the window closes or grows back into the room. With it off the window is TikTok's.
      */
     private static void followLiveWindow(Activity activity, boolean inWindow) {
@@ -1529,7 +1529,7 @@ public final class PictureInPicture {
     }
 
     /**
-     * Keeps {@code view}, one of Hushfeed's own lines over a LIVE, in TikTok's LIVE window beside
+     * Keeps {@code view}, one of TikTok Ghost's own lines over a LIVE, in TikTok's LIVE window beside
      * the video while it's shown (#554). Main thread only.
      */
     public static void keepInLiveWindow(View view) {
@@ -1827,7 +1827,7 @@ public final class PictureInPicture {
      * Sets aside every view showing beside the video and its parents, up to the window: the
      * captions, the right column, the tabs and the neighbouring cells. Each keeps what it was, and
      * {@link #bringBack} restores only those TikTok left alone meanwhile. In TikTok's LIVE window
-     * the room's videos and Hushfeed's LIVE lines stay ({@link #liveKept}).
+     * the room's videos and TikTok Ghost's LIVE lines stay ({@link #liveKept}).
      */
     static void setAside(View root) {
         List<View> kept = keptIn(root);
@@ -1954,7 +1954,7 @@ public final class PictureInPicture {
 
     /**
      * Sets aside what shows beside the kept views and their parents. A parent set aside earlier
-     * that holds a kept view now, a Hushfeed LIVE line shown after the window opened say, comes
+     * that holds a kept view now, a TikTok Ghost LIVE line shown after the window opened say, comes
      * back, and what's beside it goes instead.
      */
     private static void hideBeside(List<View> kept, View root) {
@@ -2141,7 +2141,7 @@ public final class PictureInPicture {
 
     @RequiresApi(26)
     private static RemoteAction menuAction(Context context) {
-        String label = L10n.t("Hushfeed menu");
+        String label = L10n.t("TikTok Ghost menu");
         return new RemoteAction(LivePipRecord.menuIcon(), label, label, pending(context, ACTION_MENU, 3));
     }
 
@@ -2152,7 +2152,7 @@ public final class PictureInPicture {
     }
 
     /**
-     * The window's menu button: Hushfeed's menu for the video playing there, in a task of its
+     * The window's menu button: TikTok Ghost's menu for the video playing there, in a task of its
      * own so the window stays up and keeps playing (#413).
      */
     static void onMenu() {

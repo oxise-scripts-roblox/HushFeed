@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  */
 package app.morphe.extension.tiktok.settings.preference;
@@ -345,15 +345,15 @@ public final class SeenHistoryFilePreference extends Preference {
         NumberFormat numbers = NumberFormat.getInstance();
         switch (((SeenHistoryFile.Rejected) failure).reason) {
             case TOO_LARGE: return L10n.f(context,
-                    "That file is larger than %1$s MB. Choose a seen-history file saved by Hushfeed.",
+                    "That file is larger than %1$s MB. Choose a seen-history file saved by TikTok Ghost.",
                     numbers.format(SeenHistoryFile.MAX_BYTES / (1024 * 1024)));
             case TOO_MANY: return L10n.f(context,
                     "That file lists more than %1$s videos. Nothing was restored.",
                     numbers.format(SeenHistoryFile.MAX_ROWS));
             case UNSUPPORTED: return L10n.t(context,
-                    "That isn't a seen-history file saved by Hushfeed. For TikTok's own data export, use Import watch history.");
+                    "That isn't a seen-history file saved by TikTok Ghost. For TikTok's own data export, use Import watch history.");
             case NEWER: return L10n.t(context,
-                    "That file was saved by a newer Hushfeed. Update Hushfeed, then try again.");
+                    "That file was saved by a newer TikTok Ghost. Update TikTok Ghost, then try again.");
             case DAMAGED: return L10n.t(context,
                     "That seen-history file is damaged or was edited. Nothing was restored.");
             default: return L10n.t(context, "Couldn't read that file. Choose it again.");
@@ -387,7 +387,7 @@ public final class SeenHistoryFilePreference extends Preference {
     private static void discardUnwritten(Context window, Uri uri) {
         Context context = window == null ? Utils.getContext() : window.getApplicationContext();
         ContentResolver resolver = context == null ? null : context.getContentResolver();
-        Utils.runOnOwnThread("Hushfeed-SeenHistoryCleanup",
+        Utils.runOnOwnThread("TikTok Ghost-SeenHistoryCleanup",
                 () -> DocumentOperation.removeUnsaved(resolver, uri, false));
     }
 
@@ -464,9 +464,9 @@ public final class SeenHistoryFilePreference extends Preference {
                             + "JSON file. Anyone who opens the file can see that viewing history.");
         }
         return handle != null
-                ? L10n.f(context, "Add a seen-history file saved by Hushfeed to the videos @%1$s has seen. "
+                ? L10n.f(context, "Add a seen-history file saved by TikTok Ghost to the videos @%1$s has seen. "
                         + "A video in both keeps the newer date.", handle)
-                : L10n.t(context, "Add a seen-history file saved by Hushfeed to this account's seen videos. "
+                : L10n.t(context, "Add a seen-history file saved by TikTok Ghost to this account's seen videos. "
                         + "A video in both keeps the newer date.");
     }
 

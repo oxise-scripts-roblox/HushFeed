@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  *
  * Built on icysymmetra/tiktok-patches-for-morphe (GPL-3.0).
@@ -296,8 +296,8 @@ final class L10nTranslationsZh_Hans {
                 "%1$s 已保存");
         table.put("%1$s you saved before are left out",
                 "已跳过 %1$s 个你之前保存过的视频");
-        table.put("%1$s · Hushfeed's list only",
-                "仅 %1$s · Hushfeed 的列表");
+        table.put("%1$s · TikTok Ghost's list only",
+                "仅 %1$s · TikTok Ghost 的列表");
         table.put("%1$s · current value only",
                 "%1$s · 仅当前值");
         table.put("%1$s · declared by TikTok",
@@ -421,8 +421,8 @@ final class L10nTranslationsZh_Hans {
                 "双击消息不再为其添加爱心。单击并长按即可像以前一样工作.");
         table.put("A few seconds",
                 "几秒钟");
-        table.put("A file named hushfeed-safe-mode in TikTok's folder under Android/data paused Hushfeed. Your settings stay as they are.",
-                "Android/data 下 TikTok 的文件夹中名为 hushfeed-safe-mode 的文件已暂停 Hushfeed。你的设置保持原样.");
+        table.put("A file named hushfeed-safe-mode in TikTok's folder under Android/data paused TikTok Ghost. Your settings stay as they are.",
+                "Android/data 下 TikTok 的文件夹中名为 hushfeed-safe-mode 的文件已暂停 TikTok Ghost。你的设置保持原样.");
         table.put("A forced value applies to this copy of TikTok whichever account is signed in. It can't get past a check the server makes.",
                 "无论登录哪个账号，强制值都会应用于 TikTok 的此副本。它无法通过服务器进行的检查.");
         table.put("A good place to stop, if you want one.",
@@ -508,8 +508,8 @@ final class L10nTranslationsZh_Hans {
                 "关于");
         table.put("About %1$s of storage at this limit",
                 "在此限制下大约有 %1$s 的存储空间");
-        table.put("About Hushfeed",
-                "关于Hushfeed");
+        table.put("About TikTok Ghost",
+                "关于TikTok Ghost");
         table.put("About overrides",
                 "关于覆盖");
         table.put("Above moves the caption and the buttons up a little so the time fits over the right end of the bar. When something else is in the way, the time goes beside the bar.",
@@ -579,10 +579,10 @@ final class L10nTranslationsZh_Hans {
                 "添加创作者");
         table.put("Add a line along the bottom of a sound's cover while its preview plays, with the time played and the preview's length. Tap or drag it to move through the preview.",
                 "在声音试听播放时，沿声音封面底部添加一条线，显示已播放时间和试听时长。点按或拖动它即可在试听中移动.");
-        table.put("Add a seen-history file saved by Hushfeed to the videos @%1$s has seen. A video in both keeps the newer date.",
-                "将 Hushfeed 保存的观看历史文件添加到 @%1$s 看过的视频中。两者中的视频都保留了最新的日期.");
-        table.put("Add a seen-history file saved by Hushfeed to this account's seen videos. A video in both keeps the newer date.",
-                "将 Hushfeed 保存的观看历史记录文件添加到此账号的观看视频中。两者中的视频都保留了最新的日期.");
+        table.put("Add a seen-history file saved by TikTok Ghost to the videos @%1$s has seen. A video in both keeps the newer date.",
+                "将 TikTok Ghost 保存的观看历史文件添加到 @%1$s 看过的视频中。两者中的视频都保留了最新的日期.");
+        table.put("Add a seen-history file saved by TikTok Ghost to this account's seen videos. A video in both keeps the newer date.",
+                "将 TikTok Ghost 保存的观看历史记录文件添加到此账号的观看视频中。两者中的视频都保留了最新的日期.");
         table.put("Add a separate button that skips videos using the current sound.",
                 "添加一个单独的按钮，使用当前声音跳过视频.");
         table.put("Add a thin line along the bottom of a video story that you can drag to go back or skip ahead. The time shows while you drag, and a tap on it still moves between stories.",
@@ -635,8 +635,8 @@ final class L10nTranslationsZh_Hans {
                 "在“喜欢”和“收藏”网格顶部添加一个搜索按钮。输入说明文字、创作者或音频中的一个词，只显示含有它的已加载视频.");
         table.put("Adds a Search tab after your last bottom tab. A tap opens TikTok's search, and Home, Friends, Inbox and Profile stay where they are. Search instead of Home replaces it while that's on.",
                 "在最后一个底部标签之后添加一个“搜索”标签。点击会打开 TikTok 的搜索，“首页”“朋友”“收件箱”和“个人主页”保持原位。开启“用搜索替换主页”时，它会取代这个标签.");
-        table.put("Adds a button to a LIVE's small window that opens Hushfeed's menu or your phone's share sheet while the LIVE keeps playing in the window. Nothing goes to TikTok, so it works with Ghost mode on.",
-                "在 LIVE 小窗口中添加一个按钮，打开 Hushfeed 菜单或手机的分享面板，LIVE 继续在窗口中播放。不会向 TikTok 发送任何内容，因此开启幽灵模式时也能使用.");
+        table.put("Adds a button to a LIVE's small window that opens TikTok Ghost's menu or your phone's share sheet while the LIVE keeps playing in the window. Nothing goes to TikTok, so it works with Ghost mode on.",
+                "在 LIVE 小窗口中添加一个按钮，打开 TikTok Ghost 菜单或手机的分享面板，LIVE 继续在窗口中播放。不会向 TikTok 发送任何内容，因此开启幽灵模式时也能使用.");
         table.put("Adds a button to the Favorites grid's top corner that starts your saved videos at a year or month you pick, so older saves load without scrolling past newer ones. Pick Newest saves there to go back.",
                 "在“收藏”网格的顶角添加一个按钮，让你收藏的视频从你选择的年份或月份开始，这样无需滑过较新的收藏就能加载较早的收藏。在那里选择“最新的收藏”即可返回.");
         table.put("Adds a button to the Liked grid's top corner that starts your likes at a year or month you pick, so older ones load without scrolling past newer ones. Pick Newest likes there to go back.",
@@ -653,8 +653,8 @@ final class L10nTranslationsZh_Hans {
                 "在 LIVE 房间添加一个自动点击按钮。点击它即可以稳定的节奏点击直播画面，再次点击即可停止。当你离开或滑到其他房间、离开 TikTok 或锁屏时，它也会停止.");
         table.put("Adds an Edit on this phone button under the @username on someone else's profile. Set their follower, following and likes counts, and pick a profile picture and a cover for them. The cover shows as a banner at the top of their profile, even if they never set one. It's all kept on this phone, nothing is sent to TikTok, and Use TikTok's in the editor puts a profile back.",
                 "在别人主页的 @用户名 下方加一个“在本机编辑”按钮。可以设置对方的粉丝、关注和获赞数，并为该账号挑选头像和封面。封面会作为横幅显示在对方主页顶部，即使对方从未设置过。所有内容都只保存在这部手机上，不会发送给 TikTok，编辑器里的“用 TikTok 的”可以让这个主页恢复原样.");
-        table.put("Adds an Export button to anyone's Followers and Following lists. It scrolls the list at a person's pace to load more accounts, then saves each one's username, name, user ID and follow status in Download/Hushfeed. A private list stays private, and anything that opens over the list, like a CAPTCHA, stops it.",
-                "在任何人的“追随者”和“正在关注”列表中添加导出按钮。它会以正常人的速度滚动列表来加载更多帐户，然后把每个帐户的用户名、名字、用户 ID 和关注状态保存到 Download/Hushfeed。私密列表仍然保持私密，任何在列表上方打开的内容（例如 CAPTCHA）都会让它停止.");
+        table.put("Adds an Export button to anyone's Followers and Following lists. It scrolls the list at a person's pace to load more accounts, then saves each one's username, name, user ID and follow status in Download/TikTok Ghost. A private list stays private, and anything that opens over the list, like a CAPTCHA, stops it.",
+                "在任何人的“追随者”和“正在关注”列表中添加导出按钮。它会以正常人的速度滚动列表来加载更多帐户，然后把每个帐户的用户名、名字、用户 ID 和关注状态保存到 Download/TikTok Ghost。私密列表仍然保持私密，任何在列表上方打开的内容（例如 CAPTCHA）都会让它停止.");
         table.put("Adds space between the videos on profile grids, on top of TikTok's own thin line. Use 0 for TikTok's spacing.",
                 "在个人资料网格的视频之间加上间距，叠加在 TikTok 自带的细线之上。用 0 保留 TikTok 的间距.");
         table.put("Adds the Main, Requests, Unread and Starred tabs above your chats, the ones TikTok gives creator accounts.",
@@ -895,8 +895,8 @@ final class L10nTranslationsZh_Hans {
                 "后台播放音频");
         table.put("Background play in the long-press menu",
                 "长按菜单中的后台播放");
-        table.put("Background play in the long-press menu is on in Hushfeed's Playback settings, so TikTok gets 1 for this key and an override here has no effect until that switch is off.",
-                "在 Hushfeed 的播放设置中，“长按菜单中的后台播放”处于打开状态，因此 TikTok 该键的值为 1，并且在该开关关闭之前，此处的覆盖不会产生任何效果.");
+        table.put("Background play in the long-press menu is on in TikTok Ghost's Playback settings, so TikTok gets 1 for this key and an override here has no effect until that switch is off.",
+                "在 TikTok Ghost 的播放设置中，“长按菜单中的后台播放”处于打开状态，因此 TikTok 该键的值为 1，并且在该开关关闭之前，此处的覆盖不会产生任何效果.");
         table.put("Backup and restore",
                 "备份和恢复");
         table.put("Badge picture",
@@ -998,8 +998,8 @@ final class L10nTranslationsZh_Hans {
                 "模糊强度");
         table.put("Blur the part of the video that sits behind the glass pill on the main feed, so it looks like frosted glass. Needs Liquid glass look and Android 12 and up.",
                 "在主信息流上，模糊玻璃条后面的那部分视频，让它看起来像磨砂玻璃。需要液态玻璃外观和 Android 12 及以上版本.");
-        table.put("Blur the video behind Hushfeed's notices so they look like frosted glass. Needs Android 12 and up. Away from a video they keep the plain dark look.",
-                "模糊 Hushfeed 通知后面的视频，让它们看起来像磨砂玻璃。需要 Android 12 及以上版本。不在视频上时，它们保持普通的深色外观.");
+        table.put("Blur the video behind TikTok Ghost's notices so they look like frosted glass. Needs Android 12 and up. Away from a video they keep the plain dark look.",
+                "模糊 TikTok Ghost 通知后面的视频，让它们看起来像磨砂玻璃。需要 Android 12 及以上版本。不在视频上时，它们保持普通的深色外观.");
         table.put("Blur the video behind the bar",
                 "模糊栏后面的视频");
         table.put("Bold",
@@ -1089,12 +1089,12 @@ final class L10nTranslationsZh_Hans {
                 "捕获信息流");
         table.put("Capturing. Find the problem, then come back to stop.",
                 "正在捕获。找到问题后返回此处即可停止.");
-        table.put("Changes in Hushfeed %1$s",
-                "Hushfeed %1$s 的变化");
+        table.put("Changes in TikTok Ghost %1$s",
+                "TikTok Ghost %1$s 的变化");
         table.put("Changes to %1$s at %2$s",
                 "更改为 %1$s（位于 %2$s）");
-        table.put("Check for Hushfeed updates",
-                "检查 Hushfeed 更新");
+        table.put("Check for TikTok Ghost updates",
+                "检查 TikTok Ghost 更新");
         table.put("Check for already-saved videos",
                 "检查已保存的视频");
         table.put("Check for updates",
@@ -1208,8 +1208,8 @@ final class L10nTranslationsZh_Hans {
                 "为视频上的描述、作者姓名和发布日期着色.");
         table.put("Colors the text drawn on the card itself. Automatic picks white or black, whichever stands out from the card.",
                 "为卡片本身上的文字上色。“自动”会选白色或黑色，哪种在卡片上更醒目就用哪种.");
-        table.put("Colors these settings and Hushfeed's own pop-ups.",
-                "为这些设置和 Hushfeed 自己的弹窗配色.");
+        table.put("Colors these settings and TikTok Ghost's own pop-ups.",
+                "为这些设置和 TikTok Ghost 自己的弹窗配色.");
         table.put("Comma separated names exactly as the row under a profile's bio shows them, such as TikTok Studio or Your orders. Restart TikTok to apply this.",
                 "逗号分隔的名称与个人资料简介下的行显示的名称完全相同，例如 TikTok Studio 或你的订单。重新启动 TikTok 以应用此操作.");
         table.put("Comment export failed",
@@ -1292,8 +1292,8 @@ final class L10nTranslationsZh_Hans {
                 "复制昵称");
         table.put("Copy only the comment text when using TikTok's copy comment action.",
                 "使用 TikTok 的复制评论操作时仅复制评论文本.");
-        table.put("Copy or save which patches and options this Hushfeed was built with.",
-                "复制或保存构建此 Hushfeed 所使用的补丁和选项.");
+        table.put("Copy or save which patches and options this TikTok Ghost was built with.",
+                "复制或保存构建此 TikTok Ghost 所使用的补丁和选项.");
         table.put("Copy quick report",
                 "复制快速报告");
         table.put("Copy report",
@@ -1714,14 +1714,14 @@ final class L10nTranslationsZh_Hans {
                 "将主信息流的浮动药丸绘制成玻璃效果，更浅、更透明，顶部边缘带有明亮的轮廓。需要浮动底栏.");
         table.put("Draws a dark shadow under the line's letters so it stays readable on bright videos.",
                 "在这一行文字下方绘制深色阴影，让它在明亮的视频上也清晰可读.");
-        table.put("Draws the comment sheet, the share sheet, a video's long-press menu, the profile's side menu and Hushfeed's own windows as glass in their own color, with a thin bright edge. On Android 12 and up what's behind them is blurred. Glass opacity and Pill corners set how solid and how round they are. A LIVE room's own panels stay as they are.",
-                "把评论面板、分享面板、视频长按菜单、个人主页侧边菜单以及 Hushfeed 自己的窗口显示为各自颜色的玻璃，并带有一圈细细的亮边。在 Android 12 及以上版本，它们后面的内容会被模糊。玻璃不透明度和药丸圆角决定它们有多不透明、有多圆。LIVE 直播间自己的面板保持原样.");
+        table.put("Draws the comment sheet, the share sheet, a video's long-press menu, the profile's side menu and TikTok Ghost's own windows as glass in their own color, with a thin bright edge. On Android 12 and up what's behind them is blurred. Glass opacity and Pill corners set how solid and how round they are. A LIVE room's own panels stay as they are.",
+                "把评论面板、分享面板、视频长按菜单、个人主页侧边菜单以及 TikTok Ghost 自己的窗口显示为各自颜色的玻璃，并带有一圈细细的亮边。在 Android 12 及以上版本，它们后面的内容会被模糊。玻璃不透明度和药丸圆角决定它们有多不透明、有多圆。LIVE 直播间自己的面板保持原样.");
         table.put("Draws the creator's name, the date, the caption and the music line over the video at this level, and they still take taps. At 100 they follow Fade the video controls. At 0 they're hidden.",
                 "以此级别在视频上显示创作者名称、日期、说明文字和音乐行，它们仍可点按。为 100 时跟随淡入淡出视频控件。为 0 时隐藏.");
         table.put("Draws the prompt to pull down and lock the hold speed like the floating bottom bar, a dark see-through pill, so the video shows behind it. It still turns white once letting go locks.",
                 "把下拉锁定保持速度的提示画成浮动底栏那样的深色透明药丸，让视频从后面透出来。松手即可锁定时，它仍会变成白色.");
-        table.put("Each area shows how many of the things Hushfeed looks for were found in this TikTok and how many are missing.",
-                "每个区域显示在这个 TikTok 中找到了 Hushfeed 寻找的东西以及丢失了多少东西.");
+        table.put("Each area shows how many of the things TikTok Ghost looks for were found in this TikTok and how many are missing.",
+                "每个区域显示在这个 TikTok 中找到了 TikTok Ghost 寻找的东西以及丢失了多少东西.");
         table.put("Each line on the Account facts sheet sits in a rounded bar of its own, its name small over its value, so long values are easier to read. Tap a bar to copy its value.",
                 "账号事实窗口中的每一行都放在单独的圆角条里，名称以小字显示在值的上方，长的值更容易看清。点按某个条即可复制它的值.");
         table.put("Each time TikTok starts, deletes the offline videos you've already watched, so the next download fills their places with new ones. A video counts as watched once it's been on screen.",
@@ -1792,8 +1792,8 @@ final class L10nTranslationsZh_Hans {
                 "错误");
         table.put("Español",
                 "Español");
-        table.put("Every line is hidden. Clear some boxes under Hide lines in Account facts in Hushfeed settings.",
-                "所有行都已隐藏。在 Hushfeed 设置的“隐藏账号事实中的行”里取消勾选一些项目.");
+        table.put("Every line is hidden. Clear some boxes under Hide lines in Account facts in TikTok Ghost settings.",
+                "所有行都已隐藏。在 TikTok Ghost 设置的“隐藏账号事实中的行”里取消勾选一些项目.");
         table.put("Everyone you follow follows you back",
                 "你关注的人都回关了你");
     }
@@ -1958,8 +1958,8 @@ final class L10nTranslationsZh_Hans {
                 "关注列表");
         table.put("Follows you",
                 "跟着你");
-        table.put("For Hushfeed's settings and messages. TikTok keeps its own language.",
-                "用于 Hushfeed 的设置和消息。TikTok 保持自己的语言.");
+        table.put("For TikTok Ghost's settings and messages. TikTok keeps its own language.",
+                "用于 TikTok Ghost 的设置和消息。TikTok 保持自己的语言.");
         table.put("For OLED screens. After 5 seconds without a touch, the buttons, caption and tabs over the video dim to the level below, and your next touch brings them back. Shift also moves everything on the feed a few pixels every 2 minutes.",
                 "适用于 OLED 屏幕。5 秒没有触摸后，视频上的按钮、标题和选项卡会变暗到下方设置的程度，你的下一次触摸会将它们恢复。Shift 还会每 2 分钟将信息流上的所有内容移动几个像素.");
         table.put("For You",
@@ -1996,8 +1996,8 @@ final class L10nTranslationsZh_Hans {
                 "忘记@%2$s 看过的视频.");
         table.put("Forget what has been counted today and end any hold. The budgets themselves are left alone.",
                 "忘记今天已计算的内容并结束任何保留。预算本身就不用管了.");
-        table.put("Forget which videos Hushfeed saved here, so the already-saved check starts over. The saved files and your settings stay. Turning the check off doesn't erase this record.",
-                "忘记 Hushfeed 保存在此处的视频，因此已保存的检查会重新开始。保存的文件和你的设置将保留。关闭检查并不会删除该记录.");
+        table.put("Forget which videos TikTok Ghost saved here, so the already-saved check starts over. The saved files and your settings stay. Turning the check off doesn't erase this record.",
+                "忘记 TikTok Ghost 保存在此处的视频，因此已保存的检查会重新开始。保存的文件和你的设置将保留。关闭检查并不会删除该记录.");
         table.put("Forgetting saved videos",
                 "忘记保存的视频");
         table.put("Forgotten. Tap to put them back.",
@@ -2153,8 +2153,8 @@ final class L10nTranslationsZh_Hans {
                 "隐藏公告板");
         table.put("Hide CAPTCHA popups",
                 "隐藏验证码弹出窗口");
-        table.put("Hide CAPTCHA popups in Hushfeed skips these",
-                "Hushfeed 的“隐藏验证码弹出窗口”可跳过此类验证");
+        table.put("Hide CAPTCHA popups in TikTok Ghost skips these",
+                "TikTok Ghost 的“隐藏验证码弹出窗口”可跳过此类验证");
         table.put("Hide Check your sources warnings",
                 "隐藏检查来源警告");
         table.put("Hide Find your contacts",
@@ -2206,8 +2206,8 @@ final class L10nTranslationsZh_Hans {
                 "隐藏 TikTok 搜索中的商店");
         table.put("Hide TikTok Shop posts from the feed, and the shop buttons under captions.",
                 "隐藏信息流中的 TikTok 商店帖子，以及说明文字下方的商店按钮.");
-        table.put("Hide TikTok's \"Search: ...\" banner above the comment count. This doesn't hide the comments or Hushfeed's comment-search box.",
-                "隐藏评论计数上方 TikTok 的“搜索：...”横幅。这不会隐藏评论或 Hushfeed 的评论搜索框.");
+        table.put("Hide TikTok's \"Search: ...\" banner above the comment count. This doesn't hide the comments or TikTok Ghost's comment-search box.",
+                "隐藏评论计数上方 TikTok 的“搜索：...”横幅。这不会隐藏评论或 TikTok Ghost 的评论搜索框.");
         table.put("Hide TikTok's Auto scroll button",
                 "隐藏 TikTok 的自动滚动按钮");
         table.put("Hide TikTok's short drama episodes and the cards that promote them.",
@@ -2426,8 +2426,8 @@ final class L10nTranslationsZh_Hans {
                 "隐藏全屏按钮");
         table.put("Hide the Full screen button over videos. Playback and automatic rotation keep working as before.",
                 "隐藏视频上的全屏按钮。播放和自动旋转继续像以前一样工作.");
-        table.put("Hide the Hushfeed row",
-                "隐藏 Hushfeed 入口");
+        table.put("Hide the TikTok Ghost row",
+                "隐藏 TikTok Ghost 入口");
         table.put("Hide the Inbox search button",
                 "隐藏收件箱搜索按钮");
         table.put("Hide the LIVE bubble",
@@ -2734,44 +2734,44 @@ final class L10nTranslationsZh_Hans {
                 "每个边缘条的宽度，以屏幕宽度的百分比表示.");
         table.put("Hue",
                 "色相");
-        table.put("Hushfeed",
-                "Hushfeed");
-        table.put("Hushfeed %1$s is out",
-                "Hushfeed %1$s 已发布");
-        table.put("Hushfeed blocked TikTok's reports here. It hasn't confirmed that you stay off viewer lists.",
-                "Hushfeed 在此屏蔽了 TikTok 的报告。它尚未确认你是否不在观看者列表中.");
-        table.put("Hushfeed can't read the creator pattern %1$s",
-                "Hushfeed 无法读取创建者模式 %1$s");
-        table.put("Hushfeed is active",
-                "Hushfeed 处于活动状态");
-        table.put("Hushfeed is paused",
-                "Hushfeed 已暂停");
-        table.put("Hushfeed is paused. Ghost mode isn't active.",
-                "Hushfeed 已暂停。幽灵模式未激活.");
-        table.put("Hushfeed language",
-                "Hushfeed 语言");
-        table.put("Hushfeed menu",
-                "Hushfeed 菜单");
-        table.put("Hushfeed menu in the small window",
-                "小窗口中的 Hushfeed 菜单");
-        table.put("Hushfeed turns back on when TikTok restarts.",
-                "当 TikTok 重新启动时，Hushfeed 将重新打开.");
-        table.put("Hushfeed's downloader doesn't fill this in, so it's kept as typed: %1$s",
-                "Hushfeed 的下载器不会填写此内容，因此它保留为键入的内容：%1$s");
-        table.put("Hushfeed's downloader: %1$s",
-                "Hushfeed 的下载器：%1$s");
-        table.put("Hushfeed's menu switches the stream quality, records, copies the host's username, shares the LIVE and sets the recording quality. The share sheet has Record too on Android 14 or later.",
-                "Hushfeed 菜单可以切换直播画质、录制、复制主播的用户名、分享 LIVE 并设置录制画质。在 Android 14 或更高版本上，分享面板也有记录.");
-        table.put("Hushfeed's switches are paused. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay.",
-                "Hushfeed 的开关已暂停。你的设置将保持保存。修补时所做的更改（例如应用程序的名称或图标）将保留.");
+        table.put("TikTok Ghost",
+                "TikTok Ghost");
+        table.put("TikTok Ghost %1$s is out",
+                "TikTok Ghost %1$s 已发布");
+        table.put("TikTok Ghost blocked TikTok's reports here. It hasn't confirmed that you stay off viewer lists.",
+                "TikTok Ghost 在此屏蔽了 TikTok 的报告。它尚未确认你是否不在观看者列表中.");
+        table.put("TikTok Ghost can't read the creator pattern %1$s",
+                "TikTok Ghost 无法读取创建者模式 %1$s");
+        table.put("TikTok Ghost is active",
+                "TikTok Ghost 处于活动状态");
+        table.put("TikTok Ghost is paused",
+                "TikTok Ghost 已暂停");
+        table.put("TikTok Ghost is paused. Ghost mode isn't active.",
+                "TikTok Ghost 已暂停。幽灵模式未激活.");
+        table.put("TikTok Ghost language",
+                "TikTok Ghost 语言");
+        table.put("TikTok Ghost menu",
+                "TikTok Ghost 菜单");
+        table.put("TikTok Ghost menu in the small window",
+                "小窗口中的 TikTok Ghost 菜单");
+        table.put("TikTok Ghost turns back on when TikTok restarts.",
+                "当 TikTok 重新启动时，TikTok Ghost 将重新打开.");
+        table.put("TikTok Ghost's downloader doesn't fill this in, so it's kept as typed: %1$s",
+                "TikTok Ghost 的下载器不会填写此内容，因此它保留为键入的内容：%1$s");
+        table.put("TikTok Ghost's downloader: %1$s",
+                "TikTok Ghost 的下载器：%1$s");
+        table.put("TikTok Ghost's menu switches the stream quality, records, copies the host's username, shares the LIVE and sets the recording quality. The share sheet has Record too on Android 14 or later.",
+                "TikTok Ghost 菜单可以切换直播画质、录制、复制主播的用户名、分享 LIVE 并设置录制画质。在 Android 14 或更高版本上，分享面板也有记录.");
+        table.put("TikTok Ghost's switches are paused. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay.",
+                "TikTok Ghost 的开关已暂停。你的设置将保持保存。修补时所做的更改（例如应用程序的名称或图标）将保留.");
         table.put("Icon changed",
                 "图标已更改");
         table.put("Identify the song with Shazam",
                 "用 Shazam 识别歌曲");
         table.put("If that name is taken, Android adds a number to the new file.",
                 "如果该名称已被使用，Android 会向新文件添加一个数字.");
-        table.put("If that name is taken, Hushfeed adds a number to the new file.",
-                "如果该名称已被使用，Hushfeed 会向新文件添加一个数字.");
+        table.put("If that name is taken, TikTok Ghost adds a number to the new file.",
+                "如果该名称已被使用，TikTok Ghost 会向新文件添加一个数字.");
         table.put("If the feed's video blinks as you swipe with See-through bottom bar on, this draws it inside TikTok instead of on a layer of its own. It can use a little more battery. Needs See-through bottom bar.",
                 "如果开启透明底栏后滑动时视频闪烁，此项会把视频直接绘制在 TikTok 内，而不是单独的图层上。可能会稍微多耗一点电。需要透明底栏.");
         table.put("Import a font file",
@@ -2897,8 +2897,8 @@ final class L10nTranslationsZh_Hans {
                 "照片保持 TikTok 发送时的格式");
         table.put("Keep playing in the background",
                 "继续在后台播放");
-        table.put("Keep playing in the background is on in Hushfeed's Playback settings, so TikTok gets 2 for this key and an override here has no effect until that switch is off.",
-                "在 Hushfeed 的播放设置中，“继续在后台播放”处于打开状态，因此 TikTok 该键的值为 2，并且在该开关关闭之前，此处的覆盖不会产生任何效果.");
+        table.put("Keep playing in the background is on in TikTok Ghost's Playback settings, so TikTok gets 2 for this key and an override here has no effect until that switch is off.",
+                "在 TikTok Ghost 的播放设置中，“继续在后台播放”处于打开状态，因此 TikTok 该键的值为 2，并且在该开关关闭之前，此处的覆盖不会产生任何效果.");
         table.put("Keep suggestions on profiles",
                 "在个人主页保留推荐");
         table.put("Keep the Favorites tab",
@@ -3258,8 +3258,8 @@ final class L10nTranslationsZh_Hans {
                 "长按“为你推荐”打开我的观看历史");
         table.put("Long press on Profile opens my watch history",
                 "长按“个人主页”打开我的观看历史");
-        table.put("Long-press Home for Hushfeed settings",
-                "长按 Home 进行 Hushfeed 设置");
+        table.put("Long-press Home for TikTok Ghost settings",
+                "长按 Home 进行 TikTok Ghost 设置");
         table.put("Long-press Inbox for read receipts",
                 "长按收件箱切换已读回执");
         table.put("Long-press Profile for Activity center",
@@ -3629,8 +3629,8 @@ final class L10nTranslationsZh_Hans {
                 "正常");
         table.put("Not a handle or id, so ignored: %1$s",
                 "不是句柄或 ID，因此被忽略：%1$s");
-        table.put("Not a part Hushfeed fills in, so it's kept as typed: %1$s",
-                "Hushfeed 部分未填写，因此保持键入的状态：%1$s");
+        table.put("Not a part TikTok Ghost fills in, so it's kept as typed: %1$s",
+                "TikTok Ghost 部分未填写，因此保持键入的状态：%1$s");
         table.put("Not available on this TikTok version",
                 "此 TikTok 版本不支持");
         table.put("Not blocked",
@@ -3690,8 +3690,8 @@ final class L10nTranslationsZh_Hans {
                 "关闭");
         table.put("Off forces the value to false, on forces it to true. Reset lets TikTok decide again.",
                 "Off 强制将值设置为 false，on 强制将值设置为 true。重置让 TikTok 再次决定.");
-        table.put("Off until you tap it. Wipes TikTok's data once, on the next start, and gives it a new Android ID and advertising ID, so it sees a phone it hasn't met. You'll be signed out and lose your drafts. Hushfeed's settings stay.",
-                "点按前不会生效. 在下次启动时清除一次 TikTok 的数据,并给它新的 Android ID 和广告 ID,让它看到一部没见过的手机. 你会退出登录并丢失草稿. Hushfeed 的设置会保留.");
+        table.put("Off until you tap it. Wipes TikTok's data once, on the next start, and gives it a new Android ID and advertising ID, so it sees a phone it hasn't met. You'll be signed out and lose your drafts. TikTok Ghost's settings stay.",
+                "点按前不会生效. 在下次启动时清除一次 TikTok 的数据,并给它新的 Android ID 和广告 ID,让它看到一部没见过的手机. 你会退出登录并丢失草稿. TikTok Ghost 的设置会保留.");
         table.put("Off, only its button closes it.",
                 "关闭后只能用它的按钮关闭.");
         table.put("Off. TikTok can report views and typing.",
@@ -3740,10 +3740,10 @@ final class L10nTranslationsZh_Hans {
                 "在主信息流上，手指按住选项卡，玻璃透镜会滑到手指下并鼓起，下面的选项卡会变大，松开后它们晃动着恢复原状。在 Android 13 及以上版本，选项卡会在透镜边缘弯曲并分出彩色光，开启模糊栏后面的视频时，视频也会这样。需要当前选项卡上的玻璃透镜.");
         table.put("On the main feed, slide a finger along the tabs and the lens follows it. Let go and that tab opens. Taps and long presses work as before. Needs Glass lens on the current tab.",
                 "在主信息流上，手指沿选项卡滑动，透镜会跟着手指移动。松开手指就会打开那个选项卡。点按和长按照常使用。需要当前选项卡上的玻璃透镜.");
-        table.put("On. Hushfeed hasn't seen TikTok send any reports since it started.",
-                "上。自启动以来，Hushfeed 尚未看到 TikTok 发送任何报告.");
-        table.put("Once a day when TikTok opens, ask GitHub if a newer Hushfeed is out and show a card when it is. The request carries your Hushfeed version and nothing else.",
-                "每天打开 TikTok 时最多向 GitHub 询问一次是否有更新的 Hushfeed，有的话显示一张卡片。请求中只带有你的 Hushfeed 版本.");
+        table.put("On. TikTok Ghost hasn't seen TikTok send any reports since it started.",
+                "上。自启动以来，TikTok Ghost 尚未看到 TikTok 发送任何报告.");
+        table.put("Once a day when TikTok opens, ask GitHub if a newer TikTok Ghost is out and show a card when it is. The request carries your TikTok Ghost version and nothing else.",
+                "每天打开 TikTok 时最多向 GitHub 询问一次是否有更新的 TikTok Ghost，有的话显示一张卡片。请求中只带有你的 TikTok Ghost 版本.");
         table.put("Once today's budget runs out, the hold stays and can't be dismissed. The budget settings are locked until the day starts over. Turn this off any time before the budget runs out.",
                 "一旦今天的预算用完，保留将继续存在且无法撤销。预算设置将被锁定，直到新的一天开始。在预算用完之前随时关闭此功能.");
         table.put("Once you stretch the comments over the whole screen with the expand button, they open that way on the next videos too, until you shrink them again.",
@@ -3817,8 +3817,8 @@ final class L10nTranslationsZh_Hans {
                 "打开");
         table.put("Open %1$s's profile",
                 "打开 %1$s 的主页");
-        table.put("Open Hushfeed settings",
-                "打开 Hushfeed 设置");
+        table.put("Open TikTok Ghost settings",
+                "打开 TikTok Ghost 设置");
         table.put("Open TikTok on",
                 "打开 TikTok 于");
         table.put("Open a share sheet once, then return here to choose its actions.",
@@ -3847,10 +3847,10 @@ final class L10nTranslationsZh_Hans {
                 "无论如何打开信息流，%1$d 今天离开");
         table.put("Open the feed anyway, the last time today",
                 "无论如何，今天最后一次打开信息流");
-        table.put("Open the feed once so Hushfeed can see which bottom tabs TikTok loaded.",
-                "打开一次信息流，以便 Hushfeed 可以看到 TikTok 加载了哪些底部选项卡.");
-        table.put("Open the feed once so Hushfeed can see which tabs TikTok loaded.",
-                "打开一次信息流，以便 Hushfeed 可以看到 TikTok 加载了哪些选项卡.");
+        table.put("Open the feed once so TikTok Ghost can see which bottom tabs TikTok loaded.",
+                "打开一次信息流，以便 TikTok Ghost 可以看到 TikTok 加载了哪些底部选项卡.");
+        table.put("Open the feed once so TikTok Ghost can see which tabs TikTok loaded.",
+                "打开一次信息流，以便 TikTok Ghost 可以看到 TikTok 加载了哪些选项卡.");
         table.put("Open the profile again and try once more",
                 "再次打开配置文件并再试一次");
         table.put("Open the search page",
@@ -3938,10 +3938,10 @@ final class L10nTranslationsZh_Hans {
                 "通过 TikTok 的安装检查");
         table.put("Pause",
                 "暂停");
-        table.put("Pause Hushfeed",
-                "暂停Hushfeed");
-        table.put("Pause Hushfeed's switches after TikTok restarts. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay.",
-                "TikTok 重新启动后暂停 Hushfeed 的开关。你的设置将保持保存。修补时所做的更改（例如应用程序的名称或图标）将保留.");
+        table.put("Pause TikTok Ghost",
+                "暂停TikTok Ghost");
+        table.put("Pause TikTok Ghost's switches after TikTok restarts. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay.",
+                "TikTok 重新启动后暂停 TikTok Ghost 的开关。你的设置将保持保存。修补时所做的更改（例如应用程序的名称或图标）将保留.");
         table.put("Pause before the feed",
                 "信息流前暂停");
         table.put("Pause the video while comments are open",
@@ -4004,8 +4004,8 @@ final class L10nTranslationsZh_Hans {
                 "选择要保存的剧集");
         table.put("Pick for saving",
                 "选择保存");
-        table.put("Pick one of %1$s fonts that come with Hushfeed. Each is shown in its own style.",
-                "从 Hushfeed 自带的 %1$s 种字体中选择一种。每种字体都以其自身样式显示.");
+        table.put("Pick one of %1$s fonts that come with TikTok Ghost. Each is shown in its own style.",
+                "从 TikTok Ghost 自带的 %1$s 种字体中选择一种。每种字体都以其自身样式显示.");
         table.put("Pick stories to save",
                 "选择要保存的快拍");
         table.put("Pick the actions to remove from the share sheet. Names you typed by hand that TikTok hasn't shown yet stay in the list above.",
@@ -4267,8 +4267,8 @@ final class L10nTranslationsZh_Hans {
                 "紫色");
         table.put("Put %1$s in %2$s first.",
                 "首先将 %1$s 放入 %2$s 中.");
-        table.put("Put Hushfeed's notices, like a finished save or a block's Undo, just under the status bar instead of above the tab bar. Swipe a notice left or right to close it.",
-                "把 Hushfeed 的通知（比如保存完成或屏蔽作者后的“撤消”）放在状态栏正下方，而不是标签栏上方。向左或向右滑动通知即可关闭.");
+        table.put("Put TikTok Ghost's notices, like a finished save or a block's Undo, just under the status bar instead of above the tab bar. Swipe a notice left or right to close it.",
+                "把 TikTok Ghost 的通知（比如保存完成或屏蔽作者后的“撤消”）放在状态栏正下方，而不是标签栏上方。向左或向右滑动通知即可关闭.");
         table.put("Put back the settings saved before the last restore or reset.",
                 "恢复上次恢复或重置之前保存的设置.");
         table.put("Put every setting back to its default straight away. Your current settings are kept for Undo.",
@@ -4277,14 +4277,14 @@ final class L10nTranslationsZh_Hans {
                 "收起评论搜索");
         table.put("Puts a band of color behind the description, the author's name and the post date, so they stay readable on bright videos.",
                 "在描述、作者姓名和发布日期后面放一条色带,让它们在明亮的视频上依然清晰可读.");
-        table.put("Puts a button in a video's small window that opens Hushfeed's menu with Save video, Copy username and Share. Previous moves into the menu, and Next too while the window is at its smallest. The video keeps playing in the window.",
-                "在视频小窗口中放一个按钮，打开 Hushfeed 菜单，其中有保存视频、复制用户名和分享。“上一个视频”移到菜单中，窗口最小时“下一个视频”也会移入。视频继续在窗口中播放.");
+        table.put("Puts a button in a video's small window that opens TikTok Ghost's menu with Save video, Copy username and Share. Previous moves into the menu, and Next too while the window is at its smallest. The video keeps playing in the window.",
+                "在视频小窗口中放一个按钮，打开 TikTok Ghost 菜单，其中有保存视频、复制用户名和分享。“上一个视频”移到菜单中，窗口最小时“下一个视频”也会移入。视频继续在窗口中播放.");
         table.put("Puts a circle on each video in a profile, Liked or Favorites grid. Pick up to %1$s, then tap Save to save them one after another, with a count and Cancel.",
                 "在个人资料、喜欢的或收藏夹网格中的每个视频上放置一个圆圈。选择 %1$s，然后点击“保存”将它们依次保存，并计数并取消.");
         table.put("Puts a save button in the sheet a story's Share button opens. It saves the story you're watching, and holding a story still pauses it.",
                 "在故事的共享按钮打开的工作表中放置一个保存按钮。它会保存你正在观看的故事，并且保留故事仍然会暂停它.");
-        table.put("Puts a ✓ by videos and photo posts you saved with Hushfeed, on profile grids and next to the time in the feed. Works only while Check for already-saved videos is on.",
-                "在你使用 Hushfeed 保存的视频和照片帖子旁边、个人资料网格上以及信息流中的时间旁边打上 ✓。仅当检查已保存的视频处于打开状态时才有效.");
+        table.put("Puts a ✓ by videos and photo posts you saved with TikTok Ghost, on profile grids and next to the time in the feed. Works only while Check for already-saved videos is on.",
+                "在你使用 TikTok Ghost 保存的视频和照片帖子旁边、个人资料网格上以及信息流中的时间旁边打上 ✓。仅当检查已保存的视频处于打开状态时才有效.");
         table.put("Puts the button that stretches the comments over the whole screen on every video. TikTok only gives it to some accounts. Hide the expand button in comments wins if both are on.",
                 "在每个视频的评论里都放上把评论拉满整个屏幕的按钮。TikTok 只给部分账号这个按钮。两个开关都打开时，以“隐藏评论中的展开按钮”为准.");
         table.put("Puts the time each message was sent under it in a chat. TikTok's own timestamps stay where they are.",
@@ -4476,8 +4476,8 @@ final class L10nTranslationsZh_Hans {
                 "正在删除保留的消息");
         table.put("Removing the picked comments in %1$d",
                 "%1$d 秒后删除所选评论");
-        table.put("Reopen Hushfeed settings, then choose the file",
-                "重新打开 Hushfeed 设置，然后选择文件");
+        table.put("Reopen TikTok Ghost settings, then choose the file",
+                "重新打开 TikTok Ghost 设置，然后选择文件");
         table.put("Replace values when TikTok asks for them",
                 "当 TikTok 要求时替换值");
         table.put("Replay a story from the start when it ends instead of moving to the next one. Tap or swipe to move on.",
@@ -4789,8 +4789,8 @@ final class L10nTranslationsZh_Hans {
                 "已保存的视频被遗忘。文件还在那里.");
         table.put("Saved videos put back",
                 "保存的视频放回");
-        table.put("Saved videos show the @username and the first line of the caption in the bottom left corner. The phone encodes the whole video again to do it, so saving takes longer. Applies to saves made by Hushfeed.",
-                "保存的视频在左下角显示@用户名和标题的第一行。手机会再次对整个视频进行编码来完成此操作，因此保存时间会更长。适用于 Hushfeed 进行的保存.");
+        table.put("Saved videos show the @username and the first line of the caption in the bottom left corner. The phone encodes the whole video again to do it, so saving takes longer. Applies to saves made by TikTok Ghost.",
+                "保存的视频在左下角显示@用户名和标题的第一行。手机会再次对整个视频进行编码来完成此操作，因此保存时间会更长。适用于 TikTok Ghost 进行的保存.");
         table.put("Saved videos that go away show up here",
                 "消失的收藏视频会显示在这里");
         table.put("Saved, but a later save may make a second copy",
@@ -4813,16 +4813,16 @@ final class L10nTranslationsZh_Hans {
                 "正在进行的保存");
         table.put("Saves subtitle (SRT) files with the video. They go to Movies on Android 11 and newer, Download on Android 10, and your video folder on older versions. On Android 11 and newer with Save details on, the video moves to Download or Documents and the subtitles stay in Movies.",
                 "与视频一起保存字幕 (SRT) 文件。他们会在 Android 11 及更高版本上转到“电影”，在 Android 10 上转到“下载”，在旧版本上会转到你的视频文件夹。在 Android 11 及更高版本上，如果打开“保存详细信息”，视频将移至“下载”或“文档”，而字幕仍保留在“电影”中.");
-        table.put("Saves the accounts that follow you, or the ones you follow, as a CSV, JSON or plain text file in Download/Hushfeed. They're read at about the pace of scrolling the list, up to %1$s at a time.",
-                "将关注你的帐户或你关注的帐户保存为 CSV、JSON 或纯文本文件，存放在 Download/Hushfeed 中。读取速度大约与滑动浏览列表相当，每次最多 %1$s 个.");
-        table.put("Saves the caption, creator, link and post date in a text file next to the video, or one file for a photo post's original photos. On Android 10 and later, they go in Download or Documents under the same folder name. Applies to saves made by Hushfeed.",
-                "将标题、创建者、链接和发布日期保存在视频旁边的文本文件中，图片帖子的原图则共用一个文件。在 Android 10 及更高版本上，它们会进入同一文件夹名称下的“下载”或“文档”。适用于 Hushfeed 进行的保存.");
+        table.put("Saves the accounts that follow you, or the ones you follow, as a CSV, JSON or plain text file in Download/TikTok Ghost. They're read at about the pace of scrolling the list, up to %1$s at a time.",
+                "将关注你的帐户或你关注的帐户保存为 CSV、JSON 或纯文本文件，存放在 Download/TikTok Ghost 中。读取速度大约与滑动浏览列表相当，每次最多 %1$s 个.");
+        table.put("Saves the caption, creator, link and post date in a text file next to the video, or one file for a photo post's original photos. On Android 10 and later, they go in Download or Documents under the same folder name. Applies to saves made by TikTok Ghost.",
+                "将标题、创建者、链接和发布日期保存在视频旁边的文本文件中，图片帖子的原图则共用一个文件。在 Android 10 及更高版本上，它们会进入同一文件夹名称下的“下载”或“文档”。适用于 TikTok Ghost 进行的保存.");
         table.put("Saves the details file in JSON format instead of plain text. Useful if another tool will read it.",
                 "以 JSON 格式而不是纯文本格式保存详细信息文件。如果其他工具可以读取它，则很有用.");
         table.put("Saves wait for Wi-Fi or another network that isn't metered, for up to 30 minutes, and stop if you leave it. Saving a frame still works anywhere.",
                 "保存会等待 Wi-Fi 或其他不计流量的网络，最多 30 分钟，离开该网络就会停止。保存画面在任何网络下都可以.");
-        table.put("Saves your Hushfeed settings and Feature Gate Lab rules to a file.",
-                "将 Hushfeed 设置和功能门实验室规则保存到文件中.");
+        table.put("Saves your TikTok Ghost settings and Feature Gate Lab rules to a file.",
+                "将 TikTok Ghost 设置和功能门实验室规则保存到文件中.");
         table.put("Saving",
                 "节省");
         table.put("Saving %1$s of %2$s",
@@ -4926,8 +4926,8 @@ final class L10nTranslationsZh_Hans {
                 "秒。零保留每个长度。没有已知停留时间的照片帖子和视频。如果刚刚发送的所有内容都会被过滤掉，则最接近你的限制的视频将被保留.");
         table.put("Security & permissions",
                 "安全与权限");
-        table.put("See the saved videos that went away after Hushfeed remembered them",
-                "查看在 Hushfeed 记住之后消失的收藏视频");
+        table.put("See the saved videos that went away after TikTok Ghost remembered them",
+                "查看在 TikTok Ghost 记住之后消失的收藏视频");
         table.put("See-through bottom bar",
                 "透明底栏");
         table.put("See-through lock prompt",
@@ -4976,8 +4976,8 @@ final class L10nTranslationsZh_Hans {
                 "发送反馈");
         table.put("Sending the message",
                 "发送消息");
-        table.put("Sends TikTok's feed, search, comments and other app traffic through the proxy below. Videos and LIVE streams still connect directly. Saves and short-link lookups from Hushfeed also connect directly, after their own address checks. Other apps aren't affected.",
-                "通过下面的代理发送 TikTok 的信息流、搜索、评论和其他应用程序流量。视频和 LIVE 流仍然直接连接。在检查自己的地址后，来自 Hushfeed 的保存和短链接查找也会直接连接。其他应用程序不受影响.");
+        table.put("Sends TikTok's feed, search, comments and other app traffic through the proxy below. Videos and LIVE streams still connect directly. Saves and short-link lookups from TikTok Ghost also connect directly, after their own address checks. Other apps aren't affected.",
+                "通过下面的代理发送 TikTok 的信息流、搜索、评论和其他应用程序流量。视频和 LIVE 流仍然直接连接。在检查自己的地址后，来自 TikTok Ghost 的保存和短链接查找也会直接连接。其他应用程序不受影响.");
         table.put("Sends at a different time each day, somewhere between When to send and Latest time.",
                 "每天在不同时间发送，介于何时发送和最晚时间之间.");
         table.put("Sends one message a day to each person below at the time below, so your streaks keep going on days you don't open TikTok.",
@@ -5646,8 +5646,8 @@ final class L10nTranslationsZh_Hans {
                 "存储空间快满了，录制已保存到 %1$s");
         table.put("Store TikTok thinks it came from",
                 "TikTok 认为自己来自哪个商店");
-        table.put("Stores the caption, creator, post date and link inside the video file, where media players can read them. Applies to saves made by Hushfeed.",
-                "将标题、创建者、发布日期和链接存储在视频文件中，供媒体播放器读取。适用于 Hushfeed 进行的保存.");
+        table.put("Stores the caption, creator, post date and link inside the video file, where media players can read them. Applies to saves made by TikTok Ghost.",
+                "将标题、创建者、发布日期和链接存储在视频文件中，供媒体播放器读取。适用于 TikTok Ghost 进行的保存.");
         table.put("Stories",
                 "故事");
         table.put("Stories from accounts you don't follow leave the stories tray. Stories from accounts you follow stay.",
@@ -5686,8 +5686,8 @@ final class L10nTranslationsZh_Hans {
                 "字幕：%1$s");
         table.put("Support",
                 "支持");
-        table.put("Support Hushfeed",
-                "支持Hushfeed");
+        table.put("Support TikTok Ghost",
+                "支持TikTok Ghost");
         table.put("Swap lists",
                 "交换列表");
         table.put("Swap the website in shared links",
@@ -5716,8 +5716,8 @@ final class L10nTranslationsZh_Hans {
                 "系统及其他通知");
         table.put("Tag saved videos with their details",
                 "为保存的视频添加详细信息标签");
-        table.put("Take Hushfeed out of TikTok's Settings and privacy. To open these settings, press and hold For You at the top of the feed, or Home if Long-press Home for Hushfeed settings is on. If neither press can open them, the row stays.",
-                "从 TikTok 的“设置和隐私”中移除 Hushfeed。要打开这些设置，请长按信息流顶部的“为你”，如果已开启“长按 Home 进行 Hushfeed 设置”，也可以长按 Home。如果两者都无法打开，此行会保留.");
+        table.put("Take TikTok Ghost out of TikTok's Settings and privacy. To open these settings, press and hold For You at the top of the feed, or Home if Long-press Home for TikTok Ghost settings is on. If neither press can open them, the row stays.",
+                "从 TikTok 的“设置和隐私”中移除 TikTok Ghost。要打开这些设置，请长按信息流顶部的“为你”，如果已开启“长按 Home 进行 TikTok Ghost 设置”，也可以长按 Home。如果两者都无法打开，此行会保留.");
         table.put("Take the Add comment bar off videos you open from a profile, a hashtag, a sound or search, so the video fills the screen down to the bottom. The comment button on the right still opens comments.",
                 "将添加评论栏从你从个人资料、主题标签、声音或搜索中打开的视频中删除，以便视频填满屏幕直至底部。右侧的评论按钮仍然可以打开评论.");
         table.put("Take the pulsing LIVE ring off profile pictures on the feed, in comments and on profiles. Tapping the picture of a creator who's live opens their profile instead of the LIVE.",
@@ -5779,8 +5779,8 @@ final class L10nTranslationsZh_Hans {
                 "点击以开始信息流");
         table.put("Tap to start, then scroll until the feed problem shows up and come back here to save it. The file has no captions or names, and videos and creators appear only as short codes. Read it before you share it.",
                 "点击开始，然后滚动直到出现信息流问题，然后返回此处保存。该文件没有标题或名称，视频和创建者仅显示为短代码。在分享之前先阅读它.");
-        table.put("Tap, then go to the screen with what you want hidden. After %1$d seconds Hushfeed records how that screen is built, without any of its text, for the diagnostic report.",
-                "点击，然后转到包含你想要隐藏的内容的屏幕。 %1$d 秒后，Hushfeed 记录该屏幕的构建方式（不包含任何文本）以用于诊断报告.");
+        table.put("Tap, then go to the screen with what you want hidden. After %1$d seconds TikTok Ghost records how that screen is built, without any of its text, for the diagnostic report.",
+                "点击，然后转到包含你想要隐藏的内容的屏幕。 %1$d 秒后，TikTok Ghost 记录该屏幕的构建方式（不包含任何文本）以用于诊断报告.");
         table.put("Tapping a sticker someone sent you in a chat opens a box with Save media. Holding one of TikTok's own stickers in a chat puts Save media in its menu too. Turn this off to skip both.",
                 "点按聊天中别人发来的贴纸会打开一个带有保存媒体的框。在聊天中长按 TikTok 自带的贴纸，它的菜单里也会出现保存媒体。关闭此项即可同时跳过两者.");
         table.put("Tapping more under a video opens its comments with the whole caption at the top instead of spreading the caption over the video. A tap on the caption itself does the same. Photo posts keep TikTok's own page for this.",
@@ -5799,8 +5799,8 @@ final class L10nTranslationsZh_Hans {
                 "文字贴纸字");
         table.put("That JSON file doesn't contain the supported TikTok watch history.",
                 "该 JSON 文件不包含受支持的 TikTok 观看历史记录.");
-        table.put("That backup was written by a newer Hushfeed than this one. Nothing was altered.",
-                "该备份是由比这个更新的 Hushfeed 编写的。一切都没有改变.");
+        table.put("That backup was written by a newer TikTok Ghost than this one. Nothing was altered.",
+                "该备份是由比这个更新的 TikTok Ghost 编写的。一切都没有改变.");
         table.put("That creator is already in the list",
                 "该创建者已在列表中");
         table.put("That creator pattern could stall the feed, so it wasn't added: %1$s",
@@ -5811,8 +5811,8 @@ final class L10nTranslationsZh_Hans {
                 "该导出中没有点赞或收藏的视频");
         table.put("That file has more than %1$s watch-history entries.",
                 "该文件具有超过 %1$s 观看历史记录条目.");
-        table.put("That file is larger than %1$s MB. Choose a seen-history file saved by Hushfeed.",
-                "该文件大于 %1$s MB。选择 Hushfeed 保存的查看历史记录文件.");
+        table.put("That file is larger than %1$s MB. Choose a seen-history file saved by TikTok Ghost.",
+                "该文件大于 %1$s MB。选择 TikTok Ghost 保存的查看历史记录文件.");
         table.put("That file is larger than %1$s MB. Choose a smaller font file.",
                 "该文件大于 %1$s MB。选择较小的字体文件.");
         table.put("That file is larger than %1$s MB. Choose a smaller watch-history export.",
@@ -5831,8 +5831,8 @@ final class L10nTranslationsZh_Hans {
                 "该文件不是可读文本，因此可能在传输过程中已损坏。一切都没有改变.");
         table.put("That file lists more than %1$s videos. Nothing was restored.",
                 "该文件列出了超过 %1$s 个视频。什么都没有恢复.");
-        table.put("That file was saved by a newer Hushfeed. Update Hushfeed, then try again.",
-                "该文件由较新的 Hushfeed 保存。更新 Hushfeed，然后重试.");
+        table.put("That file was saved by a newer TikTok Ghost. Update TikTok Ghost, then try again.",
+                "该文件由较新的 TikTok Ghost 保存。更新 TikTok Ghost，然后重试.");
         table.put("That folder name has a character Android doesn't allow. Use letters, numbers, spaces or dashes.",
                 "该文件夹名称包含 Android 不允许的字符。使用字母、数字、空格或破折号.");
         table.put("That is %1$d minutes today",
@@ -5843,12 +5843,12 @@ final class L10nTranslationsZh_Hans {
                 "这是今天的一分钟");
         table.put("That is one video today",
                 "这是今天的一个视频");
-        table.put("That isn't a Hushfeed settings backup. Nothing was altered.",
-                "这不是 Hushfeed 设置备份。一切都没有改变.");
+        table.put("That isn't a TikTok Ghost settings backup. Nothing was altered.",
+                "这不是 TikTok Ghost 设置备份。一切都没有改变.");
         table.put("That isn't a TikTok data export in JSON format. Choose user_data_tiktok.json or the zip it came in.",
                 "这不是 JSON 格式的 TikTok 数据导出。请选择 user_data_tiktok.json 或包含它的 zip 文件.");
-        table.put("That isn't a seen-history file saved by Hushfeed. For TikTok's own data export, use Import watch history.",
-                "这不是 Hushfeed 保存的可见历史文件。对于 TikTok 自己的数据导出，请使用导入观察历史记录.");
+        table.put("That isn't a seen-history file saved by TikTok Ghost. For TikTok's own data export, use Import watch history.",
+                "这不是 TikTok Ghost 保存的可见历史文件。对于 TikTok 自己的数据导出，请使用导入观察历史记录.");
         table.put("That isn't an app name. Try something like com.example.downloader, or leave the box empty to keep saving in TikTok.",
                 "这不是应用程序名称。尝试类似 com.example.downloader 的内容，或者将框留空以继续保存在 TikTok 中.");
         table.put("That list has too many entries. Keep it to %1$s or fewer.",
@@ -5870,10 +5870,10 @@ final class L10nTranslationsZh_Hans {
                 "该预设无法识别。选择另一个.");
         table.put("That seen-history file is damaged or was edited. Nothing was restored.",
                 "该查看历史文件已损坏或已被编辑。什么都没有恢复.");
-        table.put("That settings backup contains a feed rule list larger than Hushfeed accepts. Nothing was altered.",
-                "该设置备份包含的信息流规则列表大于 Hushfeed 接受的大小。一切都没有改变.");
-        table.put("That settings backup holds a value Hushfeed can't read. Nothing was altered.",
-                "该设置备份保存的值 Hushfeed 无法读取。一切都没有改变.");
+        table.put("That settings backup contains a feed rule list larger than TikTok Ghost accepts. Nothing was altered.",
+                "该设置备份包含的信息流规则列表大于 TikTok Ghost 接受的大小。一切都没有改变.");
+        table.put("That settings backup holds a value TikTok Ghost can't read. Nothing was altered.",
+                "该设置备份保存的值 TikTok Ghost 无法读取。一切都没有改变.");
         table.put("That settings backup holds more Feature Gate Lab rules than the Lab takes. Nothing was altered.",
                 "该设置备份保存的功能门实验室规则多于实验室所占用的规则。一切都没有改变.");
         table.put("That settings backup is damaged or only partly downloaded. Nothing was altered.",
@@ -5882,8 +5882,8 @@ final class L10nTranslationsZh_Hans {
                 "该设置备份不完整，因此可能已被缩短。一切都没有改变.");
         table.put("That settings change didn't go through. Nothing was altered.",
                 "该设置更改没有完成。一切都没有改变.");
-        table.put("That sticker is in a format Hushfeed can't read",
-                "该贴纸的格式为 Hushfeed 无法读取");
+        table.put("That sticker is in a format TikTok Ghost can't read",
+                "该贴纸的格式为 TikTok Ghost 无法读取");
         table.put("That watch-history file is damaged. Nothing was imported.",
                 "该观看历史文件已损坏。没有进口任何东西.");
         table.put("The Activity row of likes and comments on your posts leaves the Inbox. Notifications about them still arrive.",
@@ -5918,8 +5918,8 @@ final class L10nTranslationsZh_Hans {
                 "个人主页关注按钮下的推荐账号一栏会继续显示，方便你关注某人后找到相似的账号.");
         table.put("The Tako assistant's conversation leaves the Inbox list. The Tako bubble on the feed has its own switch under Feed tabs.",
                 "Tako 助理的对话离开收件箱列表。 信息流上的 Tako 气泡在信息流选项卡下有自己的开关.");
-        table.put("The Translate comments button in a LIVE room also needs a Japanese SIM. Turn on Override SIM details in Hushfeed settings > Region, set SIM country preset to Japan, NTT DOCOMO (44010), then restart TikTok.",
-                "LIVE 直播间里的“翻译评论”按钮还需要日本 SIM 卡。在 Hushfeed 设置 > 地区中开启“覆盖 SIM 卡详细信息”，将“SIM 卡国家/地区预设”设为 Japan, NTT DOCOMO (44010)，然后重启 TikTok.");
+        table.put("The Translate comments button in a LIVE room also needs a Japanese SIM. Turn on Override SIM details in TikTok Ghost settings > Region, set SIM country preset to Japan, NTT DOCOMO (44010), then restart TikTok.",
+                "LIVE 直播间里的“翻译评论”按钮还需要日本 SIM 卡。在 TikTok Ghost 设置 > 地区中开启“覆盖 SIM 卡详细信息”，将“SIM 卡国家/地区预设”设为 Japan, NTT DOCOMO (44010)，然后重启 TikTok.");
         table.put("The Widget circle at the end of the stories tray goes. TikTok's home screen widget still works.",
                 "故事托盘末尾的小组件 (Widget) 圆圈会消失。TikTok 的主屏幕小组件仍可正常使用.");
         table.put("The accounts TikTok suggests you follow no longer take up rows in the Inbox.",
@@ -5985,8 +5985,8 @@ final class L10nTranslationsZh_Hans {
                 "文件应用程序仍然保留着最后一个文件。松开后重试，或重新启动 TikTok.");
         table.put("The file couldn't be saved. Try again.",
                 "无法保存文件。请重试.");
-        table.put("The file hushfeed-safe-mode couldn't be removed. Delete it from TikTok's folder under Android/data to turn Hushfeed back on.",
-                "无法删除文件 hushfeed-safe-mode。将其从 Android/data 下的 TikTok 文件夹中删除，以重新打开 Hushfeed.");
+        table.put("The file hushfeed-safe-mode couldn't be removed. Delete it from TikTok's folder under Android/data to turn TikTok Ghost back on.",
+                "无法删除文件 hushfeed-safe-mode。将其从 Android/data 下的 TikTok 文件夹中删除，以重新打开 TikTok Ghost.");
         table.put("The frame couldn't be read. Try again.",
                 "无法读取该框架。再试一次.");
         table.put("The frame couldn't be saved. Try again.",
@@ -6148,8 +6148,8 @@ final class L10nTranslationsZh_Hans {
                 "此文件不是加载值的导出文件");
         table.put("This gate type isn't supported",
                 "不支持此门类型");
-        table.put("This key isn't in Hushfeed's list, so its type can't be checked. Reset the override.",
-                "该键不在 Hushfeed 的列表中，因此无法检查其类型。重置覆盖.");
+        table.put("This key isn't in TikTok Ghost's list, so its type can't be checked. Reset the override.",
+                "该键不在 TikTok Ghost 的列表中，因此无法检查其类型。重置覆盖.");
         table.put("This key touches account safety. Forcing it can change login, region, payment or security checks.",
                 "这个键涉及账号安全。强制设置它可能会改变登录、地区、付款或安全检查.");
         table.put("This line opens a rule and doesn't finish it: %1$s. Write two phrases as \"a\" & \"b\" for both, or \"a\" !& \"b\" for the first without the second.",
@@ -6222,8 +6222,8 @@ final class L10nTranslationsZh_Hans {
                 "TikTok 检查它是如何签名和安装的。这将按照 Play 商店版本的方式回答这些检查。如果关注或喜欢在刷新后自行撤消，请尝试一下。它可能没有帮助，因为 TikTok 还有其他检查.");
         table.put("TikTok closed during these saves",
                 "TikTok 在这些保存期间关闭");
-        table.put("TikTok closed three times within a minute of starting, so Hushfeed paused itself. Your settings stay as they are.",
-                "TikTok 在启动后一分钟内关闭了 3 次，因此 Hushfeed 自行暂停。你的设置保持原样.");
+        table.put("TikTok closed three times within a minute of starting, so TikTok Ghost paused itself. Your settings stay as they are.",
+                "TikTok 在启动后一分钟内关闭了 3 次，因此 TikTok Ghost 自行暂停。你的设置保持原样.");
     }
 
     private static void fill50(Map<String, String> table) {
@@ -6350,8 +6350,8 @@ final class L10nTranslationsZh_Hans {
     }
 
     private static void fill51(Map<String, String> table) {
-        table.put("TikTok's servers pick which country's TikTok you get by the SIM they're told about. Hushfeed tells them your real SIM so pictures load where you are, except in countries where TikTok is blocked or restricted. Turn this on if your region won't change or you can't post. Pictures may then not load without a VPN.",
-                "TikTok 服务器会按告知它们的 SIM 卡决定你看到哪个国家/地区的 TikTok。Hushfeed 会告诉它们你的真实 SIM 卡，让图片在你所在的地方正常加载，但在 TikTok 被封锁或受限的国家/地区除外。如果你的地区改不过来或无法发布，请打开此项。这样在没有 VPN 时图片可能无法加载.");
+        table.put("TikTok's servers pick which country's TikTok you get by the SIM they're told about. TikTok Ghost tells them your real SIM so pictures load where you are, except in countries where TikTok is blocked or restricted. Turn this on if your region won't change or you can't post. Pictures may then not load without a VPN.",
+                "TikTok 服务器会按告知它们的 SIM 卡决定你看到哪个国家/地区的 TikTok。TikTok Ghost 会告诉它们你的真实 SIM 卡，让图片在你所在的地方正常加载，但在 TikTok 被封锁或受限的国家/地区除外。如果你的地区改不过来或无法发布，请打开此项。这样在没有 VPN 时图片可能无法加载.");
         table.put("TikTok's size",
                 "TikTok 的大小");
         table.put("TikTok's total: %1$s. Filtered accounts: %2$s.",
@@ -6430,8 +6430,8 @@ final class L10nTranslationsZh_Hans {
                 "再试一次，或返回 TikTok.");
         table.put("Turn Clear display on or off",
                 "开启或关闭清除显示");
-        table.put("Turn Hushfeed back on",
-                "重新打开 Hushfeed");
+        table.put("Turn TikTok Ghost back on",
+                "重新打开 TikTok Ghost");
         table.put("Turn off %1$s first.",
                 "首先关闭 %1$s.");
         table.put("Turn off Line them up over the right column to move it",
@@ -6747,8 +6747,8 @@ final class L10nTranslationsZh_Hans {
                 "体积");
         table.put("Wait a day to loosen the budget",
                 "等一天放松预算");
-        table.put("Wait a day to loosen the budget is on, so Hushfeed stays on",
-                "等待一天放松预算，所以 Hushfeed 保持不变");
+        table.put("Wait a day to loosen the budget is on, so TikTok Ghost stays on",
+                "等待一天放松预算，所以 TikTok Ghost 保持不变");
         table.put("Wait before hiding the controls.",
                 "隐藏控件之前请等待.");
         table.put("Wait for loading to finish",
@@ -6785,8 +6785,8 @@ final class L10nTranslationsZh_Hans {
                 "有什么新消息");
         table.put("What's new on TikTok",
                 "TikTok 新功能");
-        table.put("When Copy link gives a short vt.tiktok.com or vm.tiktok.com link, Hushfeed opens it once in the background to find the full video link and copies that instead. TikTok sees that visit, and it connects directly even when a proxy is on. Links you send to another app go out as they were.",
-                "当“复制链接”提供简短的 vt.tiktok.com 或 vm.tiktok.com 链接时，Hushfeed 在后台打开一次以找到完整的视频链接并复制该链接。 TikTok 看到该访问，即使代理打开，它也会直接连接。你发送到另一个应用程序的链接将按原样消失.");
+        table.put("When Copy link gives a short vt.tiktok.com or vm.tiktok.com link, TikTok Ghost opens it once in the background to find the full video link and copies that instead. TikTok sees that visit, and it connects directly even when a proxy is on. Links you send to another app go out as they were.",
+                "当“复制链接”提供简短的 vt.tiktok.com 或 vm.tiktok.com 链接时，TikTok Ghost 在后台打开一次以找到完整的视频链接并复制该链接。 TikTok 看到该访问，即使代理打开，它也会直接连接。你发送到另一个应用程序的链接将按原样消失.");
         table.put("When TikTok is in dark mode, the list of collections you get by holding the Favorites button is dark too instead of white.",
                 "当 TikTok 处于深色模式时，你通过按住“收藏夹”按钮获得的收藏列表也是深色的，而不是白色的.");
         table.put("When TikTok requests this key, return the selected value below",
@@ -6823,8 +6823,8 @@ final class L10nTranslationsZh_Hans {
                 "时间显示位置");
         table.put("While Clear display is on, also hide the progress bar, the close button and the pause and speed buttons at the bottom. You can still drag along the bottom edge to move through the video. To leave Clear display, press and hold the video and tap Restore display, or pinch the screen.",
                 "启用“清晰显示”时，还隐藏底部的进度条、关闭按钮以及暂停和速度按钮。你仍然可以沿着底部边缘拖动以在视频中移动。要离开清晰显示，请按住视频并点击恢复显示，或捏合屏幕.");
-        table.put("While diagnostic logging is on, a message names the part of Hushfeed that failed. Off keeps failures in the report only.",
-                "当诊断日志记录打开时，一条消息会指出 Hushfeed 失败的部分。关闭仅在报告中保留失败.");
+        table.put("While diagnostic logging is on, a message names the part of TikTok Ghost that failed. Off keeps failures in the report only.",
+                "当诊断日志记录打开时，一条消息会指出 TikTok Ghost 失败的部分。关闭仅在报告中保留失败.");
         table.put("While the controls are invisible on the main feed, the creator's name, the caption and the music line stay in sight.",
                 "在主信息流上控件隐形时，创作者名称、标题和音乐行仍然可见.");
         table.put("While you hold a video, slide left or right to step through the speed menu's speeds, and a bubble shows the one you're on. Your next hold starts there. Letting go goes back to normal. A pull-down lock keeps the speed you slid to. On a locked video, letting go locks the new speed.",
@@ -6960,8 +6960,8 @@ final class L10nTranslationsZh_Hans {
                 "你的运营商的数字代码，例如 310260.");
         table.put("Your other app",
                 "你的另一个应用");
-        table.put("Your other app is the one set in Send links to another app. With Hushfeed, the hold saves here even when that's set. With Your other app, only the hold sends the link there and every other save stays here.",
-                "你的另一个应用就是在“发送链接到另一个应用程序”中设置的那个。选 Hushfeed 时，即使设置了它，长按也会在这里保存。选“你的另一个应用”时，只有长按会把链接发到那里，其他保存都留在这里.");
+        table.put("Your other app is the one set in Send links to another app. With TikTok Ghost, the hold saves here even when that's set. With Your other app, only the hold sends the link there and every other save stays here.",
+                "你的另一个应用就是在“发送链接到另一个应用程序”中设置的那个。选 TikTok Ghost 时，即使设置了它，长按也会在这里保存。选“你的另一个应用”时，只有长按会把链接发到那里，其他保存都留在这里.");
     }
 
     private static void fill56(Map<String, String> table) {
@@ -6971,8 +6971,8 @@ final class L10nTranslationsZh_Hans {
                 "在导入完成之前，你看到的历史记录发生了变化。再次选择该文件.");
         table.put("Your settings",
                 "你的设置");
-        table.put("Zero means no limit. Counts the videos Hushfeed advanced past for you, not the ones you swiped yourself, and starts again when the feed is rebuilt or you change this number.",
-                "零意味着没有限制。计算 Hushfeed 为你提前过去的视频，而不是你自己刷过的视频，并在重建信息流或你更改此数字时重新开始.");
+        table.put("Zero means no limit. Counts the videos TikTok Ghost advanced past for you, not the ones you swiped yourself, and starts again when the feed is rebuilt or you change this number.",
+                "零意味着没有限制。计算 TikTok Ghost 为你提前过去的视频，而不是你自己刷过的视频，并在重建信息流或你更改此数字时重新开始.");
         table.put("Zero means the way out of the hold is always there. Any other number is how many times a day it works. Once they're used up, the hold stays until the day starts over. Ignored while the budget is locked, which removes the way out.",
                 "零意味着脱离困境的出路始终存在。任何其他数字都是每天工作的次数。一旦用完，保留就会一直保留到新的一天开始。在预算被锁定时被忽略，从而消除了出路.");
         table.put("Zero shows the notice and leaves the feed alone. Anything else covers the feed for that many minutes once a budget is reached. Messages, profiles and search keep working, and nothing in the feed is thrown away.",
@@ -6983,8 +6983,8 @@ final class L10nTranslationsZh_Hans {
                 "零将其关闭。屏幕在这么多分钟内没有被触摸时，视频会停止，TikTok 会转到后台，适合看着看着睡着的时候。任何触摸都会重新开始等待.");
         table.put("Zero switches this off. Count the minutes the player spends running in the feed. Time on messages, a profile or search doesn't count.",
                 "零将其关闭。计算玩家在信息流中运行的分钟数。消息、个人资料或搜索的时间不计算在内.");
-        table.put("Zero switches this off. Counts every video that comes up in the feed and tells you when you reach the limit. Separate from the auto-advance session limit under Playback, which counts only videos Hushfeed moved past for you.",
-                "零将其关闭。计算信息流中出现的每个视频，并在达到限制时告诉你。与“播放”下的自动前进会话限制分开，后者仅计算为你移动过去的视频 Hushfeed.");
+        table.put("Zero switches this off. Counts every video that comes up in the feed and tells you when you reach the limit. Separate from the auto-advance session limit under Playback, which counts only videos TikTok Ghost moved past for you.",
+                "零将其关闭。计算信息流中出现的每个视频，并在达到限制时告诉你。与“播放”下的自动前进会话限制分开，后者仅计算为你移动过去的视频 TikTok Ghost.");
         table.put("Zero switches this off. The first time the feed opens after TikTok starts or comes back from the background, a countdown covers it for that many seconds before you can continue, or leave. Messages, profiles and search open without it.",
                 "零将其关闭。TikTok 启动或从后台返回后第一次打开信息流时，倒计时会遮住它这么多秒，然后你才能继续或离开。消息、个人资料和搜索照常打开，不受影响.");
         table.put("autoplay auto play",

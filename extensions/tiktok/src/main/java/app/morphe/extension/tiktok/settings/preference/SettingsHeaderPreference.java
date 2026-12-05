@@ -19,7 +19,7 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
-import app.morphe.extension.shared.settings.HushfeedPause;
+import app.morphe.extension.shared.settings.TikTok GhostPause;
 import app.morphe.extension.shared.settings.preference.AbstractPreferenceFragment;
 
 @SuppressWarnings("deprecation")
@@ -137,7 +137,7 @@ public final class SettingsHeaderPreference extends Preference {
     public void refreshStatus() {
         if (statusView == null) return;
         boolean pending = !AbstractPreferenceFragment.restartPending.isEmpty();
-        boolean paused = HushfeedPause.isPaused();
+        boolean paused = TikTok GhostPause.isPaused();
         String label = L10n.t(getContext(), pending ? "Restart pending" : paused ? "Paused" : "Active");
         statusView.setText(label);
         statusView.setTextColor(pending ? SettingsUi.accent() : SettingsUi.textSecondary());

@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  *
  * Built on icysymmetra/tiktok-patches-for-morphe (GPL-3.0).
@@ -242,7 +242,7 @@ public final class L10n {
      * first, so a table for "pt-rbr" wins over one for "pt". Android resolves a string
      * resource against the whole language list rather than the first entry alone, and reading
      * the table by hand has to do the same or a second choice language never shows. A language
-     * picked under Hushfeed language comes ahead of all of them (#431).
+     * picked under TikTok Ghost language comes ahead of all of them (#431).
      */
     static List<String> tags(Context context) {
         String picked = pickedLanguage(context);
@@ -282,7 +282,7 @@ public final class L10n {
     }
 
     /**
-     * Hushfeed language's choices (#431): TikTok's language, then English and every language
+     * TikTok Ghost language's choices (#431): TikTok's language, then English and every language
      * with a table, each listed in its own name.
      */
     public static final String[] PICK_VALUES = {"tiktok", "en", "ar", "az", "bg", "de", "es", "in", "it",
@@ -291,11 +291,11 @@ public final class L10n {
             "Български", "Deutsch", "Español", "Bahasa Indonesia", "Italiano", "Português (Brasil)", "Русский",
             "ไทย", "Türkçe", "Tiếng Việt", "简体中文"};
 
-    /** Hushfeed language's saved key, shared with {@link Settings#HUSHFEED_LANGUAGE}. */
+    /** TikTok Ghost language's saved key, shared with {@link Settings#HUSHFEED_LANGUAGE}. */
     public static final String PICK_KEY = "hushfeed_language";
 
     /**
-     * The language picked under Hushfeed language, as a table tag or "en", or null to follow
+     * The language picked under TikTok Ghost language, as a table tag or "en", or null to follow
      * TikTok's. A value no build offers, from a hand-edited backup, follows TikTok too. Read
      * straight from the settings file through the context: strings are asked for before the
      * settings load, and a settings class that fails to load stays broken for the whole run.

@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  */
 package app.morphe.extension.tiktok.live;
@@ -58,7 +58,7 @@ import java.util.WeakHashMap;
  * arrows that move to the LIVE above or below, the way a swipe does in the room (#413). They sit
  * either side of TikTok's own button, or of Record when that shows, since a window holds three.
  * A window too narrow for three, the size a portrait LIVE opens at, gets that button and Next,
- * and Hushfeed's menu, when the button opens it, carries Previous LIVE. A LIVE opened on its own,
+ * and TikTok Ghost's menu, when the button opens it, carries Previous LIVE. A LIVE opened on its own,
  * outside TikTok's pager of rooms, gets no arrows.
  *
  * <p>With {@code Share in a LIVE's small window} on, the window gets Share too (#554, #413). It
@@ -67,7 +67,7 @@ import java.util.WeakHashMap;
  * Record isn't there, or when the sheet has Record; a recording's Stop keeps its place. Nothing
  * goes to TikTok, so a room watched unseen stays unseen. Main thread only.
  *
- * <p>By default that button opens Hushfeed's menu for the LIVE instead (#413): the room's stream
+ * <p>By default that button opens TikTok Ghost's menu for the LIVE instead (#413): the room's stream
  * qualities, Record or Stop, Copy username, Share and the recording quality, in a task of its own
  * so the window keeps playing. The menu always carries Record, so there it takes Record's place
  * the way the Android 14 sheet does.
@@ -110,8 +110,8 @@ public final class LivePipRecord {
     /** How long a room change takes before the arrows are checked again. */
     private static final long SETTLED_MS = 700;
 
-    /** What the Share switch's button opens (#413): Hushfeed's menu, or the phone's share sheet. */
-    public static final String[] OPENS_LABELS = {"Hushfeed menu", "Your phone's share sheet"};
+    /** What the Share switch's button opens (#413): TikTok Ghost's menu, or the phone's share sheet. */
+    public static final String[] OPENS_LABELS = {"TikTok Ghost menu", "Your phone's share sheet"};
     public static final String[] OPENS_VALUES = {"menu", "sheet"};
     static final String OPENS_SHEET = "sheet";
 
@@ -273,7 +273,7 @@ public final class LivePipRecord {
      * sheet has Record, else Record. With arrows, previous and next either side of one button in
      * the middle: Share when Record isn't there or the sheet has it, else the one for {@code state},
      * else TikTok's first. In a window with room for two, that middle button and next, since moving
-     * on is what the arrows are for; when the middle one opens Hushfeed's menu, the menu carries
+     * on is what the arrows are for; when the middle one opens TikTok Ghost's menu, the menu carries
      * Previous LIVE (#413).
      */
     static List<Integer> layout(int theirs, int state, int room, Rooms rooms, boolean share, boolean sheetRecords) {
@@ -335,7 +335,7 @@ public final class LivePipRecord {
     }
 
     /**
-     * Notes whether {@code slots} left Previous LIVE to Hushfeed's menu: the window has arrows,
+     * Notes whether {@code slots} left Previous LIVE to TikTok Ghost's menu: the window has arrows,
      * too little room for Previous, and the menu's button in the middle (#413).
      */
     private static void notePrevious(List<Integer> slots, Rooms rooms) {
@@ -374,12 +374,12 @@ public final class LivePipRecord {
                 if (activity != null && activity.getWindow().getDecorView() == view) view.post(() -> update(activity));
             };
 
-    /** Whether the window offers Share: the switch is on and Hushfeed isn't paused. */
+    /** Whether the window offers Share: the switch is on and TikTok Ghost isn't paused. */
     static boolean shareWanted() {
         return SettingsStatus.liveControlsEnabled && Settings.LIVE_WINDOW_SHARE.get() && !Setting.isPaused();
     }
 
-    /** Whether the button opens Hushfeed's menu (the default) rather than the phone's share sheet. */
+    /** Whether the button opens TikTok Ghost's menu (the default) rather than the phone's share sheet. */
     static boolean menuWanted() {
         return !OPENS_SHEET.equals(Settings.LIVE_WINDOW_SHARE_OPENS.get());
     }
@@ -404,7 +404,7 @@ public final class LivePipRecord {
         PendingIntent pending = PendingIntent.getBroadcast(context, 3, intent,
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
         if (menuWanted()) {
-            String label = L10n.t("Hushfeed menu");
+            String label = L10n.t("TikTok Ghost menu");
             return new RemoteAction(menuIcon(), label, label, pending);
         }
         return new RemoteAction(Icon.createWithResource("android", android.R.drawable.ic_menu_share),
@@ -412,7 +412,7 @@ public final class LivePipRecord {
     }
 
     /**
-     * The button was pressed: Hushfeed's menu or the share sheet for the room the window shows
+     * The button was pressed: TikTok Ghost's menu or the share sheet for the room the window shows
      * now, opened as its own task so the window stays where it is and keeps playing.
      */
     static void onShare() {

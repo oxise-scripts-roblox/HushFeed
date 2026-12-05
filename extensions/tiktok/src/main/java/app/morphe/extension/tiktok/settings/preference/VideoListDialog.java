@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  *
  * Built on icysymmetra/tiktok-patches-for-morphe (GPL-3.0).
@@ -119,7 +119,7 @@ final class VideoListDialog {
                 .setPositiveButton(L10n.t(context, "Close"), (target, which) -> target.dismiss())
                 .setNeutralButton(L10n.t(context, "Clear"), null);
         if (overFeed) {
-            builder.setNegativeButton(L10n.t(context, "Open Hushfeed settings"), (target, which) -> {
+            builder.setNegativeButton(L10n.t(context, "Open TikTok Ghost settings"), (target, which) -> {
                 target.dismiss();
                 TikTokActivityHook.openSettings();
             });

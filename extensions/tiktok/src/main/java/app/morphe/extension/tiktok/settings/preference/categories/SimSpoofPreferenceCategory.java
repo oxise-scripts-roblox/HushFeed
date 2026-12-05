@@ -59,7 +59,7 @@ public class SimSpoofPreferenceCategory extends ConditionalPreferenceCategory {
                 "Send TikTok through a proxy",
                 "Sends TikTok's feed, search, comments and other app traffic through the proxy "
                         + "below. Videos and LIVE streams still connect directly. Saves and "
-                        + "short-link lookups from Hushfeed also connect directly, after their own "
+                        + "short-link lookups from TikTok Ghost also connect directly, after their own "
                         + "address checks. Other apps aren't affected.",
                 Settings.NETWORK_PROXY
         ));
@@ -128,7 +128,7 @@ public class SimSpoofPreferenceCategory extends ConditionalPreferenceCategory {
         if (SettingsStatus.simSpoofEnabled) {
             addPreference(new TogglePreference(context, NetworkStackSim.KEEP_SWITCH,
                     "TikTok's servers pick which country's TikTok you get by the SIM they're told "
-                            + "about. Hushfeed tells them your real SIM so pictures load where you "
+                            + "about. TikTok Ghost tells them your real SIM so pictures load where you "
                             + "are, except in countries where TikTok is blocked or restricted. Turn "
                             + "this on if your region won't change or you can't post. Pictures may "
                             + "then not load without a VPN.",

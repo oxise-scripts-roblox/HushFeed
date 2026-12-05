@@ -37,7 +37,7 @@ import java.util.List;
 
 import app.morphe.extension.shared.Utils;
 import app.morphe.extension.shared.settings.BaseSettings;
-import app.morphe.extension.shared.settings.HushfeedPause;
+import app.morphe.extension.shared.settings.TikTok GhostPause;
 import app.morphe.extension.shared.settings.Setting;
 import app.morphe.extension.shared.settings.preference.AbstractPreferenceFragment;
 import app.morphe.extension.tiktok.blockauthor.BlockAuthorOverlay;
@@ -321,7 +321,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
             ImportSeenVideoHistoryPreference.pickFile(activeFragment);
         } else {
             SettingsActionBanner.showNotice(Utils.getContext(), L10n.t(
-                    "Reopen Hushfeed settings, then choose the file"));
+                    "Reopen TikTok Ghost settings, then choose the file"));
         }
     }
 
@@ -331,7 +331,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
             ImportedFontPreference.pickFile(activeFragment, emoji);
         } else {
             SettingsActionBanner.showNotice(Utils.getContext(), L10n.t(
-                    "Reopen Hushfeed settings, then choose the file"));
+                    "Reopen TikTok Ghost settings, then choose the file"));
         }
     }
 
@@ -341,7 +341,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
             CustomBadgePreference.pickFile(activeFragment);
         } else {
             SettingsActionBanner.showNotice(Utils.getContext(), L10n.t(
-                    "Reopen Hushfeed settings, then choose the file"));
+                    "Reopen TikTok Ghost settings, then choose the file"));
         }
     }
 
@@ -351,13 +351,13 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
             LikesExportPreference.pickFile(activeFragment);
         } else {
             SettingsActionBanner.showNotice(Utils.getContext(), L10n.t(
-                    "Reopen Hushfeed settings, then choose the file"));
+                    "Reopen TikTok Ghost settings, then choose the file"));
         }
     }
 
     /**
      * Owes a restart for a file the next start reads rather than a setting, the way turning
-     * Hushfeed back on owes one for its marker file, and says so on the page open now.
+     * TikTok Ghost back on owes one for its marker file, and says so on the page open now.
      */
     static void noteFileRestartPending(String key) {
         AbstractPreferenceFragment.restartPending.add(key);
@@ -378,7 +378,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
             SeenHistoryFilePreference.pickFile(activeFragment, request);
         } else {
             SettingsActionBanner.showNotice(Utils.getContext(), L10n.t(
-                    "Reopen Hushfeed settings, then choose the file"));
+                    "Reopen TikTok Ghost settings, then choose the file"));
         }
     }
 
@@ -932,7 +932,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
     }
 
     /**
-     * The bar's title: Search settings while a search is typed, else Hushfeed, left off while the
+     * The bar's title: Search settings while a search is typed, else TikTok Ghost, left off while the
      * header's own name is on screen.
      */
     private void showTitle() {
@@ -1523,7 +1523,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
             indexRows(results, category, section, categoryTitle);
             scratch.removePreference(category);
         }
-        // The rows below sit on the home page and the About Hushfeed page, outside the section
+        // The rows below sit on the home page and the About TikTok Ghost page, outside the section
         // categories walked above, so each is indexed by hand. Their category line names where
         // a reader finds them, the home heading or the page; it said "Settings" for all of
         // them, which is no page.
@@ -1543,7 +1543,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
                     "override gates"
             ));
         }
-        // Pause Hushfeed is what a reader asking whether a problem is Hushfeed's searches for.
+        // Pause TikTok Ghost is what a reader asking whether a problem is TikTok Ghost's searches for.
         results.add(new SearchResult(
                 null,
                 BaseSettings.PAUSED.key,
@@ -1560,7 +1560,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
                 about
         ));
         // Searching "build" or "patches" found nothing, and the empty state then blamed patches
-        // left unticked in Morphe Manager, while the row that lists them sat on About Hushfeed.
+        // left unticked in Morphe Manager, while the row that lists them sat on About TikTok Ghost.
         results.add(new SearchResult(
                 null,
                 BuildDetailsPreference.KEY,
@@ -1569,14 +1569,14 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
                 about,
                 "version"
         ));
-        // What's new is on About Hushfeed only until its notes are read, and so is its result.
+        // What's new is on About TikTok Ghost only until its notes are read, and so is its result.
         String releaseVersion = releaseVersion();
         if (ReleaseNotes.pending(context, releaseVersion)) {
             results.add(new SearchResult(
                     null,
                     ReleaseNotes.KEY,
                     L10n.t(context, "What's new"),
-                    L10n.f(context, "Changes in Hushfeed %1$s", ReleaseNotes.rowVersion(context, releaseVersion)),
+                    L10n.f(context, "Changes in TikTok Ghost %1$s", ReleaseNotes.rowVersion(context, releaseVersion)),
                     about,
                     "release notes changelog"
             ));
@@ -1867,10 +1867,10 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
         if (FeatureGateLabRuntime.isInstalled()) addFeatureGateLab(screen);
 
         screen.addPreference(SectionHeadingPreference.compact(context, "Ghost Matte"));
-        // Detailed state and recovery, with Turn Hushfeed back on while paused.
+        // Detailed state and recovery, with Turn TikTok Ghost back on while paused.
         SettingsStatusPreference status = new SettingsStatusPreference(context,
                 Section.DIAGNOSTICS.isAvailable() ? () -> openSection(Section.DIAGNOSTICS) : null);
-        status.setTurnBackOnAction(this::turnHushfeedBackOn);
+        status.setTurnBackOnAction(this::turnTikTok GhostBackOn);
         screen.addPreference(status);
         screen.addPreference(pauseRow(context));
         screen.addPreference(themeRow(context));
@@ -2124,7 +2124,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
         String releaseVersion = releaseVersion();
         if (!ReleaseNotes.pending(context, releaseVersion)) return;
         SettingsMenuPreference notes = new SettingsMenuPreference(context, "What's new",
-                L10n.f(context, "Changes in Hushfeed %1$s", ReleaseNotes.rowVersion(context, releaseVersion)),
+                L10n.f(context, "Changes in TikTok Ghost %1$s", ReleaseNotes.rowVersion(context, releaseVersion)),
                 SettingsMenuPreference.Icon.NEWS, preference -> {
                     ReleaseNotes.show(context, releaseVersion, () -> screen.removePreference(preference));
                     return true;
@@ -2136,7 +2136,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
     }
 
     /**
-     * Pause Hushfeed. It takes the screen-time budget off with everything else, so a locked
+     * Pause TikTok Ghost. It takes the screen-time budget off with everything else, so a locked
      * day refuses it the same way it refuses every budget setting, and so does Wait a day to
      * loosen the budget, the way it refuses Start today over: paused from the next start, the
      * budget would be gone without waiting for anything.
@@ -2155,7 +2155,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
             }
             if (Settings.SESSION_BUDGET_WAIT_TO_LOOSEN.savedValue()) {
                 SettingsActionBanner.showNotice(context, L10n.t(context,
-                        "Wait a day to loosen the budget is on, so Hushfeed stays on"));
+                        "Wait a day to loosen the budget is on, so TikTok Ghost stays on"));
                 return false;
             }
             return true;
@@ -2164,7 +2164,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
     }
 
     /**
-     * Settings theme (#434): these pages and Hushfeed's own pop-ups in TikTok's mode, or always
+     * Settings theme (#434): these pages and TikTok Ghost's own pop-ups in TikTok's mode, or always
      * dark or light. Every surface reads the palette as it paints, so the page is built again to
      * repaint, and a recreated page comes back on the same rows.
      */
@@ -2172,7 +2172,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
         ChoicePreference theme = new ChoicePreference(context, "Settings theme", Settings.SETTINGS_THEME,
                 new String[]{"Match TikTok", "Always dark", "Always light"},
                 new String[]{"tiktok", "dark", "light"})
-                .withNote("Colors these settings and Hushfeed's own pop-ups.");
+                .withNote("Colors these settings and TikTok Ghost's own pop-ups.");
         mark(theme, SettingsIcons.MOON);
         theme.setOnPreferenceChangeListener((preference, value) -> {
             Settings.SETTINGS_THEME.save(String.valueOf(value));
@@ -2228,13 +2228,13 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
     }
 
     /**
-     * Hushfeed language (#431): these pages and Hushfeed's messages in TikTok's language, or in
+     * TikTok Ghost language (#431): these pages and TikTok Ghost's messages in TikTok's language, or in
      * one picked here whatever TikTok shows. The page is built again so every row reads the pick.
      */
     private ChoicePreference languageRow(Context context) {
         ChoicePreference language = new ChoicePreference(context, "TikTok Ghost language", Settings.HUSHFEED_LANGUAGE,
                 L10n.PICK_LABELS, L10n.PICK_VALUES)
-                .withNote("For Hushfeed's settings and messages. TikTok keeps its own language.");
+                .withNote("For TikTok Ghost's settings and messages. TikTok keeps its own language.");
         language.setIcon(SettingsMenuPreference.lineIconDrawable(context, SettingsMenuPreference.Icon.REGION));
         language.setOnPreferenceChangeListener((preference, value) -> {
             Settings.HUSHFEED_LANGUAGE.save(String.valueOf(value));
@@ -2246,7 +2246,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
     }
 
     /** The paused status card's action: safe mode, the switch and the marker file all go. */
-    private void turnHushfeedBackOn() {
+    private void turnTikTok GhostBackOn() {
         Context context = getActivity();
         if (context == null) return;
         boolean pausedBefore = BaseSettings.PAUSED.savedValue();
@@ -2257,27 +2257,27 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
         // switch as never having changed and the restart it owes would go unsaid.
         noteRestartPending(BaseSettings.PAUSED, pausedBefore);
         noteRestartPending(BaseSettings.SAFE_MODE, safeModeBefore);
-        boolean turnedOn = HushfeedPause.turnBackOn(context);
+        boolean turnedOn = TikTok GhostPause.turnBackOn(context);
         // A save that didn't land leaves the switch where it was, and the row says so.
         boolean notSaved = BaseSettings.SAFE_MODE.savedValue() || BaseSettings.PAUSED.savedValue();
         Preference row = findPreference(BaseSettings.PAUSED.key);
         if (row instanceof TogglePreference) ((TogglePreference) row).setChecked(BaseSettings.PAUSED.savedValue());
         noteRestartPending(BaseSettings.PAUSED, pausedBefore);
         noteRestartPending(BaseSettings.SAFE_MODE, safeModeBefore);
-        if (turnedOn && HushfeedPause.reason() == HushfeedPause.Reason.MARKER_FILE) {
+        if (turnedOn && TikTok GhostPause.reason() == TikTok GhostPause.Reason.MARKER_FILE) {
             // The file is no setting, but the start it paused owes a restart all the same.
-            AbstractPreferenceFragment.restartPending.add(HushfeedPause.MARKER_FILE_NAME);
+            AbstractPreferenceFragment.restartPending.add(TikTok GhostPause.MARKER_FILE_NAME);
             refreshRestartPending();
         }
         refreshStatusCard();
         if (turnedOn) {
             SettingsActionBanner.showRestart(context,
-                    L10n.t(context, "Hushfeed turns back on when TikTok restarts."));
+                    L10n.t(context, "TikTok Ghost turns back on when TikTok restarts."));
         } else if (notSaved) {
             SettingsActionBanner.showNotice(context, L10n.t(context, "Couldn't save the change. Try again."));
         } else {
             SettingsActionBanner.showNotice(context, L10n.t(context,
-                    "The file hushfeed-safe-mode couldn't be removed. Delete it from TikTok's folder under Android/data to turn Hushfeed back on."));
+                    "The file hushfeed-safe-mode couldn't be removed. Delete it from TikTok's folder under Android/data to turn TikTok Ghost back on."));
         }
     }
 

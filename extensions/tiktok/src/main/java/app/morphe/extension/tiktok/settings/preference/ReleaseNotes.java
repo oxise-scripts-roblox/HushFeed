@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  *
  * Built on icysymmetra/tiktok-patches-for-morphe (GPL-3.0).
@@ -123,7 +123,7 @@ public final class ReleaseNotes {
      */
     private static String format(String section) {
         return section
-                .replaceAll("(?m)^## ", "Hushfeed ")
+                .replaceAll("(?m)^## ", "TikTok Ghost ")
                 .replaceAll("(?m)^\\* ", "• ")
                 .replace("**", "")
                 .replace("`", "");
@@ -278,7 +278,7 @@ public final class ReleaseNotes {
         return heading.find() ? heading.group(1) : null;
     }
 
-    private static final Pattern SHOWN_HEADING = Pattern.compile("(?m)^Hushfeed (\\d+\\.\\d+\\.\\d+) ");
+    private static final Pattern SHOWN_HEADING = Pattern.compile("(?m)^TikTok Ghost (\\d+\\.\\d+\\.\\d+) ");
 
     private static int compare(BigInteger[] left, BigInteger[] right) {
         for (int index = 0; index < left.length; index++) {

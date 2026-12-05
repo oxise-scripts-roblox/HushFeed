@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  *
  * Built on icysymmetra/tiktok-patches-for-morphe (GPL-3.0).
@@ -25,7 +25,7 @@ import app.morphe.extension.shared.Utils;
 import app.morphe.extension.tiktok.settings.L10n;
 
 /**
- * Feedback that stays inside the Hushfeed settings window instead of disappearing as a toast.
+ * Feedback that stays inside the TikTok Ghost settings window instead of disappearing as a toast.
  *
  * <p>The settings pages replace one another inside a fragment container. The banner sits in the
  * stable surface above that container, with elevation above it, so an Undo offered on one page

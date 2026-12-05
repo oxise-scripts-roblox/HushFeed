@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  */
 package app.morphe.extension.tiktok.settings.preference;
@@ -38,7 +38,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
 /**
  * The two rows under Use an imported font, and the same two under Use an imported emoji font:
  * one picks a font file and copies it into TikTok's files, the other removes it. The text font
- * has a third, which copies in one of the fonts that come with Hushfeed instead (#487).
+ * has a third, which copies in one of the fonts that come with TikTok Ghost instead (#487).
  *
  * <p>The picker answers the settings page, the way the watch-history import does, and the copy
  * runs on a {@link DocumentOperation} worker so a file app that keeps it waiting can't hold the
@@ -75,7 +75,7 @@ public final class ImportedFontPreference extends Preference {
 
     private final boolean removes;
     private final boolean emoji;
-    /** The row that picks one of the fonts that come with Hushfeed (#487). */
+    /** The row that picks one of the fonts that come with TikTok Ghost (#487). */
     private final boolean builtIn;
 
     private ImportedFontPreference(Context context, boolean removes, boolean emoji) {
@@ -124,7 +124,7 @@ public final class ImportedFontPreference extends Preference {
     }
 
     /**
-     * The row that picks one of the fonts that come with Hushfeed, or null where the patch put
+     * The row that picks one of the fonts that come with TikTok Ghost, or null where the patch put
      * none in TikTok's assets.
      */
     public static ImportedFontPreference builtInRow(Context context) {
@@ -410,7 +410,7 @@ public final class ImportedFontPreference extends Preference {
         if (builtIn) {
             setEnabled(!BUSY.get());
             setSummary(BUSY.get() ? L10n.t(context, "Reading the font file") : L10n.f(context,
-                    "Pick one of %1$s fonts that come with Hushfeed. Each is shown in its own style.",
+                    "Pick one of %1$s fonts that come with TikTok Ghost. Each is shown in its own style.",
                     NumberFormat.getInstance().format(BuiltInFonts.names(context).size())));
             return;
         }

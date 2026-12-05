@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  */
 package app.morphe.extension.tiktok.settings.preference;
@@ -28,17 +28,17 @@ public final class GhostModePreference extends TogglePreference {
                 text = "Off. TikTok can report views and typing.";
                 break;
             case PAUSED:
-                text = "Hushfeed is paused. Ghost mode isn't active.";
+                text = "TikTok Ghost is paused. Ghost mode isn't active.";
                 break;
             case PROBLEM:
                 text = "Problem detected. Story views may still be reported. Check Ghost mode diagnostics. The warning stays until TikTok restarts.";
                 break;
             case BLOCKED:
-                text = "Hushfeed blocked TikTok's reports here. It hasn't confirmed that you "
+                text = "TikTok Ghost blocked TikTok's reports here. It hasn't confirmed that you "
                         + "stay off viewer lists.";
                 break;
             default:
-                text = "On. Hushfeed hasn't seen TikTok send any reports since it started.";
+                text = "On. TikTok Ghost hasn't seen TikTok send any reports since it started.";
                 break;
         }
         return L10n.t(getContext(), text);

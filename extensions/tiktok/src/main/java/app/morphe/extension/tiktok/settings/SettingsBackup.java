@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  *
  * Built on icysymmetra/tiktok-patches-for-morphe (GPL-3.0).
@@ -55,7 +55,7 @@ public final class SettingsBackup {
      * Why a backup was refused.
      *
      * <p>Every one of these used to reach the user as "The settings backup was rejected", so a
-     * truncated download, a file from a newer Hushfeed and a perfectly good backup all read the
+     * truncated download, a file from a newer TikTok Ghost and a perfectly good backup all read the
      * same and there was nothing to act on.
      */
     public enum Reason {
@@ -637,7 +637,7 @@ public final class SettingsBackup {
         }
         String format = root.optString("format");
         if (!(FORMAT.equals(format) || LEGACY_FORMAT.equals(format))) {
-            throw new RejectedBackup(Reason.FORMAT, "Not a Hushfeed settings backup");
+            throw new RejectedBackup(Reason.FORMAT, "Not a TikTok Ghost settings backup");
         }
         // Absent is the first schema: a file written before the key existed still reads. Newer
         // is refused by both numbers, since applying a shape this build never saw field by field

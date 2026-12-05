@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  */
 package app.morphe.extension.tiktok.settings;
@@ -20,9 +20,9 @@ import app.morphe.extension.shared.Logger;
 import app.morphe.extension.shared.Utils;
 
 /**
- * TikTok Lite's ways into {@link HushfeedSettingsActivity}, since Lite's feed has none of the
- * TikTok tabs a long press opens the page from: "Open Hushfeed settings" on the app icon's
- * long-press menu (#48), and a Hushfeed row at the top of the profile's menu (#604). The launcher
+ * TikTok Lite's ways into {@link TikTok GhostSettingsActivity}, since Lite's feed has none of the
+ * TikTok tabs a long press opens the page from: "Open TikTok Ghost settings" on the app icon's
+ * long-press menu (#48), and a TikTok Ghost row at the top of the profile's menu (#604). The launcher
  * starts the shortcut as the app itself, so the screen stays unexported. The shortcut is
  * published each time the app's main screen opens, which also renames it when the phone's
  * language changes.
@@ -39,7 +39,7 @@ public final class LauncherSettingsShortcut {
     }
 
     /**
-     * The tap on the Hushfeed row the Settings patch builds for TikTok Lite's profile menu, the one
+     * The tap on the TikTok Ghost row the Settings patch builds for TikTok Lite's profile menu, the one
      * that lists Settings and privacy (#604). The menu closes itself after the tap.
      */
     public static View.OnClickListener menuRowTap() {
@@ -47,7 +47,7 @@ public final class LauncherSettingsShortcut {
     }
 
     /**
-     * Puts the Hushfeed row first in TikTok Lite's profile menu unless Hide the Hushfeed row leaves
+     * Puts the TikTok Ghost row first in TikTok Lite's profile menu unless Hide the TikTok Ghost row leaves
      * it out, as {@link TikTokActivityHook#addSettingsRowFirst} does for TikTok's Settings and
      * privacy. The patch calls this rather than branching inside Lite's menu builder (#264).
      */
@@ -62,13 +62,13 @@ public final class LauncherSettingsShortcut {
             // Without the icon shortcut's CLEAR_TASK, which would close the app under the page.
             context.startActivity(settingsIntent(context).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
         } catch (RuntimeException failure) {
-            Logger.printException(() -> "Could not open Hushfeed settings from the profile menu", failure);
+            Logger.printException(() -> "Could not open TikTok Ghost settings from the profile menu", failure);
         }
     }
 
-    /** The page in Hushfeed's own screen, as the icon's shortcut and the profile menu's row open it. */
+    /** The page in TikTok Ghost's own screen, as the icon's shortcut and the profile menu's row open it. */
     static Intent settingsIntent(Context context) {
-        return new Intent(context, HushfeedSettingsActivity.class).setAction(ACTION);
+        return new Intent(context, TikTok GhostSettingsActivity.class).setAction(ACTION);
     }
 
     /** Called from the app's main screen as it opens; the system call runs off the main thread. */
@@ -79,7 +79,7 @@ public final class LauncherSettingsShortcut {
             try {
                 publishNow(app);
             } catch (Throwable failure) {
-                Logger.printException(() -> "Could not add Open Hushfeed settings to the app icon", failure);
+                Logger.printException(() -> "Could not add Open TikTok Ghost settings to the app icon", failure);
             }
         });
     }
@@ -99,9 +99,9 @@ public final class LauncherSettingsShortcut {
         if (manager == null) return;
         Intent intent = settingsIntent(context)
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
-        String label = L10n.t(context, "Open Hushfeed settings");
+        String label = L10n.t(context, "Open TikTok Ghost settings");
         ShortcutInfo.Builder shortcut = new ShortcutInfo.Builder(context, ID)
-                .setShortLabel("Hushfeed")
+                .setShortLabel("TikTok Ghost")
                 .setLongLabel(label)
                 // First: the launcher's menu shows four by rank, and Lite has four of its own.
                 .setRank(0)
@@ -111,6 +111,6 @@ public final class LauncherSettingsShortcut {
         List<ShortcutInfo> shortcuts = new ArrayList<>();
         shortcuts.add(shortcut.build());
         boolean added = manager.addDynamicShortcuts(shortcuts);
-        Logger.printDebug(() -> "Open Hushfeed settings on the app icon: " + (added ? "added" : "rate limited"));
+        Logger.printDebug(() -> "Open TikTok Ghost settings on the app icon: " + (added ? "added" : "rate limited"));
     }
 }

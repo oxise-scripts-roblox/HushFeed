@@ -71,7 +71,7 @@ public class DebugPreferenceCategory extends ConditionalPreferenceCategory {
             addPreference(new TogglePreference(
                     context,
                     "Show failures on screen",
-                    "While diagnostic logging is on, a message names the part of Hushfeed that failed. Off keeps failures in the report only.",
+                    "While diagnostic logging is on, a message names the part of TikTok Ghost that failed. Off keeps failures in the report only.",
                     BaseSettings.DEBUG_TOAST_ON_ERROR
             ));
 

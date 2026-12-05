@@ -44,7 +44,7 @@ public class TikTokActivityHook {
     private static final String SETTINGS_PAGE_EXTRA = "hushfeed_settings_page";
 
     /**
-     * Whether Settings and privacy lists the Hushfeed row (#264). The patch asks each time the
+     * Whether Settings and privacy lists the TikTok Ghost row (#264). The patch asks each time the
      * list is built, so the switch applies the next time that screen opens.
      */
     public static boolean showSettingsRow() {
@@ -55,7 +55,7 @@ public class TikTokActivityHook {
             // its press brings the row back (#244).
             boolean reachable = ForYouTabSettingsShortcut.opensSettingsNow()
                     || HomeTabSettingsShortcut.opensSettingsNow();
-            if (!reachable) Logger.printInfo(() -> "No long press opens Hushfeed settings, so its row stays");
+            if (!reachable) Logger.printInfo(() -> "No long press opens TikTok Ghost settings, so its row stays");
             return !reachable;
         } catch (Throwable failure) {
             Logger.printException(() -> "showSettingsRow failure", failure);
@@ -64,7 +64,7 @@ public class TikTokActivityHook {
     }
 
     /**
-     * Puts the Hushfeed row first in Settings and privacy unless {@link #showSettingsRow()} says
+     * Puts the TikTok Ghost row first in Settings and privacy unless {@link #showSettingsRow()} says
      * no. The patch calls this rather than branching inside TikTok's list builder: that branch
      * made ART's JIT crash (SIGSEGV in HScheduler::Schedule) compiling the builder once the
      * switch was on, and TikTok then offered its "Restore your experience" safe mode. The list is
@@ -84,7 +84,7 @@ public class TikTokActivityHook {
     }
 
     /**
-     * Whether the page opens in Hushfeed's own {@link HushfeedSettingsActivity} rather than in
+     * Whether the page opens in TikTok Ghost's own {@link TikTok GhostSettingsActivity} rather than in
      * TikTok's ad personalisation screen. The Settings patch turns it on for TikTok Lite (#48),
      * which has no such screen.
      */
@@ -186,7 +186,7 @@ public class TikTokActivityHook {
         // Lab has registered a dispatcher callback since API 33; this screen had not, so it
         // would have lost Back the day that attribute goes. The hook below stays as the path
         // for everything older.
-        new SystemBackHandler("HushfeedSettingsBackCallback")
+        new SystemBackHandler("TikTok GhostSettingsBackCallback")
                 .registerUntilDetached(base, settingsSurface, () -> handleBackPressed(base));
 
         return true;
@@ -246,7 +246,7 @@ public class TikTokActivityHook {
         Context appContext = Utils.getContext();
         if (appContext != null) {
             Intent intent = new Intent(appContext,
-                    ownSettingsActivity() ? HushfeedSettingsActivity.class : AdPersonalizationActivity.class);
+                    ownSettingsActivity() ? TikTok GhostSettingsActivity.class : AdPersonalizationActivity.class);
             intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
             intent.setAction(SETTINGS_ACTION);
             intent.putExtra(SETTINGS_EXTRA, true);

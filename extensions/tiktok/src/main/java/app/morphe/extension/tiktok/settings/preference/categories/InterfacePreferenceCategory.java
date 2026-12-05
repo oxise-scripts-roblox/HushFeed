@@ -34,7 +34,7 @@ import app.morphe.extension.tiktok.settings.preference.TogglePreference;
 
 /**
  * Everything drawn on the feed itself, grouped by where it sits: the right column, the buttons
- * Hushfeed adds, the text beside the video, what is around it, what pops over it, then
+ * TikTok Ghost adds, the text beside the video, what is around it, what pops over it, then
  * captions, clear display and gestures. The status bar and screenshot switches cover the whole
  * app, so they're on App. The page used to be one 27-row "Feed controls" card after the
  * captions, in the order the patches were written.
@@ -228,7 +228,7 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
     }
 
     /**
-     * Every control Hushfeed draws on the video, in one card. They were split between Feed filter
+     * Every control TikTok Ghost draws on the video, in one card. They were split between Feed filter
      * and Playback, so nobody could see in one place which of them would show up. Each starts off,
      * except Block sound on sound pages, which only shows on a page someone opened on purpose.
      */
@@ -1140,7 +1140,7 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
             addPreference(new TogglePreference(
                     context,
                     "Glass sheets and menus",
-                    "Draws the comment sheet, the share sheet, a video's long-press menu, the profile's side menu and Hushfeed's own windows as glass in their own color, with a thin bright edge. On Android 12 and up what's behind them is blurred. Glass opacity and Pill corners set how solid and how round they are. A LIVE room's own panels stay as they are.",
+                    "Draws the comment sheet, the share sheet, a video's long-press menu, the profile's side menu and TikTok Ghost's own windows as glass in their own color, with a thin bright edge. On Android 12 and up what's behind them is blurred. Glass opacity and Pill corners set how solid and how round they are. A LIVE room's own panels stay as they are.",
                     Settings.GLASS_SHEETS
             ));
             addPreference(new TogglePreference(
@@ -1330,9 +1330,9 @@ public final class InterfacePreferenceCategory extends ConditionalPreferenceCate
                         Settings.HOLD_SAVE_TO_DOWNLOAD));
                 // #570: the hold and Download can go to different places.
                 addPreference(new ChoicePreference(context, "Hold saves with", Settings.HOLD_SAVE_WITH,
-                        new String[]{"Same as Download", "Hushfeed", "Your other app"},
+                        new String[]{"Same as Download", "TikTok Ghost", "Your other app"},
                         new String[]{"same", "hushfeed", "app"})
-                        .withNote("Your other app is the one set in Send links to another app. With Hushfeed, "
+                        .withNote("Your other app is the one set in Send links to another app. With TikTok Ghost, "
                                 + "the hold saves here even when that's set. With Your other app, only the hold "
                                 + "sends the link there and every other save stays here."));
             }

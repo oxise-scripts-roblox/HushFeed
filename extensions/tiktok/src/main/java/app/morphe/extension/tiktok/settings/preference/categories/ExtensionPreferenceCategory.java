@@ -308,7 +308,7 @@ public class ExtensionPreferenceCategory extends ConditionalPreferenceCategory {
                     Settings.IMPORTED_FONT
             ));
             addPreference(ImportedFontPreference.pickRow(context));
-            // Only where the patch put the fonts that come with Hushfeed in TikTok's assets.
+            // Only where the patch put the fonts that come with TikTok Ghost in TikTok's assets.
             ImportedFontPreference builtIn = ImportedFontPreference.builtInRow(context);
             if (builtIn != null) addPreference(builtIn);
             addPreference(ImportedFontPreference.removeRow(context));
@@ -456,7 +456,7 @@ public class ExtensionPreferenceCategory extends ConditionalPreferenceCategory {
                     "Show chosen counts on your own profile on this phone. Other people see the real counts.",
                     Settings.LOCAL_PROFILE_COUNTS));
             addPreference(new LocalProfileCountsPreference(context));
-            // With Hushfeed's share sheet rows patched in, the button lives in the sheet (#599).
+            // With TikTok Ghost's share sheet rows patched in, the button lives in the sheet (#599).
             addPreference(new TogglePreference(context, "Local edits on other profiles",
                     SettingsStatus.copyIdsEnabled
                             ? "Adds Edit on this phone to the share sheet on someone else's profile. "
@@ -780,10 +780,10 @@ public class ExtensionPreferenceCategory extends ConditionalPreferenceCategory {
         }
         addPreference(new TogglePreference(
                 context,
-                "Hide the Hushfeed row",
-                "Take Hushfeed out of TikTok's Settings and privacy. To open these settings, press "
+                "Hide the TikTok Ghost row",
+                "Take TikTok Ghost out of TikTok's Settings and privacy. To open these settings, press "
                         + "and hold For You at the top of the feed, or Home if Long-press Home for "
-                        + "Hushfeed settings is on. If neither press can open them, the row stays.",
+                        + "TikTok Ghost settings is on. If neither press can open them, the row stays.",
                 Settings.HIDE_SETTINGS_ROW
         ));
         addPreference(new SettingsRowChecklistPreference(context));
@@ -791,13 +791,13 @@ public class ExtensionPreferenceCategory extends ConditionalPreferenceCategory {
         addPreference(new TogglePreference(
                 context,
                 "Show notices at the top",
-                "Put Hushfeed's notices, like a finished save or a block's Undo, just under the status bar instead of above the tab bar. Swipe a notice left or right to close it.",
+                "Put TikTok Ghost's notices, like a finished save or a block's Undo, just under the status bar instead of above the tab bar. Swipe a notice left or right to close it.",
                 Settings.NOTICES_AT_TOP
         ));
         addPreference(new TogglePreference(
                 context,
                 "Blur behind notices",
-                "Blur the video behind Hushfeed's notices so they look like frosted glass. Needs Android 12 and up. Away from a video they keep the plain dark look.",
+                "Blur the video behind TikTok Ghost's notices so they look like frosted glass. Needs Android 12 and up. Away from a video they keep the plain dark look.",
                 Settings.NOTICE_BLUR
         ));
         // Shown from the same start of TikTok's main screen as the settings row, so every bundle has it.
@@ -820,9 +820,9 @@ public class ExtensionPreferenceCategory extends ConditionalPreferenceCategory {
         // Asked from the same opening of TikTok as the startup message (#377).
         addPreference(new TogglePreference(
                 context,
-                "Check for Hushfeed updates",
-                "Once a day when TikTok opens, ask GitHub if a newer Hushfeed is out and show a "
-                        + "card when it is. The request carries your Hushfeed version and nothing else.",
+                "Check for TikTok Ghost updates",
+                "Once a day when TikTok opens, ask GitHub if a newer TikTok Ghost is out and show a "
+                        + "card when it is. The request carries your TikTok Ghost version and nothing else.",
                 Settings.CHECK_FOR_UPDATES
         ));
         if (SettingsStatus.firstLaunchSetupEnabled) {

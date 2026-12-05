@@ -33,7 +33,7 @@ Puts a save button in the sheet a story's Share button opens. It saves the story
 Save a story from its share sheet	احفظ قصة من قائمة المشاركة
 Save cover	حفظ الغلاف
 Save cover button in the share sheet	زر حفظ الغلاف في ورقة المشاركة
-Saved videos show the @username and the first line of the caption in the bottom left corner. The phone encodes the whole video again to do it, so saving takes longer. Applies to saves made by Hushfeed.	تعرض الفيديوهات المحفوظة @اسم المستخدم والسطر الأول من الوصف في الزاوية السفلية اليسرى. يعيد الهاتف ترميز الفيديو كاملا للقيام بذلك، فيستغرق الحفظ وقتا أطول. ينطبق على عمليات الحفظ التي يقوم بها Hushfeed.
+Saved videos show the @username and the first line of the caption in the bottom left corner. The phone encodes the whole video again to do it, so saving takes longer. Applies to saves made by TikTok Ghost.	تعرض الفيديوهات المحفوظة @اسم المستخدم والسطر الأول من الوصف في الزاوية السفلية اليسرى. يعيد الهاتف ترميز الفيديو كاملا للقيام بذلك، فيستغرق الحفظ وقتا أطول. ينطبق على عمليات الحفظ التي يقوم بها TikTok Ghost.
 Sound format	تنسيق الصوت
 Speed up this video, double tap again to undo	تسريع هذا الفيديو، اضغط مرتين مرة أخرى للتراجع
 Only a watermarked copy existed. Saved to %1$s	كانت توجد نسخة بعلامة مائية فقط. تم الحفظ في %1$s
@@ -52,7 +52,7 @@ Writing the caption on the video: %1$s	جار كتابة الوصف على ال�
 Your TikTok account changed. Choose the file again for this account.	تغير حسابك في TikTok. اختر الملف مرة أخرى لهذا الحساب.
 Reading watch history	جارٍ قراءة سجل المشاهدة
 Importing watch history	استيراد سجل المشاهدة
-Reopen Hushfeed settings, then choose the file	أعد فتح إعدادات Hushfeed، ثم اختر الملف
+Reopen TikTok Ghost settings, then choose the file	أعد فتح إعدادات TikTok Ghost، ثم اختر الملف
 Couldn't start the import. Try again in a moment.	تعذر بدء الاستيراد. حاول مرة أخرى بعد لحظة.
 Your seen history changed before the import finished. Choose the file again.	تغير سجل المشاهدات لديك قبل اكتمال الاستيراد. اختر الملف مرة أخرى.
 Couldn't import watch history. Your saved history is unchanged.	تعذر استيراد سجل المشاهدة. سجلك المحفوظ لم يتغير.
@@ -152,7 +152,7 @@ Turned off %1$d overrides. Check them for TikTok %2$s.|many	تم إيقاف %1$d
 %1$s videos were recorded before each account kept its own list. They hide nothing until you add them here.|few	%1$s فيديوهات تم تسجيلها قبل أن يكون لكل حساب قائمته الخاصة. لا تخفي أي شيء حتى تضيفها هنا.
 %1$s videos were recorded before each account kept its own list. They hide nothing until you add them here.|many	%1$s فيديو تم تسجيله قبل أن يكون لكل حساب قائمته الخاصة. لا يخفي أي شيء حتى تضيفه هنا.
 %1$s was rejected. %2$s	تم رفض %1$s. %2$s
-%1$s · Hushfeed's list only	%1$s · قائمة Hushfeed فقط
+%1$s · TikTok Ghost's list only	%1$s · قائمة TikTok Ghost فقط
 %1$s · current value only	%1$s · القيمة الحالية فقط
 %1$s · declared by TikTok	%1$s · معلن من قبل TikTok
 %1$s · declared by TikTok, with a current value	%1$s · معلن من قبل TikTok، مع قيمة حالية
@@ -259,7 +259,7 @@ Stickers can't be saved to the folder in that file, so your sticker folder was k
 Stop TikTok's speed tests	إيقاف اختبارات سرعة TikTok
 Skipped a creator pattern that could stall: %1$s	تم تخطي نمط منشئ قد يسبب توقفا: %1$s
 That creator pattern could stall the feed, so it wasn't added: %1$s	نمط المنشئ هذا قد يوقف الخلاصة، لذا لم تتم إضافته: %1$s
-This key isn't in Hushfeed's list, so its type can't be checked. Reset the override.	هذا المفتاح غير موجود في قائمة Hushfeed، لذا لا يمكن التحقق من نوعه. أعد تعيين التجاوز.
+This key isn't in TikTok Ghost's list, so its type can't be checked. Reset the override.	هذا المفتاح غير موجود في قائمة TikTok Ghost، لذا لا يمكن التحقق من نوعه. أعد تعيين التجاوز.
 This key touches account safety. Forcing it can change login, region, payment or security checks.	يؤثر هذا المفتاح على أمان الحساب. قد يؤدي فرضه إلى تغيير فحوصات تسجيل الدخول أو المنطقة أو الدفع أو الأمان.
 Activity	النشاط
 Activity center (PIA)	مركز النشاط (PIA)
@@ -391,7 +391,7 @@ Clear all Lab data (overrides, switch, recordings)	مسح كل بيانات Lab 
 Clear all suggested accounts	مسح جميع الحسابات المقترحة
 Clears the recent events, saved crash reports, a recorded screen layout and the Hook status results above.	يمسح الأحداث الأخيرة وتقارير الأعطال المحفوظة وتخطيط الشاشة المسجل ونتائج حالة Hook أعلاه.
 Record a screen's layout	تسجيل تخطيط الشاشة
-Tap, then go to the screen with what you want hidden. After %1$d seconds Hushfeed records how that screen is built, without any of its text, for the diagnostic report.	اضغط، ثم انتقل إلى الشاشة التي تريد إخفاء ما فيها. بعد %1$d ثانية يسجل Hushfeed كيفية بناء تلك الشاشة، دون أي نص منها، لتقرير التشخيص.
+Tap, then go to the screen with what you want hidden. After %1$d seconds TikTok Ghost records how that screen is built, without any of its text, for the diagnostic report.	اضغط، ثم انتقل إلى الشاشة التي تريد إخفاء ما فيها. بعد %1$d ثانية يسجل TikTok Ghost كيفية بناء تلك الشاشة، دون أي نص منها، لتقرير التشخيص.
 Waiting to record. Go to the screen you want recorded.	في انتظار التسجيل. انتقل إلى الشاشة التي تريد تسجيلها.
 A screen's layout is recorded. Export the diagnostic report to send it, or tap to record another.	تم تسجيل تخطيط الشاشة. صدّر التقرير التشخيصي لإرساله، أو انقر لتسجيل تخطيط آخر.
 Go to the screen. Recording in %1$d seconds.	اذهب إلى الشاشة. سيبدأ التسجيل خلال %1$d ثانية.
@@ -511,7 +511,7 @@ Diagnostic report copied to the clipboard	تم نسخ تقرير التشخيص 
 Diagnostics	التشخيص
 Disable	تعطيل
 Stop analytics and tracking	إيقاف التحليلات والتتبع
-Long-press Home for Hushfeed settings	اضغط باستمرار على «الرئيسية» لفتح إعدادات Hushfeed
+Long-press Home for TikTok Ghost settings	اضغط باستمرار على «الرئيسية» لفتح إعدادات TikTok Ghost
 Press and hold the Home tab to open these settings. A tap on Home works as before.	اضغط باستمرار على تبويب Home لفتح هذه الإعدادات. النقر على Home يعمل كما في السابق.
 Search instead of Home	البحث بدلاً من الرئيسية
 The Home tab becomes a search button. Its icon and name say Search, and a tap opens TikTok's search instead of For You. TikTok starts on Inbox, or on Profile when Inbox is hidden, so the feed doesn't play when you open it.	يتحول تبويب الرئيسية إلى زر بحث. تعرض أيقونته واسمه «بحث»، والنقر عليه يفتح بحث TikTok بدلا من «لك». يبدأ TikTok على «صندوق الوارد»، أو على «الملف الشخصي» عندما يكون «صندوق الوارد» مخفيا، حتى لا تعمل الخلاصة عند فتحه.
@@ -541,7 +541,7 @@ Drag to move, release to place	اسحب للتحريك، وأفلت للتثبي
 Drama and Series	دراما ومسلسلات
 Shows TikTok's text in your phone's font instead of TikTok Sans. Icons and gift animations keep their own fonts. Restart TikTok to see the change.	يعرض نص TikTok بخط هاتفك بدلاً من TikTok Sans. تحتفظ الأيقونات وحركات الهدايا بخطوطها الخاصة. أعد تشغيل TikTok لرؤية التغيير.
 Hide the notification saying somebody new followed you before it reaches the drawer. Every other notification is left alone, and the follower still appears in the Inbox.	يخفي الإشعار الذي يقول إن شخصًا جديدًا تابعك قبل أن يصل إلى لوحة الإشعارات. تُترك جميع الإشعارات الأخرى كما هي، ويظل المتابع يظهر في صندوق الوارد.
-Each area shows how many of the things Hushfeed looks for were found in this TikTok and how many are missing.	تعرض كل منطقة كم من الأشياء التي يبحث عنها Hushfeed وُجدت في TikTok هذا وكم منها مفقود.
+Each area shows how many of the things TikTok Ghost looks for were found in this TikTok and how many are missing.	تعرض كل منطقة كم من الأشياء التي يبحث عنها TikTok Ghost وُجدت في TikTok هذا وكم منها مفقود.
 Empty	فارغ
 Empty the menu that opens when you press and hold TikTok's icon on the home screen. Turning this off asks TikTok to build them again. Tapping the icon still opens the app, and a shortcut you pinned yourself stays where you put it.	أفرغ القائمة التي تفتح عند الضغط المطول على أيقونة TikTok في الشاشة الرئيسية. إيقاف هذا الخيار يطلب من TikTok إنشاءها من جديد. النقر على الأيقونة ما زال يفتح التطبيق، والاختصار الذي ثبّتّه بنفسك يبقى في مكانه.
 Enable	تفعيل
@@ -786,9 +786,9 @@ Hold the feed after the budget	أوقف الخلاصة بعد الميزانية
 Home	الرئيسية
 Hook status	حالة الخطاف
 How far each edge press moves the video.	مدى تحريك الفيديو عند الضغط على الحافة.
-Hushfeed can't read the creator pattern %1$s	لا يستطيع Hushfeed قراءة نمط المنشئ %1$s
+TikTok Ghost can't read the creator pattern %1$s	لا يستطيع TikTok Ghost قراءة نمط المنشئ %1$s
 Hid a CAPTCHA. Stuck? Turn off Hide CAPTCHA popups.	أخفيت CAPTCHA. إن علقت فأوقف إخفاء نوافذ CAPTCHA.
-Hushfeed is active	Hushfeed نشط
+TikTok Ghost is active	TikTok Ghost نشط
 Shows the Duet and Stitch options even when the creator turned them off. TikTok may still refuse to accept the result.	يعرض خياري Duet وStitch حتى لو قام المنشئ بإيقافهما. قد يرفض TikTok قبول النتيجة.
 Shows Add to Story in the share sheet and on stories even when the creator turned off content reuse. TikTok may still refuse to post it.	يعرض إضافة إلى القصة في ورقة المشاركة وعلى القصص حتى عندما يقوم المنشئ بإيقاف إعادة استخدام المحتوى. قد يرفض TikTok نشره.
 Import finished	اكتمل الاستيراد
@@ -969,8 +969,8 @@ Open profile and story website links in your system browser instead of TikTok's 
 Open the feed anyway	افتح الخلاصة على أي حال
 Open the feed anyway, %1$d left today	افتح الخلاصة على أي حال، تبقى %1$d اليوم
 Open the feed anyway, the last time today	افتح الخلاصة على أي حال، آخر مرة اليوم
-Open the feed once so Hushfeed can see which bottom tabs TikTok loaded.	افتح الخلاصة مرة واحدة حتى يتمكن Hushfeed من معرفة علامات التبويب السفلية التي قام TikTok بتحميلها.
-Open the feed once so Hushfeed can see which tabs TikTok loaded.	افتح الخلاصة مرة واحدة حتى يتمكن Hushfeed من رؤية التبويبات التي حملها TikTok.
+Open the feed once so TikTok Ghost can see which bottom tabs TikTok loaded.	افتح الخلاصة مرة واحدة حتى يتمكن TikTok Ghost من معرفة علامات التبويب السفلية التي قام TikTok بتحميلها.
+Open the feed once so TikTok Ghost can see which tabs TikTok loaded.	افتح الخلاصة مرة واحدة حتى يتمكن TikTok Ghost من رؤية التبويبات التي حملها TikTok.
 Open the profile again and try once more	افتح الملف الشخصي مرة أخرى وحاول مجددا
 Open the story again and try once more	افتح القصة مرة أخرى وحاول مجددا
 Open TikTok on	فتح TikTok على
@@ -1104,7 +1104,7 @@ Saved photos, covers, story photos and stickers that don't move are the exact fi
 Save field values	حفظ قيم الحقول
 Save full report	حفظ تقرير كامل
 Save media	حفظ الوسائط
-Saves your Hushfeed settings and Feature Gate Lab rules to a file.	يحفظ إعدادات Hushfeed وقواعد Feature Gate Lab في ملف.
+Saves your TikTok Ghost settings and Feature Gate Lab rules to a file.	يحفظ إعدادات TikTok Ghost وقواعد Feature Gate Lab في ملف.
 Save subtitles beside videos	حفظ الترجمة بجانب الفيديو
 Saves TikTok's latest crash report on this phone so it can go in the diagnostic report.	يحفظ أحدث تقرير أعطال من TikTok على هذا الهاتف ليتم تضمينه في التقرير التشخيصي.
 Asks TikTok to clear its caches when its memory nears the point where Android closes the main screen and the feed starts over.	يطلب من TikTok مسح ذاكرته المؤقتة عندما تقترب ذاكرته من الحد الذي يغلق عنده Android الشاشة الرئيسية فتبدأ الخلاصة من جديد.
@@ -1305,7 +1305,7 @@ Tap the like heart twice within %1$d seconds. Removing a like stays immediate.	�
 Tap to start the feed	اضغط لبدء الموجز
 Technical details	تفاصيل تقنية
 Technical details, %1$s	تفاصيل تقنية، %1$s
-That backup was written by a newer Hushfeed than this one. Nothing was altered.	تمت كتابة هذه النسخة الاحتياطية بواسطة Hushfeed أحدث من هذا. لم يتم تغيير أي شيء.
+That backup was written by a newer TikTok Ghost than this one. Nothing was altered.	تمت كتابة هذه النسخة الاحتياطية بواسطة TikTok Ghost أحدث من هذا. لم يتم تغيير أي شيء.
 That creator is already in the list	هذا المنشئ موجود بالفعل في القائمة
 Skipped a creator pattern that's too long: %1$s	تم تخطي نمط منشئ محتوى طويل جدًا: %1$s
 That creator pattern is too long, so it wasn't added: %1$s	نمط المنشئ هذا طويل جدا، لذلك لم تتم إضافته: %1$s
@@ -1323,20 +1323,20 @@ That is %1$d videos today|zero	هذا %1$d فيديو اليوم
 That is %1$d videos today|two	هذا %1$d فيديوهين اليوم
 That is %1$d videos today|few	هذه %1$d فيديوهات اليوم
 That is %1$d videos today|many	هذا %1$d فيديو اليوم
-That isn't a Hushfeed settings backup. Nothing was altered.	هذه ليست نسخة احتياطية لإعدادات Hushfeed. لم يتغير أي شيء.
+That isn't a TikTok Ghost settings backup. Nothing was altered.	هذه ليست نسخة احتياطية لإعدادات TikTok Ghost. لم يتغير أي شيء.
 That isn't an app name. Try something like com.example.downloader, or leave the box empty to keep saving in TikTok.	هذا ليس اسم تطبيق. جرب شيئا مثل com.example.downloader، أو اترك الحقل فارغا لمواصلة الحفظ في TikTok.
 That is one minute today	هذه دقيقة واحدة اليوم
 That is one video today	هذا فيديو واحد اليوم
 That list has too many entries. Keep it to %1$s or fewer.	تلك القائمة تحتوي على عدد كبير جدًا من الإدخالات. اجعلها %1$s أو أقل.
 That list is too large. Keep it to %1$s KB or less.	القائمة كبيرة جدا. اجعلها %1$s KB أو أقل.
 That preset isn't recognized. Choose another.	إعداد مسبق غير معروف. اختر غيره.
-That settings backup contains a feed rule list larger than Hushfeed accepts. Nothing was altered.	تحتوي نسخة الإعدادات الاحتياطية هذه على قائمة قواعد الخلاصة أكبر مما يقبله Hushfeed. لم يتم تغيير أي شيء.
-That settings backup holds a value Hushfeed can't read. Nothing was altered.	نسخة الإعدادات الاحتياطية هذه تحتوي على قيمة لا يستطيع Hushfeed قراءتها. لم يتم تغيير أي شيء.
+That settings backup contains a feed rule list larger than TikTok Ghost accepts. Nothing was altered.	تحتوي نسخة الإعدادات الاحتياطية هذه على قائمة قواعد الخلاصة أكبر مما يقبله TikTok Ghost. لم يتم تغيير أي شيء.
+That settings backup holds a value TikTok Ghost can't read. Nothing was altered.	نسخة الإعدادات الاحتياطية هذه تحتوي على قيمة لا يستطيع TikTok Ghost قراءتها. لم يتم تغيير أي شيء.
 That settings backup holds more Feature Gate Lab rules than the Lab takes. Nothing was altered.	تحتوي نسخة الإعدادات الاحتياطية هذه على قواعد Feature Gate Lab أكثر مما يقبله المختبر. لم يتم تغيير أي شيء.
 That settings backup is damaged or only partly downloaded. Nothing was altered.	نسخة الإعدادات الاحتياطية تالفة أو تم تنزيلها جزئياً فقط. لم يتم تغيير أي شيء.
 That settings backup is incomplete, so it may have been cut short. Nothing was altered.	تلك النسخة الاحتياطية من الإعدادات غير مكتملة، لذا ربما تكون مقتطعة. لم يتم تغيير أي شيء.
 That settings change didn't go through. Nothing was altered.	لم يتم تطبيق تغيير الإعدادات هذا. لم يتم تغيير أي شيء.
-That sticker is in a format Hushfeed can't read	هذا الملصق بصيغة لا يمكن لـ Hushfeed قراءتها
+That sticker is in a format TikTok Ghost can't read	هذا الملصق بصيغة لا يمكن لـ TikTok Ghost قراءتها
 The Lab can't check this. TikTok gets it exactly as typed.	لا يستطيع Lab التحقق من هذا. يستقبله TikTok كما كتبته تماما.
 The Lab couldn't open. Go back and open it again.	تعذر فتح المختبر. ارجع وافتحه مرة أخرى.
 %2$s rules, but the limit is %1$s. Nothing changed.	%2$s قواعد، لكن الحد %1$s. لم يتغير شيء.
@@ -1419,7 +1419,7 @@ Turns off at %1$s	يتوقف عند %1$s
 That loosens the budget. It waits until %1$s.	هذا يوسع الميزانية. سينتظر حتى %1$s.
 That loosens the lock. It waits until %1$s.	هذا يرخي القفل. ينتظر حتى %1$s.
 Today can't start over while Wait a day to loosen the budget is on. The day starts over at %1$s.	لا يمكن لليوم أن يبدأ من جديد بينما يكون خيار «انتظر يومًا قبل تخفيف الميزانية» قيد التشغيل. يبدأ اليوم من جديد في %1$s.
-Wait a day to loosen the budget is on, so Hushfeed stays on	انتظر يومًا قبل تخفيف الميزانية مفعل، لذا يبقى Hushfeed مفعل
+Wait a day to loosen the budget is on, so TikTok Ghost stays on	انتظر يومًا قبل تخفيف الميزانية مفعل، لذا يبقى TikTok Ghost مفعل
 Today has moved on, so there's nothing to put back	تغير اليوم، فلا يوجد شيء لإعادته
 Today is back where it was	عاد اليوم إلى ما كان عليه
 Today started over. Tap again to put the counts back.	بدأ اليوم من جديد. اضغط مرة أخرى لإعادة العدادات.
@@ -1510,7 +1510,7 @@ WebP, exactly as TikTok sent it	WebP، تمامًا كما أرسله TikTok
 What TikTok gets	ما يحصل عليه TikTok
 When TikTok requests this key, return the selected value below	عندما يطلب TikTok هذا المفتاح، قم بإرجاع القيمة المحددة أدناه
 When a video ends in full screen, stay on it instead of moving to the next one. Swiping still moves on.	عندما ينتهي الفيديو في ملء الشاشة، ابق عليه بدلا من الانتقال إلى الفيديو التالي. لا يزال التمرير ينقلك إلى الفيديو التالي.
-While diagnostic logging is on, a message names the part of Hushfeed that failed. Off keeps failures in the report only.	أثناء تشغيل تسجيل التشخيص، تظهر رسالة تسمي الجزء الذي فشل من Hushfeed. عند إيقاف التشغيل، تظل الأعطال في التقرير فقط.
+While diagnostic logging is on, a message names the part of TikTok Ghost that failed. Off keeps failures in the report only.	أثناء تشغيل تسجيل التشخيص، تظهر رسالة تسمي الجزء الذي فشل من TikTok Ghost. عند إيقاف التشغيل، تظل الأعطال في التقرير فقط.
 Window width needed to enable the layout. Restart TikTok to apply this.	يلزم عرض النافذة لتفعيل التخطيط. أعد تشغيل TikTok لتطبيق هذا.
 Words, countries and languages	كلمات، دول ولغات
 Write the video's sound beside it, in the format picked under Sound format. Android 10 and later file audio separately, so it lands in Music under the same folder name as your videos.	احفظ صوت الفيديو بجانبه، بالصيغة المختارة في تنسيق الصوت. على Android 10 والإصدارات الأحدث يُحفظ الصوت منفصلاً، لذلك يظهر في Music داخل مجلد يحمل اسم مجلد الفيديوهات نفسه.
@@ -1522,10 +1522,10 @@ Your filters hid everything TikTok sent, %1$d times in a row. Most were %2$s.	أ
 Your operator's name, like T-Mobile.	اسم شركة الاتصالات لديك، مثل T-Mobile.
 Your operator's numeric code, like 310260.	الرمز الرقمي لمشغلك، مثل 310260.
 Zero means the way out of the hold is always there. Any other number is how many times a day it works. Once they're used up, the hold stays until the day starts over. Ignored while the budget is locked, which removes the way out.	الصفر يعني أن مخرج التثبيت موجود دائمًا. أي رقم آخر هو عدد مرات عمله في اليوم. عند نفادها، يبقى التثبيت حتى يبدأ يوم جديد. يتم تجاهله عندما تكون الميزانية مقفلة، مما يزيل المخرج.
-Zero means no limit. Counts the videos Hushfeed advanced past for you, not the ones you swiped yourself, and starts again when the feed is rebuilt or you change this number.	الصفر يعني بلا حد. يحسب الفيديوهات التي تجاوزها Hushfeed نيابة عنك، وليس التي مررتها بنفسك، ويبدأ العد من جديد عند إعادة بناء الخلاصة أو عند تغيير هذا الرقم.
+Zero means no limit. Counts the videos TikTok Ghost advanced past for you, not the ones you swiped yourself, and starts again when the feed is rebuilt or you change this number.	الصفر يعني بلا حد. يحسب الفيديوهات التي تجاوزها TikTok Ghost نيابة عنك، وليس التي مررتها بنفسك، ويبدأ العد من جديد عند إعادة بناء الخلاصة أو عند تغيير هذا الرقم.
 Zero shows the notice and leaves the feed alone. Anything else covers the feed for that many minutes once a budget is reached. Messages, profiles and search keep working, and nothing in the feed is thrown away.	الصفر يعرض الإشعار ويترك الخلاصة كما هي. أي قيمة أخرى تغطي الخلاصة لهذا العدد من الدقائق بمجرد بلوغ الحد. تبقى الرسائل والملفات الشخصية والبحث تعمل، ولا يُفقد أي شيء في الخلاصة.
 Zero switches this off. A short reminder after that many minutes of watching, and again after the same again. Time on messages, a profile or search doesn't count, and nothing is shown while the feed is on hold.	الصفر يوقف هذا. تذكير قصير بعد هذا العدد من دقائق المشاهدة، ثم مرة أخرى بعد المدة نفسها. الوقت في الرسائل أو ملف شخصي أو البحث لا يُحتسب، ولا يظهر أي شيء أثناء تعليق الخلاصة.
-Zero switches this off. Counts every video that comes up in the feed and tells you when you reach the limit. Separate from the auto-advance session limit under Playback, which counts only videos Hushfeed moved past for you.	الصفر يوقف هذا. يحسب كل فيديو يظهر في الخلاصة ويخبرك عند وصولك إلى الحد. منفصل عن حد جلسة «التقدم التلقائي» ضمن «التشغيل»، الذي يحسب فقط مقاطع الفيديو التي تجاوزها Hushfeed نيابة عنك.
+Zero switches this off. Counts every video that comes up in the feed and tells you when you reach the limit. Separate from the auto-advance session limit under Playback, which counts only videos TikTok Ghost moved past for you.	الصفر يوقف هذا. يحسب كل فيديو يظهر في الخلاصة ويخبرك عند وصولك إلى الحد. منفصل عن حد جلسة «التقدم التلقائي» ضمن «التشغيل»، الذي يحسب فقط مقاطع الفيديو التي تجاوزها TikTok Ghost نيابة عنك.
 Zero switches this off. Count the minutes the player spends running in the feed. Time on messages, a profile or search doesn't count.	الصفر يوقف هذا الخيار. يحسب الدقائق التي يعمل فيها المشغل في الخلاصة. الوقت في الرسائل أو الملف الشخصي أو البحث لا يُحسب.
 collapsed	مطوي
 expanded	موسع
@@ -1545,7 +1545,7 @@ Hide feed videos with place badges, even when they aren't paid ads. To keep the 
 Location-tagged videos	فيديوهات بعلامات موقع
 Makes the heart easier to tap by using the empty space around it. The icon and spacing look the same, and Reply and other buttons keep their own space.	يجعل القلب أسهل في النقر باستخدام المساحة الفارغة حوله. يبدو الرمز والتباعد كما هما، وتحافظ أزرار «رد» وغيرها على مساحتها الخاصة.
 Hides the comment count, the sort, translate and close buttons and the suggestions above them. Use Back or swipe down to close comments.	يخفي عدد التعليقات وأزرار الفرز والترجمة والإغلاق والاقتراحات الموجودة فوقها. استخدم رجوع أو اسحب لأسفل لإغلاق التعليقات.
-Hide TikTok's "Search: ..." banner above the comment count. This doesn't hide the comments or Hushfeed's comment-search box.	أخفِ شريط TikTok «بحث: ...» فوق عدد التعليقات. هذا لا يخفي التعليقات أو مربع البحث في التعليقات من Hushfeed.
+Hide TikTok's "Search: ..." banner above the comment count. This doesn't hide the comments or TikTok Ghost's comment-search box.	أخفِ شريط TikTok «بحث: ...» فوق عدد التعليقات. هذا لا يخفي التعليقات أو مربع البحث في التعليقات من TikTok Ghost.
 Hide the Report button on videos	إخفاء زر «إبلاغ» في الفيديوهات
 Hide the flag button TikTok puts above the creator's picture in some regions. You can still report a video from the share menu.	إخفاء زر العلم الذي يضعه TikTok فوق صورة المنشئ في بعض المناطق. لا يزال بإمكانك الإبلاغ عن فيديو من قائمة المشاركة.
 Hide search rewards	إخفاء مكافآت البحث
@@ -1619,16 +1619,16 @@ this creator	هذا الصانع
 TikTok refused the follow with code %1$s	رفض TikTok المتابعة بالرمز %1$s
 Follow refused, code %1$s. Maybe a hidden CAPTCHA.	رفضت المتابعة، الرمز %1$s. ربما CAPTCHA مخفية.
 Follow refused (%1$s). Maybe a hidden CAPTCHA.	تم رفض المتابعة (%1$s). ربما توجد كابتشا مخفية.
-Hushfeed is paused	Hushfeed متوقف مؤقتًا
-Hushfeed's switches are paused. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay.	مفاتيح Hushfeed متوقفة مؤقتا. إعداداتك تبقى محفوظة. التغييرات التي أجريتها عند التعديل، مثل اسم التطبيق أو أيقونته، تبقى.
-TikTok closed three times within a minute of starting, so Hushfeed paused itself. Your settings stay as they are.	أغلق TikTok ثلاث مرات خلال دقيقة من التشغيل، لذا أوقف Hushfeed نفسه مؤقتا. إعداداتك تبقى كما هي.
-A file named hushfeed-safe-mode in TikTok's folder under Android/data paused Hushfeed. Your settings stay as they are.	ملف باسم hushfeed-safe-mode في مجلد TikTok داخل Android/data أوقف Hushfeed مؤقتًا. تبقى إعداداتك كما هي.
-Turn Hushfeed back on	أعد تشغيل Hushfeed
-Pause Hushfeed	إيقاف Hushfeed مؤقتا
+TikTok Ghost is paused	TikTok Ghost متوقف مؤقتًا
+TikTok Ghost's switches are paused. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay.	مفاتيح TikTok Ghost متوقفة مؤقتا. إعداداتك تبقى محفوظة. التغييرات التي أجريتها عند التعديل، مثل اسم التطبيق أو أيقونته، تبقى.
+TikTok closed three times within a minute of starting, so TikTok Ghost paused itself. Your settings stay as they are.	أغلق TikTok ثلاث مرات خلال دقيقة من التشغيل، لذا أوقف TikTok Ghost نفسه مؤقتا. إعداداتك تبقى كما هي.
+A file named hushfeed-safe-mode in TikTok's folder under Android/data paused TikTok Ghost. Your settings stay as they are.	ملف باسم hushfeed-safe-mode في مجلد TikTok داخل Android/data أوقف TikTok Ghost مؤقتًا. تبقى إعداداتك كما هي.
+Turn TikTok Ghost back on	أعد تشغيل TikTok Ghost
+Pause TikTok Ghost	إيقاف TikTok Ghost مؤقتا
 Settings theme	سمة الإعدادات
-Hushfeed language	لغة Hushfeed
-For Hushfeed's settings and messages. TikTok keeps its own language.	لإعدادات Hushfeed ورسائله. يبقى TikTok بلغته الخاصة.
-# context: the rows below are each language's own name in the Hushfeed language list, kept as they are in every table
+TikTok Ghost language	لغة TikTok Ghost
+For TikTok Ghost's settings and messages. TikTok keeps its own language.	لإعدادات TikTok Ghost ورسائله. يبقى TikTok بلغته الخاصة.
+# context: the rows below are each language's own name in the TikTok Ghost language list, kept as they are in every table
 English	English
 العربية	العربية
 Azərbaycan dili	Azərbaycan dili
@@ -1645,10 +1645,10 @@ Tiếng Việt	Tiếng Việt
 Match TikTok	مطابقة TikTok
 Always dark	داكن دائمًا
 Always light	فاتح دائمًا
-Colors these settings and Hushfeed's own pop-ups.	يلوّن هذه الإعدادات والنوافذ المنبثقة الخاصة بـ Hushfeed.
-Pause Hushfeed's switches after TikTok restarts. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay.	أوقف مفاتيح «إيقاف Hushfeed مؤقتا» بعد إعادة تشغيل TikTok. تبقى إعداداتك محفوظة. التغييرات التي أجريتها عند التعديل، مثل اسم التطبيق أو الرمز، تبقى.
-Hushfeed turns back on when TikTok restarts.	يعود Hushfeed للعمل عند إعادة تشغيل TikTok.
-The file hushfeed-safe-mode couldn't be removed. Delete it from TikTok's folder under Android/data to turn Hushfeed back on.	تعذرت إزالة الملف hushfeed-safe-mode. احذفه من مجلد TikTok الموجود ضمن Android/data لإعادة تشغيل Hushfeed.
+Colors these settings and TikTok Ghost's own pop-ups.	يلوّن هذه الإعدادات والنوافذ المنبثقة الخاصة بـ TikTok Ghost.
+Pause TikTok Ghost's switches after TikTok restarts. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay.	أوقف مفاتيح «إيقاف TikTok Ghost مؤقتا» بعد إعادة تشغيل TikTok. تبقى إعداداتك محفوظة. التغييرات التي أجريتها عند التعديل، مثل اسم التطبيق أو الرمز، تبقى.
+TikTok Ghost turns back on when TikTok restarts.	يعود TikTok Ghost للعمل عند إعادة تشغيل TikTok.
+The file hushfeed-safe-mode couldn't be removed. Delete it from TikTok's folder under Android/data to turn TikTok Ghost back on.	تعذرت إزالة الملف hushfeed-safe-mode. احذفه من مجلد TikTok الموجود ضمن Android/data لإعادة تشغيل TikTok Ghost.
 Hide TikTok Shop in search	إخفاء TikTok Shop في البحث
 Hide the Products block and product cards in search results.	إخفاء كتلة المنتجات وبطاقات المنتجات في نتائج البحث.
 Hide TikTok's Auto scroll button	إخفاء زر التمرير التلقائي في TikTok
@@ -1758,7 +1758,7 @@ Allow storage for TikTok to save the clip	اسمح لتطبيق TikTok بالو�
 This original sound isn't on YouTube Music	هذا الصوت الأصلي ليس على YouTube Music
 Not a handle or id, so ignored: %1$s	ليس اسم مستخدم أو معرف، لذا تم تجاهله: %1$s
 What's new	ما الجديد
-Changes in Hushfeed %1$s	تغييرات في Hushfeed %1$s
+Changes in TikTok Ghost %1$s	تغييرات في TikTok Ghost %1$s
 Reviewed presets	الإعدادات المسبقة المراجعة
 Show See translation	إظهار «عرض الترجمة»
 Reviewed for TikTok %1$s	تمت المراجعة لإصدار TikTok %1$s
@@ -1773,12 +1773,12 @@ Preset doesn't match the gates. Nothing changed.	الإعداد المسبق ل�
 About overrides	حول التجاوزات
 Use {creator}, {date} and {video_id} to build the name. Start with {creator}/ to put each creator in a folder. The file ending is added for you.	استخدم {creator} و{date} و{video_id} لبناء الاسم. ابدأ بـ {creator}/ لوضع كل منشئ في مجلد. تتم إضافة امتداد الملف تلقائيا.
 Save details beside the video	حفظ التفاصيل بجانب الفيديو
-Saves the caption, creator, link and post date in a text file next to the video, or one file for a photo post's original photos. On Android 10 and later, they go in Download or Documents under the same folder name. Applies to saves made by Hushfeed.	يحفظ الوصف والمنشئ والرابط وتاريخ النشر في ملف نصي بجانب الفيديو، أو ملف واحد لصور منشور الصور الأصلية. في Android 10 والإصدارات الأحدث، تذهب إلى Download أو Documents تحت اسم المجلد نفسه. ينطبق على الحفظ الذي يقوم به Hushfeed.
+Saves the caption, creator, link and post date in a text file next to the video, or one file for a photo post's original photos. On Android 10 and later, they go in Download or Documents under the same folder name. Applies to saves made by TikTok Ghost.	يحفظ الوصف والمنشئ والرابط وتاريخ النشر في ملف نصي بجانب الفيديو، أو ملف واحد لصور منشور الصور الأصلية. في Android 10 والإصدارات الأحدث، تذهب إلى Download أو Documents تحت اسم المجلد نفسه. ينطبق على الحفظ الذي يقوم به TikTok Ghost.
 Couldn't write the details file. Save the post again.	تعذر كتابة ملف التفاصيل. احفظ المنشور مرة أخرى.
 Check for already-saved videos	تحقق من الفيديوهات المحفوظة مسبقا
 Forget saved videos	نسيان الفيديوهات المحفوظة
 Undo forgetting saved videos	تراجع عن نسيان الفيديوهات المحفوظة
-Forget which videos Hushfeed saved here, so the already-saved check starts over. The saved files and your settings stay. Turning the check off doesn't erase this record.	ينسى مقاطع الفيديو التي حفظها Hushfeed هنا، بحيث تبدأ عملية التحقق من المحفوظات من جديد. تبقى الملفات المحفوظة وإعداداتك كما هي. إيقاف تشغيل التحقق لا يمحو هذا السجل.
+Forget which videos TikTok Ghost saved here, so the already-saved check starts over. The saved files and your settings stay. Turning the check off doesn't erase this record.	ينسى مقاطع الفيديو التي حفظها TikTok Ghost هنا، بحيث تبدأ عملية التحقق من المحفوظات من جديد. تبقى الملفات المحفوظة وإعداداتك كما هي. إيقاف تشغيل التحقق لا يمحو هذا السجل.
 Forgetting saved videos	نسيان مقاطع الفيديو المحفوظة
 Putting the saved videos back	إعادة الفيديوهات المحفوظة
 Forgotten. Tap to put them back.	تم نسيانهم. اضغط لإعادتهم.
@@ -1814,10 +1814,10 @@ Saving video: %1$s	جارٍ حفظ الفيديو: %1$s
 Saving %1$s of %2$s: %3$s	يتم حفظ %1$s من %2$s: %3$s
 Couldn't save the change. Try again.	تعذر حفظ التغيير. حاول مرة أخرى.
 Off. TikTok can report views and typing.	إيقاف تشغيل. يمكن لـ TikTok الإبلاغ عن المشاهدات والكتابة.
-Hushfeed is paused. Ghost mode isn't active.	Hushfeed متوقف مؤقتًا. وضع الشبح غير نشط.
+TikTok Ghost is paused. Ghost mode isn't active.	TikTok Ghost متوقف مؤقتًا. وضع الشبح غير نشط.
 Problem detected. Story views may still be reported. Check Ghost mode diagnostics. The warning stays until TikTok restarts.	تم اكتشاف مشكلة. قد تظل مشاهدات القصص يتم الإبلاغ عنها. تحقق من تشخيص وضع الشبح. يبقى التحذير حتى يعاد تشغيل TikTok.
-Hushfeed blocked TikTok's reports here. It hasn't confirmed that you stay off viewer lists.	حظر Hushfeed تقارير TikTok هنا. لم يؤكد بعد أنك لن تظهر في قوائم المشاهدين.
-On. Hushfeed hasn't seen TikTok send any reports since it started.	مفعّل. لم يلاحظ Hushfeed أي تقارير يرسلها TikTok منذ بدء تشغيله.
+TikTok Ghost blocked TikTok's reports here. It hasn't confirmed that you stay off viewer lists.	حظر TikTok Ghost تقارير TikTok هنا. لم يؤكد بعد أنك لن تظهر في قوائم المشاهدين.
+On. TikTok Ghost hasn't seen TikTok send any reports since it started.	مفعّل. لم يلاحظ TikTok Ghost أي تقارير يرسلها TikTok منذ بدء تشغيله.
 Ghost mode diagnostics	تشخيص وضع الشبح
 The partial file couldn't be removed. Delete it from the folder you chose.	تعذرت إزالة الملف الجزئي. احذفه من المجلد الذي اخترته.
 The backup didn't start and its partial file couldn't be removed. Delete it from the folder you chose.	لم يبدأ النسخ الاحتياطي وتعذر حذف ملفه الجزئي. احذفه من المجلد الذي اخترته.
@@ -1827,13 +1827,13 @@ Clearing seen videos	جارٍ مسح الفيديوهات المشاهدة
 Couldn't clear seen videos. Try again.	تعذر مسح الفيديوهات التي تمت مشاهدتها. حاول مرة أخرى.
 Keep playing in the background	مواصلة التشغيل في الخلفية
 The video you're watching keeps playing to its end after you leave TikTok or turn the screen off, with TikTok's own media notification to pause it. TikTok's background play switch stays on while this is on. Restart TikTok to apply this.	يستمر الفيديو الذي تشاهده بالعمل حتى نهايته بعد مغادرتك TikTok أو إيقاف تشغيل الشاشة، مع إشعار الوسائط الخاص بـ TikTok لإيقافه مؤقتا. يظل مفتاح التشغيل في الخلفية الخاص بـ TikTok مفعلا ما دام هذا مفعلا. أعد تشغيل TikTok لتطبيق هذا.
-# context: Summary under Keep playing in the background in the Playback settings, shown only in TikTok Lite. The notification is Hushfeed's own media notification with Pause, Play and Close
+# context: Summary under Keep playing in the background in the Playback settings, shown only in TikTok Lite. The notification is TikTok Ghost's own media notification with Pause, Play and Close
 The video you're watching keeps playing after you leave TikTok Lite or turn the screen off, with a notification to pause it or close it. Restart TikTok Lite to apply this.	يستمر الفيديو الذي تشاهده في التشغيل بعد مغادرتك TikTok Lite أو إيقاف تشغيل الشاشة، مع إشعار لإيقافه مؤقتا أو إغلاقه. أعد تشغيل TikTok Lite لتطبيق هذا.
-# context: Text of Hushfeed's media notification in TikTok Lite while the video plays on after you leave the app; the paused state reuses Paused
+# context: Text of TikTok Ghost's media notification in TikTok Lite while the video plays on after you leave the app; the paused state reuses Paused
 Playing in the background	قيد التشغيل في الخلفية
 Replay in the background	التكرار في الخلفية
 When a video ends while TikTok plays in the background, it starts over instead of waiting for you to press Play in the notification. A call or another app's sound still pauses it.	عندما ينتهي الفيديو بينما يعمل TikTok في الخلفية، يبدأ من جديد بدلا من انتظار ضغطك على تشغيل في الإشعار. المكالمة أو صوت تطبيق آخر لا يزال يوقفه مؤقتا.
-Keep playing in the background is on in Hushfeed's Playback settings, so TikTok gets 2 for this key and an override here has no effect until that switch is off.	«مواصلة التشغيل في الخلفية» مفعلة في إعدادات التشغيل في Hushfeed، لذلك يحصل TikTok على 2 لهذا المفتاح ولا يؤثر أي تجاوز هنا حتى يتم إيقاف ذلك المفتاح.
+Keep playing in the background is on in TikTok Ghost's Playback settings, so TikTok gets 2 for this key and an override here has no effect until that switch is off.	«مواصلة التشغيل في الخلفية» مفعلة في إعدادات التشغيل في TikTok Ghost، لذلك يحصل TikTok على 2 لهذا المفتاح ولا يؤثر أي تجاوز هنا حتى يتم إيقاف ذلك المفتاح.
 2, from Keep playing in the background	2، من مواصلة التشغيل في الخلفية
 Let the last video finish	السماح للفيديو الأخير بالانتهاء
 When the budget runs out, the video on screen plays to its end before the hold starts, and you can't swipe to another video meanwhile. If the fade already dimmed the feed, the hold starts right away. Needs a hold. It waits %1$d minutes at most.	عندما ينفد الحد، يكمل الفيديو على الشاشة حتى نهايته قبل بدء القفل، ولا يمكنك التمرير إلى فيديو آخر في هذه الأثناء. إذا كان التلاشي قد خفت الخلاصة بالفعل، يبدأ القفل فورا. يتطلب قفلا. ينتظر %1$d دقيقة على الأكثر.
@@ -1894,7 +1894,7 @@ Hide the Clear display controls leaves the progress bar in sight, so you can sti
 While Clear display is on, also hide the progress bar, the close button and the pause and speed buttons at the bottom. You can still drag along the bottom edge to move through the video. To leave Clear display, press and hold the video and tap Restore display, or pinch the screen.	أثناء تفعيل عرض نظيف، أخفِ أيضًا شريط التقدم وزر الإغلاق وزرَي الإيقاف المؤقت والسرعة في الأسفل. لا يزال بإمكانك السحب على طول الحافة السفلية للتنقل عبر الفيديو. لمغادرة عرض نظيف، اضغط مطولاً على الفيديو وانقر على استعادة العرض، أو اقرص الشاشة.
 Take the Add comment bar off videos you open from a profile, a hashtag, a sound or search, so the video fills the screen down to the bottom. The comment button on the right still opens comments.	أزل شريط إضافة التعليق من الفيديوهات التي تفتحها من ملف شخصي أو هاشتاج أو صوت أو بحث، ليملأ الفيديو الشاشة حتى الأسفل. زر التعليقات على اليمين ما زال يفتح التعليقات.
 Build details	تفاصيل الإصدار
-Copy or save which patches and options this Hushfeed was built with.	انسخ أو احفظ التصحيحات والخيارات المستخدمة في بناء Hushfeed.
+Copy or save which patches and options this TikTok Ghost was built with.	انسخ أو احفظ التصحيحات والخيارات المستخدمة في بناء TikTok Ghost.
 Copy build details	نسخ تفاصيل الإصدار
 Save build details	حفظ تفاصيل الإصدار
 Build details copied to the clipboard	تم نسخ تفاصيل الإصدار إلى الحافظة
@@ -2086,7 +2086,7 @@ Match region fields in requests	مطابقة حقول المنطقة في الط
 Keep the For You feed on your real SIM	إبقاء خلاصة «لك» على شريحتك الحقيقية
 With the SIM changed, TikTok can keep showing videos you've already watched. Turn this on to stop that. Sticker search and the rest of TikTok still see the SIM above, while For You asks for videos with your phone's own SIM country and carrier. Your IP address and account history still count.	مع تغيير شريحة SIM، قد يستمر TikTok في عرض فيديوهات سبق أن شاهدتها. فعّل هذا لإيقاف ذلك. يظل بحث الملصقات وبقية TikTok يرون الشريحة أعلاه، بينما تطلب «لك» فيديوهات ببلد شريحة هاتفك ومشغلها. لا يزال عنوان IP وسجل الحساب محسوبين.
 Use the preset for TikTok's servers	استخدام الإعداد المسبق لخوادم TikTok
-TikTok's servers pick which country's TikTok you get by the SIM they're told about. Hushfeed tells them your real SIM so pictures load where you are, except in countries where TikTok is blocked or restricted. Turn this on if your region won't change or you can't post. Pictures may then not load without a VPN.	تختار خوادم TikTok نسخة البلد التي تحصل عليها من TikTok حسب شريحة SIM التي تُبلَّغ بها. يبلغها Hushfeed بشريحتك الحقيقية لكي تُحمَّل الصور حيث أنت، إلا في البلدان التي يكون فيها TikTok محظورًا أو مقيّدًا. فعّل هذا إذا لم تتغير منطقتك أو لم تتمكن من النشر. قد لا تُحمَّل الصور حينها دون VPN.
+TikTok's servers pick which country's TikTok you get by the SIM they're told about. TikTok Ghost tells them your real SIM so pictures load where you are, except in countries where TikTok is blocked or restricted. Turn this on if your region won't change or you can't post. Pictures may then not load without a VPN.	تختار خوادم TikTok نسخة البلد التي تحصل عليها من TikTok حسب شريحة SIM التي تُبلَّغ بها. يبلغها TikTok Ghost بشريحتك الحقيقية لكي تُحمَّل الصور حيث أنت، إلا في البلدان التي يكون فيها TikTok محظورًا أو مقيّدًا. فعّل هذا إذا لم تتغير منطقتك أو لم تتمكن من النشر. قد لا تُحمَّل الصور حينها دون VPN.
 Show exact LIVE viewer counts	إظهار العدد الدقيق لمشاهدي LIVE
 A LIVE room shows how many people are watching as a rounded number like 1.2K. This shows the exact count instead.	تعرض غرفة LIVE عدد المشاهدين كرقم مقرب مثل 1.2K. يعرض هذا العدد الدقيق بدلا من ذلك.
 Offer LIVE quality in more rooms	إتاحة جودة LIVE في مزيد من الغرف
@@ -2126,7 +2126,7 @@ Logging until %1$s. Tap to stop now.	تسجيل حتى %1$s. انقر للإيق
 Logging diagnostics until %1$s	تسجيل التشخيصات حتى %1$s
 Timed logging stopped	توقف التسجيل الموقوت
 Preview with a made-up post:	معاينة بمنشور وهمي:
-Hushfeed's downloader: %1$s	أداة تنزيل Hushfeed: %1$s
+TikTok Ghost's downloader: %1$s	أداة تنزيل TikTok Ghost: %1$s
 TikTok's downloader: %1$s	أداة التحميل من TikTok: %1$s
 Sound: %1$s	الصوت: %1$s
 Details: %1$s	التفاصيل: %1$s
@@ -2134,15 +2134,15 @@ Subtitles: %1$s	الترجمات: %1$s
 Stickers: %1$s	الملصقات: %1$s
 Live photo clips: %1$s	مقاطع «مقطع الصورة الحية»: %1$s
 TikTok's own name	اسم TikTok الأصلي
-Not a part Hushfeed fills in, so it's kept as typed: %1$s	ليست جزءًا يملؤه Hushfeed، لذا تبقى كما كتبت: %1$s
-Hushfeed's downloader doesn't fill this in, so it's kept as typed: %1$s	لا تملأ أداة تنزيل Hushfeed هذا، لذا يحتفظ به كما كتب: %1$s
+Not a part TikTok Ghost fills in, so it's kept as typed: %1$s	ليست جزءًا يملؤه TikTok Ghost، لذا تبقى كما كتبت: %1$s
+TikTok Ghost's downloader doesn't fill this in, so it's kept as typed: %1$s	لا تملأ أداة تنزيل TikTok Ghost هذا، لذا يحتفظ به كما كتب: %1$s
 If that name is taken, Android adds a number to the new file.	إذا كان هذا الاسم مستخدما، يضيف Android رقما إلى الملف الجديد.
-If that name is taken, Hushfeed adds a number to the new file.	إذا كان هذا الاسم مستخدما، يضيف Hushfeed رقما إلى الملف الجديد.
+If that name is taken, TikTok Ghost adds a number to the new file.	إذا كان هذا الاسم مستخدما، يضيف TikTok Ghost رقما إلى الملف الجديد.
 Don't start the first video	عدم تشغيل الفيديو الأول
 When you open TikTok from its icon, the first video in the feed waits for one tap before it plays. A link, a notification or a shortcut opens as usual.	عند فتح TikTok من أيقونته، ينتظر أول فيديو في الخلاصة نقرة واحدة قبل أن يبدأ التشغيل. يفتح الرابط أو الإشعار أو الاختصار كالمعتاد.
 Network proxy	بروكسي الشبكة
 Send TikTok through a proxy	توجيه TikTok عبر وكيل
-Sends TikTok's feed, search, comments and other app traffic through the proxy below. Videos and LIVE streams still connect directly. Saves and short-link lookups from Hushfeed also connect directly, after their own address checks. Other apps aren't affected.	يوجه خلاصة TikTok والبحث والتعليقات وحركة مرور التطبيق الأخرى عبر الوكيل أدناه. لا تزال الفيديوهات وبث مباشر LIVE تتصل مباشرة. يتصل أيضا الحفظ وعمليات فحص الروابط القصيرة من Hushfeed مباشرة، بعد عمليات التحقق من العنوان الخاصة بها. لا تتأثر التطبيقات الأخرى.
+Sends TikTok's feed, search, comments and other app traffic through the proxy below. Videos and LIVE streams still connect directly. Saves and short-link lookups from TikTok Ghost also connect directly, after their own address checks. Other apps aren't affected.	يوجه خلاصة TikTok والبحث والتعليقات وحركة مرور التطبيق الأخرى عبر الوكيل أدناه. لا تزال الفيديوهات وبث مباشر LIVE تتصل مباشرة. يتصل أيضا الحفظ وعمليات فحص الروابط القصيرة من TikTok Ghost مباشرة، بعد عمليات التحقق من العنوان الخاصة بها. لا تتأثر التطبيقات الأخرى.
 Proxy type	نوع البروكسي
 HTTP	HTTP
 SOCKS5	SOCKS5
@@ -2180,8 +2180,8 @@ Save seen history to a file	حفظ سجل المشاهدات إلى ملف
 Restore seen history from a file	استعادة سجل المشاهدة من ملف
 Save the videos @%1$s has seen, and when, to a JSON file. Anyone who opens the file can see that viewing history.	احفظ مقاطع الفيديو التي شاهدها @%1$s ووقت مشاهدتها في ملف JSON. يمكن لأي شخص يفتح الملف رؤية سجل المشاهدة هذا.
 Save this account's seen videos, and when they were watched, to a JSON file. Anyone who opens the file can see that viewing history.	احفظ الفيديوهات التي شاهدها هذا الحساب ووقت مشاهدتها في ملف JSON. يمكن لأي شخص يفتح الملف رؤية سجل المشاهدة هذا.
-Add a seen-history file saved by Hushfeed to the videos @%1$s has seen. A video in both keeps the newer date.	أضف ملف سجل المشاهدات المحفوظ بواسطة Hushfeed إلى الفيديوهات التي شاهدها @%1$s. الفيديو الموجود في كليهما يحتفظ بالتاريخ الأحدث.
-Add a seen-history file saved by Hushfeed to this account's seen videos. A video in both keeps the newer date.	أضف ملف سجل المشاهدات المحفوظ بواسطة Hushfeed إلى فيديوهات هذا الحساب التي تمت مشاهدتها. الفيديو الموجود في كليهما يحتفظ بالتاريخ الأحدث.
+Add a seen-history file saved by TikTok Ghost to the videos @%1$s has seen. A video in both keeps the newer date.	أضف ملف سجل المشاهدات المحفوظ بواسطة TikTok Ghost إلى الفيديوهات التي شاهدها @%1$s. الفيديو الموجود في كليهما يحتفظ بالتاريخ الأحدث.
+Add a seen-history file saved by TikTok Ghost to this account's seen videos. A video in both keeps the newer date.	أضف ملف سجل المشاهدات المحفوظ بواسطة TikTok Ghost إلى فيديوهات هذا الحساب التي تمت مشاهدتها. الفيديو الموجود في كليهما يحتفظ بالتاريخ الأحدث.
 Sign in to TikTok before saving or restoring seen history.	سجل الدخول إلى TikTok قبل حفظ سجل المشاهدات أو استعادته.
 Saving seen history	حفظ سجل المشاهدات
 Reading the seen-history file	قراءة ملف سجل المشاهدة
@@ -2237,10 +2237,10 @@ Added %1$s seen videos.|many	تمت إضافة %1$s فيديو تمت مشاهد
 %1$s older seen videos were dropped to keep the newest %2$s.|few	تم إسقاط %1$s فيديوهات قديمة تمت مشاهدتها للإبقاء على أحدث %2$s.
 %1$s older seen videos were dropped to keep the newest %2$s.|many	تم إسقاط %1$s فيديو قديم تمت مشاهدته للإبقاء على أحدث %2$s.
 Couldn't restore seen history. Your saved history is unchanged.	تعذر استعادة سجل المشاهدات. سجلك المحفوظ لم يتغير.
-That file is larger than %1$s MB. Choose a seen-history file saved by Hushfeed.	هذا الملف أكبر من %1$s MB. اختر ملف سجل مشاهدات محفوظاً بواسطة Hushfeed.
+That file is larger than %1$s MB. Choose a seen-history file saved by TikTok Ghost.	هذا الملف أكبر من %1$s MB. اختر ملف سجل مشاهدات محفوظاً بواسطة TikTok Ghost.
 That file lists more than %1$s videos. Nothing was restored.	هذا الملف يحتوي على أكثر من %1$s فيديو. لم تتم استعادة أي شيء.
-That isn't a seen-history file saved by Hushfeed. For TikTok's own data export, use Import watch history.	هذا ليس ملف سجل مشاهدة محفوظا بواسطة Hushfeed. لتصدير بيانات TikTok الخاصة، استخدم استيراد سجل المشاهدة.
-That file was saved by a newer Hushfeed. Update Hushfeed, then try again.	تم حفظ هذا الملف بواسطة إصدار أحدث من Hushfeed. قم بتحديث Hushfeed ثم حاول مرة أخرى.
+That isn't a seen-history file saved by TikTok Ghost. For TikTok's own data export, use Import watch history.	هذا ليس ملف سجل مشاهدة محفوظا بواسطة TikTok Ghost. لتصدير بيانات TikTok الخاصة، استخدم استيراد سجل المشاهدة.
+That file was saved by a newer TikTok Ghost. Update TikTok Ghost, then try again.	تم حفظ هذا الملف بواسطة إصدار أحدث من TikTok Ghost. قم بتحديث TikTok Ghost ثم حاول مرة أخرى.
 That seen-history file is damaged or was edited. Nothing was restored.	ملف سجل المشاهدات تالف أو تم تعديله. لم تتم استعادة أي شيء.
 Turn off haptics	إيقاف الاهتزازات
 Stop the short vibrations TikTok plays on its own taps and gestures. Your keyboard and your phone's own haptics stay as they are.	أوقف الاهتزازات القصيرة التي يشغلها TikTok عند نقراته وإيماءاته. تبقى لوحة المفاتيح والاهتزازات الخاصة بهاتفك كما هي.
@@ -2272,7 +2272,7 @@ Turns off TikTok's notification service, so nothing it sends reaches your notifi
 Save details as JSON	حفظ التفاصيل بصيغة JSON
 Saves the details file in JSON format instead of plain text. Useful if another tool will read it.	يحفظ ملف التفاصيل بتنسيق JSON بدلاً من النص العادي. مفيد إذا كانت أداة أخرى ستقرأه.
 Tag saved videos with their details	إضافة تفاصيل إلى الفيديوهات المحفوظة
-Stores the caption, creator, post date and link inside the video file, where media players can read them. Applies to saves made by Hushfeed.	يخزن الوصف واسم المنشئ وتاريخ النشر والرابط داخل ملف الفيديو، حيث يمكن لمشغلات الوسائط قراءتها. يسري على الحفظ الذي يتم عبر Hushfeed.
+Stores the caption, creator, post date and link inside the video file, where media players can read them. Applies to saves made by TikTok Ghost.	يخزن الوصف واسم المنشئ وتاريخ النشر والرابط داخل ملف الفيديو، حيث يمكن لمشغلات الوسائط قراءتها. يسري على الحفظ الذي يتم عبر TikTok Ghost.
 Save the video's cover	حفظ غلاف الفيديو
 Save the cover as well	حفظ الغلاف أيضًا
 Save the video's cover picture at the largest size TikTok has, each time you tap Download. It goes to your photo folder, named after the video.	يحفظ غلاف الفيديو بأكبر حجم يوفره TikTok في كل مرة تنقر فيها على تنزيل. ينتقل إلى مجلد الصور لديك ويسمى باسم الفيديو.
@@ -2317,10 +2317,10 @@ Liked videos	الفيديوهات التي أعجبتك
 Public	عام
 Copy	نسخ
 Copy the full link for short links	نسخ الرابط الكامل للروابط القصيرة
-When Copy link gives a short vt.tiktok.com or vm.tiktok.com link, Hushfeed opens it once in the background to find the full video link and copies that instead. TikTok sees that visit, and it connects directly even when a proxy is on. Links you send to another app go out as they were.	عندما يعطي نسخ الرابط رابطًا قصيرًا vt.tiktok.com أو vm.tiktok.com، يفتحه Hushfeed مرة واحدة في الخلفية ليجد رابط الفيديو الكامل وينسخه بدلاً منه. يرى TikTok تلك الزيارة، ويتصل مباشرة حتى عند تفعيل وكيل. الروابط التي ترسلها إلى تطبيق آخر تخرج كما كانت.
+When Copy link gives a short vt.tiktok.com or vm.tiktok.com link, TikTok Ghost opens it once in the background to find the full video link and copies that instead. TikTok sees that visit, and it connects directly even when a proxy is on. Links you send to another app go out as they were.	عندما يعطي نسخ الرابط رابطًا قصيرًا vt.tiktok.com أو vm.tiktok.com، يفتحه TikTok Ghost مرة واحدة في الخلفية ليجد رابط الفيديو الكامل وينسخه بدلاً منه. يرى TikTok تلك الزيارة، ويتصل مباشرة حتى عند تفعيل وكيل. الروابط التي ترسلها إلى تطبيق آخر تخرج كما كانت.
 Full link copied	تم نسخ الرابط الكامل
 Mark saved videos	تمييز الفيديوهات المحفوظة
-Puts a ✓ by videos and photo posts you saved with Hushfeed, on profile grids and next to the time in the feed. Works only while Check for already-saved videos is on.	يضع ✓ بجانب الفيديوهات ومنشورات الصور التي حفظتها باستخدام Hushfeed، في شبكات الملفات الشخصية وبجانب الوقت في البث. يعمل فقط عندما يكون «تحقق من الفيديوهات المحفوظة مسبقا» مفعلا.
+Puts a ✓ by videos and photo posts you saved with TikTok Ghost, on profile grids and next to the time in the feed. Works only while Check for already-saved videos is on.	يضع ✓ بجانب الفيديوهات ومنشورات الصور التي حفظتها باستخدام TikTok Ghost، في شبكات الملفات الشخصية وبجانب الوقت في البث. يعمل فقط عندما يكون «تحقق من الفيديوهات المحفوظة مسبقا» مفعلا.
 Also replaces the saved region and country code TikTok sends with every request. Signing in still sends your real region. Your IP address and your account's own rules still apply.	يستبدل أيضا المنطقة المحفوظة ورمز البلد الذي يرسله TikTok مع كل طلب. تسجيل الدخول ما زال يرسل منطقتك الحقيقية. عنوان IP الخاص بك وقواعد حسابك الخاصة ما زالت سارية.
 Turn off double tap to react	إيقاف النقر المزدوج للتفاعل
 A double tap on a message no longer adds a heart to it. A single tap and a long press work as before.	النقر المزدوج على رسالة لم يعد يضيف إليها قلبا. النقر المفرد والضغط المطول يعملان كما كانا من قبل.
@@ -2365,7 +2365,7 @@ Hide the Thoughts bubble TikTok shows above a profile picture, and the prompt to
 Turn on Thoughts	تشغيل Thoughts
 Show Thoughts on profiles and in your inbox, and the prompt to share one, for accounts TikTok hasn't turned them on for. TikTok's servers may still refuse to post one. Restart TikTok to apply this.	يعرض Thoughts في الملفات الشخصية وفي صندوق الوارد لديك، ومطالبة مشاركة واحدة، للحسابات التي لم يُفعّلها TikTok لها. قد ترفض خوادم TikTok نشر واحدة. أعد تشغيل TikTok لتطبيق هذا.
 
-About Hushfeed	حول Hushfeed
+About TikTok Ghost	حول TikTok Ghost
 Version, changes and licenses	الإصدار والتغييرات والتراخيص
 Active	نشط
 Paused	متوقف مؤقتا
@@ -2494,7 +2494,7 @@ About	حول
 Your settings	إعداداتك
 Report a problem	الإبلاغ عن مشكلة
 Opens a GitHub report with your versions and settings filled in. Add what happened.	يفتح تقرير GitHub مع تعبئة إصداراتك وإعداداتك. أضف ما حدث.
-Support Hushfeed	دعم Hushfeed
+Support TikTok Ghost	دعم TikTok Ghost
 No app on this phone opens web links	لا يوجد تطبيق على هذا الهاتف يفتح روابط الويب
 # context: toast after a long press hides the Quick setups card from the settings home page; the page name is the one holding the row that brings it back
 # context: row on the Backup and restore page; shows or hides the Quick setups card on the settings home page
@@ -2504,16 +2504,16 @@ Your feed	خلاصتك
 Saving and sharing	الحفظ والمشاركة
 # context: a heading on the settings home page, over Privacy, App, Region, Backup and restore and Feature Gate Lab
 Privacy and app	الخصوصية والتطبيق
-# context: a heading on the settings home page, over Hushfeed's status, Pause, Diagnostics, About, Report a problem and Support; the app's name, usually kept as is
-Hushfeed	Hushfeed
-Open Hushfeed settings	فتح إعدادات Hushfeed
+# context: a heading on the settings home page, over TikTok Ghost's status, Pause, Diagnostics, About, Report a problem and Support; the app's name, usually kept as is
+TikTok Ghost	TikTok Ghost
+Open TikTok Ghost settings	فتح إعدادات TikTok Ghost
 Several photos in one comment	عدة صور في تعليق واحد
 Scrolling comments on videos	تعليقات متحركة فوق الفيديو
 See-through bottom bar	شريط سفلي شفاف
 Let the video reach the bottom of the screen on the main feed and show the tabs over it with no bar behind them.	اجعل الفيديو يصل إلى أسفل الشاشة في الخلاصة الرئيسية واعرض علامات التبويب فوقه بدون شريط خلفها.
 LIVE chat auto-translate	ترجمة تلقائية لدردشة LIVE
 
-The Translate comments button in a LIVE room also needs a Japanese SIM. Turn on Override SIM details in Hushfeed settings > Region, set SIM country preset to Japan, NTT DOCOMO (44010), then restart TikTok.	زر «ترجمة التعليقات» في غرفة LIVE يحتاج أيضًا إلى شريحة SIM يابانية. فعّل تجاوز تفاصيل SIM في إعدادات Hushfeed > المنطقة، واضبط إعداد الدولة لبطاقة SIM على Japan، NTT DOCOMO (44010)، ثم أعد تشغيل TikTok.
+The Translate comments button in a LIVE room also needs a Japanese SIM. Turn on Override SIM details in TikTok Ghost settings > Region, set SIM country preset to Japan, NTT DOCOMO (44010), then restart TikTok.	زر «ترجمة التعليقات» في غرفة LIVE يحتاج أيضًا إلى شريحة SIM يابانية. فعّل تجاوز تفاصيل SIM في إعدادات TikTok Ghost > المنطقة، واضبط إعداد الدولة لبطاقة SIM على Japan، NTT DOCOMO (44010)، ثم أعد تشغيل TikTok.
 Wide videos TikTok allows it on get an Add one-liner button under the video and a one-liner bar in full screen. Other videos stay the same.	تحصل الفيديوهات العريضة التي يسمح بها TikTok على زر لإضافة تعليق من سطر واحد أسفل الفيديو، وعلى شريط لهذه التعليقات في وضع ملء الشاشة. تبقى الفيديوهات الأخرى كما هي.
 
 Pick videos to save from profile grids	اختر الفيديوهات لحفظها من شبكات الملف الشخصي
@@ -2723,8 +2723,8 @@ Open setting location	فتح موقع الإعداد
 Expanded	موسع
 Collapsed	مطوي
 This setting isn't available. Search for another setting.	هذا الإعداد غير متاح. ابحث عن إعداد آخر.
-Hide the Hushfeed row	إخفاء صف Hushfeed
-Take Hushfeed out of TikTok's Settings and privacy. To open these settings, press and hold For You at the top of the feed, or Home if Long-press Home for Hushfeed settings is on. If neither press can open them, the row stays.	أخرج Hushfeed من الإعدادات والخصوصية في TikTok. لفتح هذه الإعدادات، اضغط باستمرار على «لك» أعلى الخلاصة، أو «الرئيسية» إذا كان خيار اضغط باستمرار على «الرئيسية» لفتح إعدادات Hushfeed قيد التشغيل. إذا لم يتمكن أي منهما من فتحها، يبقى الصف.
+Hide the TikTok Ghost row	إخفاء صف TikTok Ghost
+Take TikTok Ghost out of TikTok's Settings and privacy. To open these settings, press and hold For You at the top of the feed, or Home if Long-press Home for TikTok Ghost settings is on. If neither press can open them, the row stays.	أخرج TikTok Ghost من الإعدادات والخصوصية في TikTok. لفتح هذه الإعدادات، اضغط باستمرار على «لك» أعلى الخلاصة، أو «الرئيسية» إذا كان خيار اضغط باستمرار على «الرئيسية» لفتح إعدادات TikTok Ghost قيد التشغيل. إذا لم يتمكن أي منهما من فتحها، يبقى الصف.
 # context: Title of the checklist that hides rows from TikTok's own Settings and privacy page
 Hide Settings and privacy rows	إخفاء صفوف الإعدادات والخصوصية
 # context: Note under that title. A section's title is the small heading over a group of rows on that page
@@ -2858,9 +2858,9 @@ Couldn't make the sticker. Try again.	تعذر إنشاء الملصق. حاول
 Couldn't read that photo. Try another one.	تعذر قراءة تلك الصورة. جرب صورة أخرى.
 This account can't make stickers	لا يمكن لهذا الحساب إنشاء ملصقات
 Sticker added to Saved	تمت إضافة الملصق إلى المحفوظات
-# context: the comment sticker panel. Recently used is a heading Hushfeed adds above Saved, over the last stickers you sent. TikTok's own label for it isn't in the APK, so this is the usual phone wording
+# context: the comment sticker panel. Recently used is a heading TikTok Ghost adds above Saved, over the last stickers you sent. TikTok's own label for it isn't in the APK, so this is the usual phone wording
 Recently used	المستخدمة مؤخرا
-# context: A video's share sheet. Make sticker is a button Hushfeed adds after Save cover, and it turns the video's cover into one of your saved comment stickers. Keep it about as short as Save cover, since share sheet labels get two short lines under the icon
+# context: A video's share sheet. Make sticker is a button TikTok Ghost adds after Save cover, and it turns the video's cover into one of your saved comment stickers. Keep it about as short as Save cover, since share sheet labels get two short lines under the icon
 Make sticker	إنشاء ملصق
 TikTok refused the like: %1$s	رفض TikTok الإعجاب: %1$s
 TikTok refused the like with code %1$s	رفض TikTok الإعجاب بالرمز %1$s
@@ -2870,7 +2870,7 @@ Copy name	نسخ الاسم
 Background play in the long-press menu	تشغيل الخلفية في قائمة الضغط المطول
 Adds TikTok's own background play row to the long-press menu, so you pick it for one video and other videos stop as usual. Has no effect while Keep playing in the background is on. Restart TikTok to apply this.	يضيف صف التشغيل في الخلفية الخاص بـ TikTok إلى قائمة الضغط المطول، فتختاره لفيديو واحد وتتوقف الفيديوهات الأخرى كالمعتاد. لا تأثير له أثناء تفعيل مواصلة التشغيل في الخلفية. أعد تشغيل TikTok لتطبيق هذا.
 1, from Background play in the long-press menu	1، من تشغيل الخلفية في قائمة الضغط المطول
-Background play in the long-press menu is on in Hushfeed's Playback settings, so TikTok gets 1 for this key and an override here has no effect until that switch is off.	تشغيل الخلفية في قائمة الضغط المطول مفعّل في إعدادات التشغيل في Hushfeed، لذلك يحصل TikTok على القيمة 1 لهذا المفتاح، ولا يؤثر أي تجاوز هنا حتى يتم إيقاف تشغيل هذا التبديل.
+Background play in the long-press menu is on in TikTok Ghost's Playback settings, so TikTok gets 1 for this key and an override here has no effect until that switch is off.	تشغيل الخلفية في قائمة الضغط المطول مفعّل في إعدادات التشغيل في TikTok Ghost، لذلك يحصل TikTok على القيمة 1 لهذا المفتاح، ولا يؤثر أي تجاوز هنا حتى يتم إيقاف تشغيل هذا التبديل.
 Keep LIVEs from these creators	إبقاء بثوث LIVE من هؤلاء المبدعين
 With Hide LIVE videos on, these creators' LIVEs stay when TikTok sends them. Separate handles or user IDs with commas.	عند تفعيل إخفاء فيديوهات LIVE، تبقى بثوث LIVE لهؤلاء المنشئين عندما يرسلها TikTok. افصل بين أسماء المستخدمين أو معرفات المستخدم بفواصل.
 Optional. Leave empty for a proxy without a password. TikTok signs in through a small relay on this phone, which other apps here could reach while TikTok is open.	اختياري. اتركه فارغا لوكيل بدون كلمة مرور. يسجل TikTok الدخول عبر مرحل صغير على هذا الهاتف، يمكن أن تصل إليه تطبيقات أخرى هنا أثناء فتح TikTok.
@@ -2931,7 +2931,7 @@ Watch history cleared	تم مسح سجل المشاهدة
 Couldn't open that video. Try again.	تعذر فتح ذلك الفيديو. حاول مرة أخرى.
 Keep the next videos in full screen	إبقاء الفيديوهات التالية في وضع ملء الشاشة
 Full screen opens with just your video on most pages, so there's nothing to swipe to. This brings the videos after it along.	يفتح وضع ملء الشاشة مع الفيديو الخاص بك فقط في معظم الصفحات، فلا يوجد شيء للتمرير إليه. هذا يجلب الفيديوهات التالية معه.
-Off until you tap it. Wipes TikTok's data once, on the next start, and gives it a new Android ID and advertising ID, so it sees a phone it hasn't met. You'll be signed out and lose your drafts. Hushfeed's settings stay.	متوقف حتى تنقر عليه. يمسح بيانات TikTok مرة واحدة، عند بدء التشغيل التالي، ويمنحه معرف Android جديد ومعرف ID للإعلانات جديد، فيرى هاتفا لم يعرفه من قبل. سيتم تسجيل خروجك وستفقد مسوداتك. تظل إعدادات Hushfeed محفوظة.
+Off until you tap it. Wipes TikTok's data once, on the next start, and gives it a new Android ID and advertising ID, so it sees a phone it hasn't met. You'll be signed out and lose your drafts. TikTok Ghost's settings stay.	متوقف حتى تنقر عليه. يمسح بيانات TikTok مرة واحدة، عند بدء التشغيل التالي، ويمنحه معرف Android جديد ومعرف ID للإعلانات جديد، فيرى هاتفا لم يعرفه من قبل. سيتم تسجيل خروجك وستفقد مسوداتك. تظل إعدادات TikTok Ghost محفوظة.
 In use: TikTok sees the identity you made here, and it stays the same on every start. Tap to make another one, which wipes TikTok's data again.	قيد الاستخدام: يرى TikTok الهوية التي أنشأتها هنا، وتبقى كما هي عند كل تشغيل. انقر لإنشاء هوية أخرى، مما يمسح بيانات TikTok مرة أخرى.
 Couldn't finish wiping TikTok's data. Tap to try again.	تعذر إنهاء مسح بيانات TikTok. انقر للمحاولة مرة أخرى.
 Use this phone's own IDs	استخدم IDs هذا الهاتف
@@ -3076,7 +3076,7 @@ The On this day memory at the front of the stories tray goes, and the stories af
 Hide profile pictures in comments	أخف صور الملف الشخصي في التعليقات
 Hide the picture beside each comment and reply. The name and the comment move over to fill its place.	إخفاء الصورة بجانب كل تعليق ورد. ينتقل الاسم والتعليق لملء مكانها.
 # context: a one-time toast over a TikTok puzzle while Hide CAPTCHA popups is off; names that switch, which would have skipped the puzzle
-Hide CAPTCHA popups in Hushfeed skips these	يتخطاها إخفاء نوافذ CAPTCHA المنبثقة في Hushfeed
+Hide CAPTCHA popups in TikTok Ghost skips these	يتخطاها إخفاء نوافذ CAPTCHA المنبثقة في TikTok Ghost
 # context: Region page row title; a list of countries the LIVE feed asks TikTok for rooms from
 LIVE feed countries	دول بث LIVE
 # context: Region page row summary for LIVE feed countries; 'rooms' are LIVE rooms, 'switches above' are the SIM and region switches on the same page
@@ -3116,18 +3116,18 @@ Show the controls	إظهار عناصر التحكم
 Hide Send to new group	إخفاء «إرسال إلى مجموعة جديدة»
 # context: summary of Hide Send to new group; Send separately is TikTok's red button that stays (#375)
 Hides the button that turns the people you picked into a new group chat. Send separately stays.	يخفي الزر الذي يحوّل الأشخاص الذين اخترتهم إلى محادثة جماعية جديدة. يبقى الإرسال المنفصل.
-# context: Switch in Hushfeed settings > App > Appearance (#372)
+# context: Switch in TikTok Ghost settings > App > Appearance (#372)
 AMOLED dark mode	وضع AMOLED الداكن
 Dark mode	الوضع الداكن
 Turns on the dark theme TikTok Lite carries but never lets you pick. Restart TikTok Lite to see the change.	يشغّل المظهر الداكن الموجود في TikTok Lite الذي لا يتيح لك اختياره أبدا. أعد تشغيل TikTok Lite لترى التغيير.
 # context: Summary under the AMOLED dark mode switch
 Fills dark mode with the color picked while patching, pure black unless another was chosen. Turn it off for TikTok's own dark grays. Light mode doesn't change. Restart TikTok to see the change.	يملأ الوضع الداكن باللون المختار أثناء التعديل، أسود نقي ما لم يُختر لون آخر. أوقف تشغيله للحصول على درجات TikTok الرمادية الداكنة. الوضع الفاتح لا يتغير. أعد تشغيل TikTok لرؤية التغيير.
-# context: Switch in Hushfeed settings > App, under the startup message rows (#377)
-Check for Hushfeed updates	التحقق من تحديثات Hushfeed
-# context: Summary under the Check for Hushfeed updates switch
-Once a day when TikTok opens, ask GitHub if a newer Hushfeed is out and show a card when it is. The request carries your Hushfeed version and nothing else.	مرة واحدة يوميا عند فتح TikTok، اسأل GitHub عما إذا كان هناك إصدار أحدث من Hushfeed وأظهر بطاقة عند وجوده. يحمل الطلب إصدار Hushfeed لديك ولا شيء آخر.
+# context: Switch in TikTok Ghost settings > App, under the startup message rows (#377)
+Check for TikTok Ghost updates	التحقق من تحديثات TikTok Ghost
+# context: Summary under the Check for TikTok Ghost updates switch
+Once a day when TikTok opens, ask GitHub if a newer TikTok Ghost is out and show a card when it is. The request carries your TikTok Ghost version and nothing else.	مرة واحدة يوميا عند فتح TikTok، اسأل GitHub عما إذا كان هناك إصدار أحدث من TikTok Ghost وأظهر بطاقة عند وجوده. يحمل الطلب إصدار TikTok Ghost لديك ولا شيء آخر.
 # context: Title of the card shown when a newer release is out; %1$s is its version, like v0.82.0
-Hushfeed %1$s is out	Hushfeed %1$s متوفر
+TikTok Ghost %1$s is out	TikTok Ghost %1$s متوفر
 # context: Text of that card; %1$s is the installed version. Morphe Manager is an app name
 You have %1$s. Update the patches in Morphe Manager, then patch TikTok again.	لديك %1$s. حدث التصحيحات في Morphe Manager، ثم أعد تطبيق التصحيحات على TikTok مرة أخرى.
 # context: Button on that card that opens Morphe Manager
@@ -3312,7 +3312,7 @@ Find and reopen the videos you liked only on this phone	اعثر على الفي
 Videos you like on this phone show up here	الفيديوهات التي تعجبك على هذا الهاتف تظهر هنا
 Likes cleared	تم مسح الإعجابات
 Export followers and following	تصدير المتابِعين والمتابَعين
-Saves the accounts that follow you, or the ones you follow, as a CSV, JSON or plain text file in Download/Hushfeed. They're read at about the pace of scrolling the list, up to %1$s at a time.	يحفظ الحسابات التي تتابعك، أو التي تتابعها، كملف CSV أو JSON أو نص عادي في Download/Hushfeed. تُقرأ بسرعة تقارب سرعة تمرير القائمة، حتى %1$s في المرة الواحدة.
+Saves the accounts that follow you, or the ones you follow, as a CSV, JSON or plain text file in Download/TikTok Ghost. They're read at about the pace of scrolling the list, up to %1$s at a time.	يحفظ الحسابات التي تتابعك، أو التي تتابعها، كملف CSV أو JSON أو نص عادي في Download/TikTok Ghost. تُقرأ بسرعة تقارب سرعة تمرير القائمة، حتى %1$s في المرة الواحدة.
 # context: a file type on the Export followers and following list, as in "Followers (Plain text)"
 Plain text	نص عادي
 A list is already being read	تجري قراءة قائمة بالفعل
@@ -3557,9 +3557,9 @@ The end of the random window. If it's earlier than When to send, the window runs
 Jump to a date on Favorites grids	الانتقال إلى تاريخ في شبكات المفضلات
 Adds a button to the Favorites grid's top corner that starts your saved videos at a year or month you pick, so older saves load without scrolling past newer ones. Pick Newest saves there to go back.	يضيف زرًا إلى الزاوية العلوية لشبكة المفضلات يبدأ عرض فيديوهاتك المحفوظة من سنة أو شهر تختاره، بحيث يتم تحميل المحفوظات القديمة دون التمرير عبر الأحدث. اختر أحدث المحفوظات هناك للعودة.
 Newest saves	أحدث المحفوظات
-# context: App > Use system font: fonts that come with Hushfeed (#487); a picked one becomes the imported font
+# context: App > Use system font: fonts that come with TikTok Ghost (#487); a picked one becomes the imported font
 Pick a built-in font	اختر خطًا مدمجًا
-Pick one of %1$s fonts that come with Hushfeed. Each is shown in its own style.	اختر واحدًا من %1$s خطًا مضمّنة مع Hushfeed. يظهر كل خط بأسلوبه الخاص.
+Pick one of %1$s fonts that come with TikTok Ghost. Each is shown in its own style.	اختر واحدًا من %1$s خطًا مضمّنة مع TikTok Ghost. يظهر كل خط بأسلوبه الخاص.
 Built-in fonts	الخطوط المدمجة
 Delete	حذف
 Delete your picked posts	حذف منشوراتك المختارة
@@ -3571,7 +3571,7 @@ After a LIVE you open from the row at the top of Following, swiping takes you th
 Remember saved videos	تذكر الفيديوهات المحفوظة
 Keeps the cover, creator, caption and post date of each video in your Favorites on this phone as the grid loads it. If one is later deleted or made private, its tile shows the kept cover and creator instead of a grey box, and a tap shows the rest. Videos that were already gone can't be recovered.	يحتفظ على هذا الهاتف بغلاف كل فيديو في مفضلاتك وصانعه ووصفه وتاريخ نشره عند تحميله في الشبكة. إذا حُذف أحدها لاحقًا أو أصبح خاصًا، يعرض مربعه الغلاف المحفوظ واسم الصانع بدل مربع رمادي، والنقر عليه يعرض الباقي. الفيديوهات التي اختفت من قبل لا يمكن استرجاعها.
 Unavailable saved videos	الفيديوهات المحفوظة غير المتاحة
-See the saved videos that went away after Hushfeed remembered them	اعرض الفيديوهات المحفوظة التي اختفت بعد أن تذكرها Hushfeed
+See the saved videos that went away after TikTok Ghost remembered them	اعرض الفيديوهات المحفوظة التي اختفت بعد أن تذكرها TikTok Ghost
 Saved videos that go away show up here	الفيديوهات المحفوظة التي تختفي تظهر هنا
 Unavailable saved videos cleared	تم مسح الفيديوهات غير المتاحة
 Unavailable saved video	فيديو محفوظ غير متاح
@@ -3600,19 +3600,19 @@ Profile picture (medium)	الصورة الشخصية (متوسطة)
 Profile picture (large)	الصورة الشخصية (كبيرة)
 # context: Account facts line: web link to the cover picture TikTok keeps for the profile (cover_url)
 Profile cover	غلاف الملف الشخصي
-# context: Switch in Hushfeed settings > App, under Account facts on profiles: draws each Account facts line as a rounded bar (#549)
+# context: Switch in TikTok Ghost settings > App, under Account facts on profiles: draws each Account facts line as a rounded bar (#549)
 Account facts in rounded bars	حقائق الحساب في أشرطة مستديرة
 # context: Summary of Account facts in rounded bars; the line's name is small text above its value inside one bar (#549)
 Each line on the Account facts sheet sits in a rounded bar of its own, its name small over its value, so long values are easier to read. Tap a bar to copy its value.	يظهر كل سطر في نافذة حقائق الحساب داخل شريط مستدير خاص به، واسمه بخط صغير فوق قيمته، فتسهل قراءة القيم الطويلة. اضغط على شريط لنسخ قيمته.
-# context: Checklist row in Hushfeed settings > App, under Account facts on profiles: one box per Account facts line to leave off (#549)
+# context: Checklist row in TikTok Ghost settings > App, under Account facts on profiles: one box per Account facts line to leave off (#549)
 Hide lines in Account facts	إخفاء أسطر من حقائق الحساب
 # context: First summary line of Hide lines in Account facts; the second line is Nothing hidden. or Hidden: (#549)
 Pick what to leave off the Account facts sheet. The rest stays on it.	اختر ما تريد إزالته من نافذة حقائق الحساب. يبقى الباقي فيها.
 # context: Box in Hide lines in Account facts covering the three profile picture link lines (small, medium, large) (#549)
 Profile picture links	روابط الصورة الشخصية
 # context: Message on the Account facts sheet when the reader hid every line (#549)
-Every line is hidden. Clear some boxes under Hide lines in Account facts in Hushfeed settings.	كل الأسطر مخفية. أزل التحديد عن بعض المربعات في إخفاء أسطر من حقائق الحساب في إعدادات Hushfeed.
-# context: Switch in Hushfeed settings > App, under Copy bio and IDs: the share sheet's copy buttons open a small sheet first (#549)
+Every line is hidden. Clear some boxes under Hide lines in Account facts in TikTok Ghost settings.	كل الأسطر مخفية. أزل التحديد عن بعض المربعات في إخفاء أسطر من حقائق الحساب في إعدادات TikTok Ghost.
+# context: Switch in TikTok Ghost settings > App, under Copy bio and IDs: the share sheet's copy buttons open a small sheet first (#549)
 Show the value before copying	إظهار القيمة قبل النسخ
 # context: Summary of Show the value before copying; the four names are the share sheet buttons' own labels and Copy is the sheet's button (#549)
 The Copy name, Copy username, Copy user ID and Copy video ID buttons on a share sheet open a small sheet with the value and a Copy button instead of copying right away. Account facts opens at the bottom with a Copy button on every line.	أزرار نسخ الاسم ونسخ اسم المستخدم ونسخ معرف المستخدم وانسخ ID الفيديو في ورقة المشاركة تفتح نافذة صغيرة فيها القيمة وزر نسخ بدلًا من النسخ مباشرةً. تفتح حقائق الحساب في أسفل الشاشة مع زر نسخ في كل سطر.
@@ -3674,13 +3674,13 @@ After the view count	بعد عدد المشاهدات
 Above the view count	فوق عدد المشاهدات
 Above the view count takes the video length along with the date.	مع «فوق عدد المشاهدات» تنتقل مدة الفيديو مع التاريخ.
 Show notices at the top	إظهار الإشعارات في الأعلى
-Put Hushfeed's notices, like a finished save or a block's Undo, just under the status bar instead of above the tab bar. Swipe a notice left or right to close it.	يضع إشعارات Hushfeed، مثل اكتمال الحفظ أو «تراجع» بعد الحظر، أسفل شريط الحالة مباشرة بدلا من فوق شريط التبويبات. اسحب الإشعار يسارا أو يمينا لإغلاقه.
+Put TikTok Ghost's notices, like a finished save or a block's Undo, just under the status bar instead of above the tab bar. Swipe a notice left or right to close it.	يضع إشعارات TikTok Ghost، مثل اكتمال الحفظ أو «تراجع» بعد الحظر، أسفل شريط الحالة مباشرة بدلا من فوق شريط التبويبات. اسحب الإشعار يسارا أو يمينا لإغلاقه.
 Blur behind notices	ضبابية خلف الإشعارات
-Blur the video behind Hushfeed's notices so they look like frosted glass. Needs Android 12 and up. Away from a video they keep the plain dark look.	يجعل الفيديو خلف إشعارات Hushfeed ضبابيا لتبدو كزجاج مصنفر. يتطلب Android 12 أو أحدث. بعيدا عن الفيديو تحتفظ بمظهرها الداكن العادي.
-# context: Settings toggle title: draws TikTok's comment, share and long-press sheets, the profile's side menu and Hushfeed's dialogs as see-through frosted glass
+Blur the video behind TikTok Ghost's notices so they look like frosted glass. Needs Android 12 and up. Away from a video they keep the plain dark look.	يجعل الفيديو خلف إشعارات TikTok Ghost ضبابيا لتبدو كزجاج مصنفر. يتطلب Android 12 أو أحدث. بعيدا عن الفيديو تحتفظ بمظهرها الداكن العادي.
+# context: Settings toggle title: draws TikTok's comment, share and long-press sheets, the profile's side menu and TikTok Ghost's dialogs as see-through frosted glass
 Glass sheets and menus	لوحات وقوائم زجاجية
 # context: Settings toggle summary for Glass sheets and menus; Glass opacity and Pill corners are the names of two rows just above it, LIVE stays as written
-Draws the comment sheet, the share sheet, a video's long-press menu, the profile's side menu and Hushfeed's own windows as glass in their own color, with a thin bright edge. On Android 12 and up what's behind them is blurred. Glass opacity and Pill corners set how solid and how round they are. A LIVE room's own panels stay as they are.	يعرض لوحة التعليقات ولوحة المشاركة وقائمة الضغط المطوّل على الفيديو والقائمة الجانبية للملف الشخصي ونوافذ Hushfeed نفسها كزجاج بلونها الخاص، مع حافة رفيعة فاتحة. على Android 12 والأحدث يصبح ما خلفها ضبابيًا. شفافية الزجاج وزوايا الحبة تحددان مدى كثافتها واستدارتها. تبقى لوحات غرفة LIVE الخاصة كما هي.
+Draws the comment sheet, the share sheet, a video's long-press menu, the profile's side menu and TikTok Ghost's own windows as glass in their own color, with a thin bright edge. On Android 12 and up what's behind them is blurred. Glass opacity and Pill corners set how solid and how round they are. A LIVE room's own panels stay as they are.	يعرض لوحة التعليقات ولوحة المشاركة وقائمة الضغط المطوّل على الفيديو والقائمة الجانبية للملف الشخصي ونوافذ TikTok Ghost نفسها كزجاج بلونها الخاص، مع حافة رفيعة فاتحة. على Android 12 والأحدث يصبح ما خلفها ضبابيًا. شفافية الزجاج وزوايا الحبة تحددان مدى كثافتها واستدارتها. تبقى لوحات غرفة LIVE الخاصة كما هي.
 # context: Settings toggle title under Show follow status: edit counts and pictures of someone else's profile, shown only on this phone
 Local edits on other profiles	تعديلات محلية على الملفات الأخرى
 # context: Settings toggle summary for Local edits on other profiles; Edit on this phone and Use TikTok's are button labels and must match their own rows
@@ -3703,7 +3703,7 @@ Couldn't use that picture. Pick another.	تعذر استخدام هذه الصو
 Saved. Open the profile again.	تم الحفظ. افتح الملف مرة أخرى.
 # context: Toast after Use TikTok's: someone else's profile shows TikTok's own counts once it's opened again
 Reset to TikTok's. Open the profile again.	أُعيدت قيم TikTok. افتح الملف مرة أخرى.
-# context: Settings row title on Hushfeed's main page, under Settings theme: moving colors on a few texts
+# context: Settings row title on TikTok Ghost's main page, under Settings theme: moving colors on a few texts
 Animated text	نص متحرك
 # context: Animated text choice: TikTok's cyan and red drifting slowly along the text
 Gradient	تدرج
@@ -3757,8 +3757,8 @@ TikTok showed no posts to save	لم يعرض TikTok أي منشورات لحفظ
 Whole profile	الملف الشخصي كاملًا
 # context: Downloads row title; Followers and Following are TikTok's two list pages
 Export button on Followers and Following	زر تصدير في «المتابعون» و«أتابعه»
-# context: Summary of the row above; Download/Hushfeed is the phone's folder and stays as written
-Adds an Export button to anyone's Followers and Following lists. It scrolls the list at a person's pace to load more accounts, then saves each one's username, name, user ID and follow status in Download/Hushfeed. A private list stays private, and anything that opens over the list, like a CAPTCHA, stops it.	يضيف زر تصدير إلى قائمتي «المتابعون» و«أتابعه» لأي شخص. يمرّر القائمة بوتيرة شخص عادي لتحميل مزيد من الحسابات، ثم يحفظ اسم المستخدم والاسم ومعرّف المستخدم وحالة المتابعة لكل حساب في Download/Hushfeed. تبقى القائمة الخاصة خاصة، وأي شيء يُفتح فوق القائمة، مثل اختبار CAPTCHA، يوقفه.
+# context: Summary of the row above; Download/TikTok Ghost is the phone's folder and stays as written
+Adds an Export button to anyone's Followers and Following lists. It scrolls the list at a person's pace to load more accounts, then saves each one's username, name, user ID and follow status in Download/TikTok Ghost. A private list stays private, and anything that opens over the list, like a CAPTCHA, stops it.	يضيف زر تصدير إلى قائمتي «المتابعون» و«أتابعه» لأي شخص. يمرّر القائمة بوتيرة شخص عادي لتحميل مزيد من الحسابات، ثم يحفظ اسم المستخدم والاسم ومعرّف المستخدم وحالة المتابعة لكل حساب في Download/TikTok Ghost. تبقى القائمة الخاصة خاصة، وأي شيء يُفتح فوق القائمة، مثل اختبار CAPTCHA، يوقفه.
 # context: Downloads row title: how many accounts the Followers or Following export takes
 Accounts in a list export	عدد الحسابات في تصدير القائمة
 # context: Summary of the row above; %1$s is the most it takes
@@ -3803,21 +3803,21 @@ System and other notices	إشعارات النظام وغيرها
 Keep out of the Inbox	إبعاد عن صندوق الوارد
 # context: Summary of the row above; the Activity page is the one TikTok's Activity row in the Inbox opens, with a tab per kind, and the badge is the red count or dot on the Inbox tab
 Pick which notifications never show in your Inbox. Their rows leave the Inbox, the Activity page leaves them out of every list but their own tab, and the Inbox badge stops counting them.	اختر الإشعارات التي لن تظهر أبدًا في صندوق الوارد. تختفي صفوفها من صندوق الوارد، وتستبعدها صفحة النشاط من كل قائمة عدا علامة التبويب الخاصة بها، وتتوقف شارة صندوق الوارد عن عدّها.
-# context: Settings row title under Hold TikTok's save button to download. It picks where a hold on the save button sends the video: the same place as Download, Hushfeed itself, or the other app set in Send links to another app
+# context: Settings row title under Hold TikTok's save button to download. It picks where a hold on the save button sends the video: the same place as Download, TikTok Ghost itself, or the other app set in Send links to another app
 Hold saves with	الحفظ بالضغط المطول عبر
 # context: Choice in the Hold saves with list. The hold goes wherever the share sheet's Download button goes
 Same as Download	مثل تنزيل
 # context: Choice in the Hold saves with list. It's the app whose ID is typed in Send links to another app
 Your other app	تطبيقك الآخر
-# context: Note under the Hold saves with choices. Hushfeed and Your other app are two of the choices, and Send links to another app is a row title on the Downloads page
-Your other app is the one set in Send links to another app. With Hushfeed, the hold saves here even when that's set. With Your other app, only the hold sends the link there and every other save stays here.	تطبيقك الآخر هو المحدد في إرسال الروابط إلى تطبيق آخر. مع Hushfeed، يحفظ الضغط المطول هنا حتى عند ضبط ذلك. مع تطبيقك الآخر، يرسل الضغط المطول وحده الرابط إلى هناك وتبقى كل عمليات الحفظ الأخرى هنا.
-# context: A video's share sheet. Save sound is a button Hushfeed adds after Save cover or Download, and it saves only the video's sound. Keep it about as short as Save cover, since share sheet labels get two short lines under the icon
+# context: Note under the Hold saves with choices. TikTok Ghost and Your other app are two of the choices, and Send links to another app is a row title on the Downloads page
+Your other app is the one set in Send links to another app. With TikTok Ghost, the hold saves here even when that's set. With Your other app, only the hold sends the link there and every other save stays here.	تطبيقك الآخر هو المحدد في إرسال الروابط إلى تطبيق آخر. مع TikTok Ghost، يحفظ الضغط المطول هنا حتى عند ضبط ذلك. مع تطبيقك الآخر، يرسل الضغط المطول وحده الرابط إلى هناك وتبقى كل عمليات الحفظ الأخرى هنا.
+# context: A video's share sheet. Save sound is a button TikTok Ghost adds after Save cover or Download, and it saves only the video's sound. Keep it about as short as Save cover, since share sheet labels get two short lines under the icon
 Save sound	حفظ الصوت
 # context: Downloads settings row title. It turns on the Save sound button in a video's share sheet
 Save sound button in the share sheet	زر حفظ الصوت في ورقة المشاركة
 # context: Summary of the row above. Sound format is a row title on the same page, and Music is the phone's music folder, left in English
 Adds Save sound next to Download when you share a video, so you can save just its sound. It uses the format picked under Sound format, and on Android 10 and later it lands in Music under the same folder name as your videos.	يضيف حفظ الصوت بجانب تنزيل عند مشاركة فيديو، لتحفظ صوته فقط. يستخدم الصيغة المختارة في تنسيق الصوت، وعلى Android 10 والإصدارات الأحدث يظهر في Music داخل مجلد يحمل اسم مجلد الفيديوهات نفسه.
-# context: Toast after tapping Save sound in the share sheet on a post that has no sound Hushfeed can fetch
+# context: Toast after tapping Save sound in the share sheet on a post that has no sound TikTok Ghost can fetch
 This video has no sound to save	لا يحتوي هذا الفيديو على صوت للحفظ
 Best quality for Offline videos	أفضل جودة للفيديوهات دون اتصال
 Saves offline videos in the sharpest quality TikTok has instead of the lighter one it usually picks. Each video takes more storage. Videos you already saved stay as they are.	يحفظ الفيديوهات دون اتصال بأوضح جودة يوفرها TikTok بدلًا من الجودة الأخف التي يختارها عادةً. يشغل كل فيديو مساحة تخزين أكبر. تبقى الفيديوهات التي حفظتها من قبل كما هي.
@@ -3923,7 +3923,7 @@ Orange	برتقالي
 Teal	أزرق مخضر
 # context: Settings > Playback, a switch under Keep watching in a small window: shows how long a LIVE has been on and how many watch, in the small window
 LIVE time and viewers in the small window	مدة LIVE والمشاهدون في النافذة الصغيرة
-# context: Summary of the row above. Ghost mode is the switch of that name in Hushfeed settings
+# context: Summary of the row above. Ghost mode is the switch of that name in TikTok Ghost settings
 A LIVE in the small window shows how long it has been on and how many people are watching beside the video, with Ghost mode off too.	يعرض LIVE في النافذة الصغيرة بجانب الفيديو منذ متى بدأ وعدد من يشاهدونه، حتى مع إيقاف وضع الشبح.
 # context: Settings > Playback, LIVE rows: a switch that adds a Share button to the small picture-in-picture window a LIVE goes into
 Share in a LIVE's small window	مشاركة في نافذة LIVE الصغيرة
@@ -3933,14 +3933,14 @@ Share this LIVE	مشاركة LIVE هذا
 No LIVE found to share. Reopen the LIVE.	لم يتم العثور على LIVE للمشاركة. أعد فتح LIVE.
 # context: Settings > Playback, LIVE rows: a choice under Share in a LIVE's small window, picking what the button in a LIVE's small picture-in-picture window opens
 The small window's button opens	زر النافذة الصغيرة يفتح
-# context: A choice of the row above, and the name of the button in a LIVE's small window that opens Hushfeed's own menu. Hushfeed is the app's name
-Hushfeed menu	قائمة Hushfeed
+# context: A choice of the row above, and the name of the button in a LIVE's small window that opens TikTok Ghost's own menu. TikTok Ghost is the app's name
+TikTok Ghost menu	قائمة TikTok Ghost
 # context: The other choice of that row: Android's own share menu
 Your phone's share sheet	قائمة المشاركة في هاتفك
-# context: Summary of the switch Share in a LIVE's small window. Ghost mode is the switch of that name in Hushfeed settings
-Adds a button to a LIVE's small window that opens Hushfeed's menu or your phone's share sheet while the LIVE keeps playing in the window. Nothing goes to TikTok, so it works with Ghost mode on.	يضيف زرًا إلى نافذة LIVE الصغيرة يفتح قائمة Hushfeed أو قائمة المشاركة في هاتفك بينما يستمر LIVE في النافذة. لا يُرسل شيء إلى TikTok، لذلك يعمل مع تشغيل وضع الشبح.
+# context: Summary of the switch Share in a LIVE's small window. Ghost mode is the switch of that name in TikTok Ghost settings
+Adds a button to a LIVE's small window that opens TikTok Ghost's menu or your phone's share sheet while the LIVE keeps playing in the window. Nothing goes to TikTok, so it works with Ghost mode on.	يضيف زرًا إلى نافذة LIVE الصغيرة يفتح قائمة TikTok Ghost أو قائمة المشاركة في هاتفك بينما يستمر LIVE في النافذة. لا يُرسل شيء إلى TikTok، لذلك يعمل مع تشغيل وضع الشبح.
 # context: Note under the choice row. Record is the button name (same as the existing Record string)
-Hushfeed's menu switches the stream quality, records, copies the host's username, shares the LIVE and sets the recording quality. The share sheet has Record too on Android 14 or later.	تبدّل قائمة Hushfeed جودة البث وتسجّل وتنسخ اسم مستخدم المضيف وتشارك LIVE وتضبط جودة التسجيل. تحتوي قائمة المشاركة على تسجيل أيضًا في Android 14 أو أحدث.
+TikTok Ghost's menu switches the stream quality, records, copies the host's username, shares the LIVE and sets the recording quality. The share sheet has Record too on Android 14 or later.	تبدّل قائمة TikTok Ghost جودة البث وتسجّل وتنسخ اسم مستخدم المضيف وتشارك LIVE وتضبط جودة التسجيل. تحتوي قائمة المشاركة على تسجيل أيضًا في Android 14 أو أحدث.
 # context: Heading in the menu a LIVE's small window opens, over the qualities the LIVE's stream comes in
 Stream quality	جودة البث
 # context: Heading in that menu over the qualities a LIVE recording can be saved at
@@ -3953,10 +3953,10 @@ Recording quality: %1$s	جودة التسجيل: %1$s
 Couldn't change the quality. Reopen the LIVE.	تعذر تغيير الجودة. أعد فتح LIVE.
 # context: Short toast when the button in a LIVE's small window can't find the LIVE the window shows. Two lines of about 28 characters at most
 No LIVE found. Reopen the LIVE.	لم يتم العثور على LIVE. أعد فتح LIVE.
-# context: A row in the menu a video's small picture-in-picture window opens: saves the video playing there, the way Hushfeed's download button does
+# context: A row in the menu a video's small picture-in-picture window opens: saves the video playing there, the way TikTok Ghost's download button does
 Save video	حفظ الفيديو
-# context: Settings > Playback, a switch under Keep watching in a small window: puts a button in a video's small window that opens Hushfeed's own menu. Hushfeed is the app's name
-Hushfeed menu in the small window	قائمة Hushfeed في النافذة الصغيرة
+# context: Settings > Playback, a switch under Keep watching in a small window: puts a button in a video's small window that opens TikTok Ghost's own menu. TikTok Ghost is the app's name
+TikTok Ghost menu in the small window	قائمة TikTok Ghost في النافذة الصغيرة
 # context: The last choice of Accent color and Lynx text color: opens an editor where any color can be typed or picked with sliders
 Custom	مخصص
 # context: Settings > App, a picker under Appearance: the color of the red words on pages TikTok draws with its Lynx engine, like the search suggestions. Lynx is a name, keep it
@@ -4051,8 +4051,8 @@ Skipped %1$s with no date|many	تم تخطي %1$s عنصرًا بلا تاريخ
 The LIVE stayed at %1$s	بقي البث المباشر على %1$s
 # context: A row under Stream quality in the menu a LIVE's small window opens, marked while TikTok picks the stream's quality on its own. TikTok's own quality picker calls it Auto
 Auto	تلقائي
-# context: Summary of the switch Hushfeed menu in the small window. Previous and Next are the small window's previous and next video buttons; Save video, Copy username and Share are the menu's rows
-Puts a button in a video's small window that opens Hushfeed's menu with Save video, Copy username and Share. Previous moves into the menu, and Next too while the window is at its smallest. The video keeps playing in the window.	يضع في نافذة الفيديو الصغيرة زرا يفتح قائمة Hushfeed مع حفظ الفيديو ونسخ اسم المستخدم ومشاركة. ينتقل الفيديو السابق إلى القائمة، والفيديو التالي أيضا عندما تكون النافذة بأصغر حجم. يستمر تشغيل الفيديو في النافذة.
+# context: Summary of the switch TikTok Ghost menu in the small window. Previous and Next are the small window's previous and next video buttons; Save video, Copy username and Share are the menu's rows
+Puts a button in a video's small window that opens TikTok Ghost's menu with Save video, Copy username and Share. Previous moves into the menu, and Next too while the window is at its smallest. The video keeps playing in the window.	يضع في نافذة الفيديو الصغيرة زرا يفتح قائمة TikTok Ghost مع حفظ الفيديو ونسخ اسم المستخدم ومشاركة. ينتقل الفيديو السابق إلى القائمة، والفيديو التالي أيضا عندما تكون النافذة بأصغر حجم. يستمر تشغيل الفيديو في النافذة.
 # context: Shown over a LIVE's small window after its next or previous arrow moved to another LIVE whose video hasn't started yet; it goes once the video shows
 No picture from this LIVE yet	لا صورة من هذا البث المباشر بعد
 # context: Settings > App, a picker under Appearance: the color of the heart on a liked video, changed here without patching again

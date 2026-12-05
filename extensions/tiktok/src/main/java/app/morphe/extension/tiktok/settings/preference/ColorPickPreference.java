@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  */
 package app.morphe.extension.tiktok.settings.preference;
@@ -24,7 +24,7 @@ import app.morphe.extension.tiktok.settings.L10n;
 import app.morphe.extension.tiktok.theme.AccentColors;
 
 /**
- * A color row in Hushfeed settings (#591). Tapping it lists As patched and the presets, and its
+ * A color row in TikTok Ghost settings (#591). Tapping it lists As patched and the presets, and its
  * last entry, Custom, opens an editor: a color code field with a swatch under it and hue and
  * brightness sliders that move with what's typed and type what they're moved to. The setting
  * keeps a preset's name or the typed code, and the row reads either back by name.

@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  */
 package app.morphe.extension.tiktok.live;
@@ -29,7 +29,7 @@ import app.morphe.extension.shared.Utils;
 import app.morphe.extension.tiktok.settings.L10n;
 
 /**
- * The sheet Hushfeed's LIVE menu shows its rows on (#413): a dark sheet at the bottom of a dimmed
+ * The sheet TikTok Ghost's LIVE menu shows its rows on (#413): a dark sheet at the bottom of a dimmed
  * screen, a heading per section and a row per line, the current choice marked. The small
  * window's menu screen ({@link LiveWindowMenuActivity}) and the full-screen LIVE's menu
  * ({@link #showOver}) build it the same. A tap on the dimmed screen closes it; a row acts.
@@ -116,7 +116,7 @@ public final class LiveMenuSheet {
                 dialog.dismiss();
                 LiveWindowMenu.act(app, room, row);
             }, dialog::dismiss);
-            dialog.setTitle(L10n.t("Hushfeed menu"));
+            dialog.setTitle(L10n.t("TikTok Ghost menu"));
             dialog.setContentView(sheet.screen);
             dialog.show();
             shown = new WeakReference<>(dialog);

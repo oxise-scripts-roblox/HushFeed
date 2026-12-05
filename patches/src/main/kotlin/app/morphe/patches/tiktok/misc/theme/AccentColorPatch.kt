@@ -42,13 +42,15 @@ internal val ACCENT_PRESETS: Map<String, String> = linkedMapOf(
     "Purple" to "#8B5CF6",
     "Orange" to "#F26411",
     "Teal" to "#0F9E8E",
+    "Sage" to "#718675",
+    "Deep sage" to "#536B58",
 )
 
 @Suppress("unused")
 val accentColorPatch = resourcePatch(
     name = "Accent color",
     description = "Swaps the red of TikTok's main buttons and red text for blue, green, purple, " +
-        "orange, teal or a color code you type in this patch's options, or for the color of the " +
+        "orange, teal, sage, deep sage or a color code you type in this patch's options, or for the color of the " +
         "phone's wallpaper theme on Android 12 and up. Unread dots and counts change with it. " +
         "Warnings stay red, and so can icons with the red drawn in. The feed's like heart and save " +
         "bookmark can take colors of their own. The buttons and red text can switch between " +
@@ -64,7 +66,7 @@ val accentColorPatch = resourcePatch(
         key = "accentColor",
         default = TIKTOK_ACCENT,
         title = "Accent color",
-        description = "Pick a preset, or type a solid color code like #2D7FF9. TikTok original " +
+        description = "Pick a preset, including Ghost Matte sage and deep sage, or type a solid color code like #718675. TikTok original " +
             "leaves the red as it is. TikTok's lighter and darker reds follow the color you pick.",
         values = ACCENT_PRESETS,
     )

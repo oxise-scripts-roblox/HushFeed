@@ -33,7 +33,7 @@ public final class SettingsHeader extends Preference {
     static final String ICON = "hushfeed-header-icon";
     static final String NAME = "hushfeed-header-name";
     static final String VERSION = "hushfeed-header-version";
-    /** The resource patch that gives TikTok Hushfeed's launcher icon. */
+    /** The resource patch that gives TikTok TikTok Ghost's launcher icon. */
     static final String LAUNCHER_ICON_PATCH = "customLauncherIcon";
     /** The product name, which reads the same in every language and is not translated. */
     private static final String NAME_TEXT = "TikTok Ghost";

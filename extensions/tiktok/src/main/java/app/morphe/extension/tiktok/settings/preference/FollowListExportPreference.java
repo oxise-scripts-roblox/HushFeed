@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  */
 package app.morphe.extension.tiktok.settings.preference;
@@ -28,14 +28,14 @@ import app.morphe.extension.tiktok.settings.L10n;
 /**
  * Export followers and following: reads the signed-in account's followers, or the accounts it
  * follows, with a running count and Stop, and saves them as a CSV, JSON or plain text file in
- * Download/Hushfeed. The list and the file type are one tap, a row for each pair. Stopping keeps
+ * Download/TikTok Ghost. The list and the file type are one tap, a row for each pair. Stopping keeps
  * what was read so far, and the notice says the file is partial.
  */
 @SuppressWarnings("deprecation")
 public final class FollowListExportPreference extends Preference {
     static final String KEY = "action_export_follow_lists";
     static final String SUMMARY = "Saves the accounts that follow you, or the ones you follow, as a CSV, JSON or "
-            + "plain text file in Download/Hushfeed. They're read at about the pace of scrolling the list, up to "
+            + "plain text file in Download/TikTok Ghost. They're read at about the pace of scrolling the list, up to "
             + "%1$s at a time.";
 
     private static final AtomicBoolean RUNNING = new AtomicBoolean();
@@ -112,7 +112,7 @@ public final class FollowListExportPreference extends Preference {
         WeakReference<Context> shown = new WeakReference<>(window);
         String handle = SignedInUser.handle();
         SettingsActionBanner.showProgress(window, progressText(window, kind, 0), L10n.t(window, "Stop"), STOP, true);
-        boolean started = Utils.runOnOwnThread("Hushfeed-follow-list", () -> {
+        boolean started = Utils.runOnOwnThread("TikTok Ghost-follow-list", () -> {
             String notice;
             try {
                 FollowLists.Result result = FollowLists.read(kind, stopped, count -> Utils.runOnMainThread(() -> {

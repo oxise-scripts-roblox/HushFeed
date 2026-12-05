@@ -31,11 +31,10 @@ import org.w3c.dom.Element
 @Suppress("unused")
 val amoledThemePatch = resourcePatch(
     name = "AMOLED dark theme",
-    description = "Makes TikTok's dark mode backgrounds pure black, or a dark color you pick " +
-        "in this patch's options. Black lets OLED screens switch those pixels off. Light mode " +
-        "doesn't change. Turn it on with the AMOLED dark mode switch in Hushfeed settings > App. " +
-        "It starts off, so TikTok keeps its own dark grays until you do, and a phone that " +
-        "already had it on keeps it on.",
+    description = "Changes TikTok's dark-mode backgrounds and dark surfaces across native, Compose " +
+        "and web screens to pure black or a graphite color you pick in this patch's options. " +
+        "The Ghost Matte graphite preset replaces stock dark grays with muted graphite; light " +
+        "mode stays unchanged. The in-app switch can restore TikTok's original dark grays.",
     default = true,
 ) {
     category("Interface")
@@ -45,9 +44,9 @@ val amoledThemePatch = resourcePatch(
         key = "inAppSwitch",
         default = true,
         title = "Switch in Hushfeed settings",
-        description = "Adds AMOLED dark mode to Hushfeed settings > App, so you can go back to " +
-            "TikTok's own dark grays without patching again. Turn this off if a 32-bit Morphe " +
-            "Manager runs out of memory: AMOLED then stays on, and the switch is left out.",
+        description = "Adds a dark-palette switch to Hushfeed settings > App, so you can restore " +
+            "TikTok's original dark grays without patching again. Turn this off if a 32-bit Morphe " +
+            "Manager runs out of memory: the selected dark palette then stays applied.",
         required = false,
     )
     // The switch in Hushfeed settings: the hooks that put TikTok's own grays back while it's off (#372).
@@ -56,9 +55,15 @@ val amoledThemePatch = resourcePatch(
         key = "backgroundColor",
         default = "#000000",
         title = "Dark background color",
-        description = "Pick a color, or type a solid color code like #000000. Black lets " +
-            "OLED screens turn those pixels off completely.",
-        values = mapOf("Black" to "#000000", "Mocha" to "#181825", "Dark gray" to "#121212"),
+        description = "Pick Ghost Matte graphite, deep graphite, black or a custom solid color. " +
+            "Black lets OLED screens turn those pixels off completely.",
+        values = linkedMapOf(
+            "Ghost Matte graphite" to "#292E2B",
+            "Deep graphite" to "#202522",
+            "Black" to "#000000",
+            "Mocha" to "#181825",
+            "Dark gray" to "#121212",
+        ),
     )
     // The cards on TikTok's Compose settings pages come from a palette in code, not resources (#152).
     dependsOn(amoledComposeCardsPatch { background })

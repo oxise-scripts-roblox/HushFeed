@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  */
 package app.morphe.extension.tiktok.settings;
@@ -18,14 +18,14 @@ import app.morphe.extension.shared.diagnostics.HookStatus;
 /**
  * The rows of TikTok's Settings and privacy page a reader can hide (#244). TikTok builds the page
  * from one sorted list of enum items, an enum per section, each section led by its SECTION_HEADER
- * item. The patch hands that list over before the Hushfeed row goes in, so a pick comes out of it
+ * item. The patch hands that list over before the TikTok Ghost row goes in, so a pick comes out of it
  * here by its enum name, which is the same in every language. A section left with no rows loses
  * its header too. The names listed on this phone are kept, so the checklist offers those.
  */
 public final class SettingsRows {
     static final String FAMILY = "settings rows";
     private static final String HEADER = "section_header";
-    /** The Hushfeed row, which has a switch of its own. */
+    /** The TikTok Ghost row, which has a switch of its own. */
     private static final String OPEN_DEBUG = "open_debug";
     private static final int MAX_ENTRIES = 120;
     private static final int MAX_NAME_LENGTH = 60;
@@ -112,7 +112,7 @@ public final class SettingsRows {
             new Row("account_deletion", "Deactivate or delete account"),
             new Row("about", "Terms and Policies"),
             new Row("policy_update", "Policy updates"),
-            // Not "What's new", which names Hushfeed's own page.
+            // Not "What's new", which names TikTok Ghost's own page.
             new Row("whats_new", "What's new on TikTok"),
             new Row("switch_account", "Switch account"),
             new Row("logout", "Log out"));

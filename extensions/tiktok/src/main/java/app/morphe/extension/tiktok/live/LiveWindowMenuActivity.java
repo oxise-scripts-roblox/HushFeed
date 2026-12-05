@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  */
 package app.morphe.extension.tiktok.live;
@@ -62,7 +62,7 @@ public final class LiveWindowMenuActivity extends Activity {
     protected void onCreate(Bundle state) {
         setTheme(android.R.style.Theme_Translucent_NoTitleBar);
         super.onCreate(state);
-        setTitle(L10n.t("Hushfeed menu"));
+        setTitle(L10n.t("TikTok Ghost menu"));
         if (getIntent() != null && getIntent().getBooleanExtra(EXTRA_FEED, false)) {
             if (LiveWindowMenu.windowPost() == null) {
                 Utils.showToastShort(L10n.t("No video selected. Open a video first."));

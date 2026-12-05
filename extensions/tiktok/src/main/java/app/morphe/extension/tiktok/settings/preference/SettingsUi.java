@@ -203,7 +203,7 @@ public final class SettingsUi {
 
     /**
      * Sync before painting any surface, since TikTok's theme can differ from the system's. The
-     * reader can hold Hushfeed's own screens dark or light whatever TikTok shows (#434).
+     * reader can hold TikTok Ghost's own screens dark or light whatever TikTok shows (#434).
      */
     public static void syncDarkMode(Context context) {
         int nightMode = context.getResources().getConfiguration().uiMode
@@ -264,7 +264,7 @@ public final class SettingsUi {
     public static final @ColorInt int DARK_OK = 0xFF6BCB77;
     public static final @ColorInt int LIGHT_OK = 0xFF1D7A37;
     /**
-     * The home status card while Hushfeed is running, in the dark theme: the surface warmed
+     * The home status card while TikTok Ghost is running, in the dark theme: the surface warmed
      * toward the accent, with a border between the two. The light theme keeps the plain card.
      */
     public static final @ColorInt int DARK_STATUS_SURFACE = 0xFF1D1119;
@@ -1005,7 +1005,7 @@ public final class SettingsUi {
 
     /**
      * Marks a title in a hand-built dialog as a heading for accessibility services, and puts it
-     * in the moving cyan and red every Hushfeed title wears.
+     * in the moving cyan and red every TikTok Ghost title wears.
      */
     public static void markDialogHeading(TextView title) {
         markHeading(title);

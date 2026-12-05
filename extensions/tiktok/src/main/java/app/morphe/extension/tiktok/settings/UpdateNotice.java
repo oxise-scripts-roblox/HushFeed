@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Hushfeed contributors
+ * Copyright 2026 TikTok Ghost contributors
  * https://github.com/SysAdminDoc/hushfeed
  */
 package app.morphe.extension.tiktok.settings;
@@ -33,7 +33,7 @@ import app.morphe.extension.shared.Utils;
 import app.morphe.extension.tiktok.settings.preference.SettingsUi;
 
 /**
- * Tells the reader, in TikTok, when a newer Hushfeed release is out (#377).
+ * Tells the reader, in TikTok, when a newer TikTok Ghost release is out (#377).
  *
  * <p>A patched TikTok gets no update prompt of its own, and Morphe Manager only looks at its
  * sources while it's open, so a release reached nobody who didn't go looking. With
@@ -47,14 +47,14 @@ import app.morphe.extension.tiktok.settings.preference.SettingsUi;
  * <p>It asks a server the reader didn't pick without being asked to, so the switch starts off,
  * and Pause turns it off like every other switch. The request is one GET over HTTPS to api.github.com, with no
  * redirect followed, no cookie, short timeouts, a cap on the answer and a User-Agent naming
- * Hushfeed and its version. Only the release's tag and notes are read from the answer, and the
+ * TikTok Ghost and its version. Only the release's tag and notes are read from the answer, and the
  * notes are shown as plain text. The time of each try
  * is kept before the request goes out, so a failed one waits its day too.
  */
 public final class UpdateNotice {
-    static final String LATEST_RELEASE = "https://api.github.com/repos/SysAdminDoc/HushFeed/releases/latest";
+    static final String LATEST_RELEASE = "https://api.github.com/repos/SysAdminDoc/TikTok Ghost/releases/latest";
     /** The release page for a tag. Built from the tag, never taken from the answer. */
-    static final String RELEASE_PAGE = "https://github.com/SysAdminDoc/HushFeed/releases/tag/";
+    static final String RELEASE_PAGE = "https://github.com/SysAdminDoc/TikTok Ghost/releases/tag/";
     static final String MANAGER = "app.morphe.manager";
     static final long INTERVAL_MS = TimeUnit.DAYS.toMillis(1);
     static final int TIMEOUT_MS = 10_000;
@@ -121,7 +121,7 @@ public final class UpdateNotice {
         String newer;
         Notes notes;
         try {
-            String answer = fetcher.fetch("Hushfeed/" + current);
+            String answer = fetcher.fetch("TikTok Ghost/" + current);
             newer = newerRelease(answer, current, Settings.UPDATE_DISMISSED.get());
             if (newer == null) return;
             notes = notesOf(notesText(answer));
@@ -285,7 +285,7 @@ public final class UpdateNotice {
             if (activity.isFinishing() || activity.isDestroyed()) return;
             SettingsUi.syncDarkMode(activity);
             AlertDialog dialog = new AlertDialog.Builder(activity)
-                    .setTitle(L10n.f(activity, "Hushfeed %1$s is out", tag))
+                    .setTitle(L10n.f(activity, "TikTok Ghost %1$s is out", tag))
                     .setMessage(message(activity, current, notes))
                     .setPositiveButton(L10n.t(activity, "Update"), (ignored, which) -> openUpdate(activity, tag))
                     .setNegativeButton(L10n.t(activity, "Dismiss"), (ignored, which) ->
