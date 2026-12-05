@@ -24,7 +24,7 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 
 import app.morphe.extension.shared.Utils;
-import app.morphe.extension.shared.settings.TikTok GhostPause;
+import app.morphe.extension.shared.settings.TikTokGhostPause;
 import app.morphe.extension.tiktok.settings.L10n;
 
 /** A compact, readable proof that the injected settings runtime is alive. */
@@ -59,7 +59,7 @@ public final class SettingsStatusPreference extends Preference {
         setSelectable(false);
         // No fixed order: the home page lists the card where it adds it, under the TikTok Ghost
         // heading, while the restart row keeps its -950 just under the page header.
-        if (TikTok GhostPause.isPaused()) {
+        if (TikTokGhostPause.isPaused()) {
             setTitle(L10n.t(context, "TikTok Ghost is paused"));
             showPause(context);
         } else {
@@ -79,19 +79,19 @@ public final class SettingsStatusPreference extends Preference {
      * two summaries differ, so setSummary rebinds the card and the way back hides or returns.
      */
     public void refresh() {
-        if (!TikTok GhostPause.isPaused()) return;
+        if (!TikTokGhostPause.isPaused()) return;
         showPause(getContext());
     }
 
     private void showPause(Context context) {
-        backOnAtRestart = !TikTok GhostPause.pausesNextStart(context);
+        backOnAtRestart = !TikTokGhostPause.pausesNextStart(context);
         setSummary(backOnAtRestart
                 ? L10n.t(context, "TikTok Ghost turns back on when TikTok restarts.")
-                : pausedSummary(context, TikTok GhostPause.reason()));
+                : pausedSummary(context, TikTokGhostPause.reason()));
     }
 
     /** Why this start runs paused, and that nothing the reader saved has changed. */
-    static String pausedSummary(Context context, TikTok GhostPause.Reason reason) {
+    static String pausedSummary(Context context, TikTokGhostPause.Reason reason) {
         switch (reason) {
             case CRASH_LOOP:
                 return L10n.t(context, "TikTok closed three times within a minute of starting, so TikTok Ghost paused itself. Your settings stay as they are.");
@@ -108,7 +108,7 @@ public final class SettingsStatusPreference extends Preference {
         // The paused card carries a sentence and a longer action, so the action goes underneath.
         boolean stack = context.getResources().getConfiguration().fontScale > 1.3f
                 || context.getResources().getConfiguration().screenWidthDp < 360
-                || TikTok GhostPause.isPaused();
+                || TikTokGhostPause.isPaused();
         LinearLayout card = new LinearLayout(context);
         card.setTag(ROW_TAG);
         card.setOrientation(stack ? LinearLayout.VERTICAL : LinearLayout.HORIZONTAL);
@@ -121,7 +121,7 @@ public final class SettingsStatusPreference extends Preference {
                 SettingsUi.dp(context, 12));
         GradientDrawable cardBackground = SettingsUi.borderedSurface(
                 context, SettingsUi.RADIUS_SETTINGS_CARD, true);
-        if (!TikTok GhostPause.isPaused() && SettingsUi.isDarkMode()) {
+        if (!TikTokGhostPause.isPaused() && SettingsUi.isDarkMode()) {
             cardBackground.setColor(SettingsUi.DARK_STATUS_SURFACE);
             cardBackground.setStroke(SettingsUi.dp(context, 1), SettingsUi.DARK_STATUS_BORDER);
         }
@@ -132,7 +132,7 @@ public final class SettingsStatusPreference extends Preference {
         information.setGravity(Gravity.CENTER_VERTICAL);
 
         ImageView mark = new ImageView(context);
-        mark.setImageDrawable(TikTok GhostPause.isPaused() ? new PausedDrawable(context) : new ActiveDrawable(context));
+        mark.setImageDrawable(TikTokGhostPause.isPaused() ? new PausedDrawable(context) : new ActiveDrawable(context));
         mark.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
         information.addView(mark, new LinearLayout.LayoutParams(
                 SettingsUi.dp(context, 44), SettingsUi.dp(context, 44)));
@@ -175,7 +175,7 @@ public final class SettingsStatusPreference extends Preference {
         card.addView(information, informationParams);
 
         // Paused, the one thing the card offers is the way back; Diagnostics is on the home page.
-        boolean offerTurnBackOn = TikTok GhostPause.isPaused() && turnBackOnAction != null;
+        boolean offerTurnBackOn = TikTokGhostPause.isPaused() && turnBackOnAction != null;
         Runnable cardAction = offerTurnBackOn ? turnBackOnAction : diagnosticsAction;
         if (cardAction != null) {
             String label = L10n.t(context, offerTurnBackOn ? "Turn TikTok Ghost back on" : "Diagnostics");
@@ -188,7 +188,7 @@ public final class SettingsStatusPreference extends Preference {
             SettingsUi.styleTextAction(action, true);
             GradientDrawable actionBackground = SettingsUi.borderedSurface(
                     context, SettingsUi.RADIUS_SETTINGS_FIELD, false);
-            if (!TikTok GhostPause.isPaused() && SettingsUi.isDarkMode()) {
+            if (!TikTokGhostPause.isPaused() && SettingsUi.isDarkMode()) {
                 actionBackground.setColor(SettingsUi.DARK_STATUS_SURFACE);
                 actionBackground.setStroke(SettingsUi.dp(context, 1), SettingsUi.accent());
             }

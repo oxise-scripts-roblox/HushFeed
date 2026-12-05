@@ -20,7 +20,7 @@ import app.morphe.extension.shared.Logger;
 import app.morphe.extension.shared.Utils;
 
 /**
- * TikTok Lite's ways into {@link TikTok GhostSettingsActivity}, since Lite's feed has none of the
+ * TikTok Lite's ways into {@link HushfeedSettingsActivity}, since Lite's feed has none of the
  * TikTok tabs a long press opens the page from: "Open TikTok Ghost settings" on the app icon's
  * long-press menu (#48), and a TikTok Ghost row at the top of the profile's menu (#604). The launcher
  * starts the shortcut as the app itself, so the screen stays unexported. The shortcut is
@@ -68,7 +68,7 @@ public final class LauncherSettingsShortcut {
 
     /** The page in TikTok Ghost's own screen, as the icon's shortcut and the profile menu's row open it. */
     static Intent settingsIntent(Context context) {
-        return new Intent(context, TikTok GhostSettingsActivity.class).setAction(ACTION);
+        return new Intent(context, HushfeedSettingsActivity.class).setAction(ACTION);
     }
 
     /** Called from the app's main screen as it opens; the system call runs off the main thread. */

@@ -37,7 +37,7 @@ import java.util.List;
 
 import app.morphe.extension.shared.Utils;
 import app.morphe.extension.shared.settings.BaseSettings;
-import app.morphe.extension.shared.settings.TikTok GhostPause;
+import app.morphe.extension.shared.settings.TikTokGhostPause;
 import app.morphe.extension.shared.settings.Setting;
 import app.morphe.extension.shared.settings.preference.AbstractPreferenceFragment;
 import app.morphe.extension.tiktok.blockauthor.BlockAuthorOverlay;
@@ -2257,16 +2257,16 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
         // switch as never having changed and the restart it owes would go unsaid.
         noteRestartPending(BaseSettings.PAUSED, pausedBefore);
         noteRestartPending(BaseSettings.SAFE_MODE, safeModeBefore);
-        boolean turnedOn = TikTok GhostPause.turnBackOn(context);
+        boolean turnedOn = TikTokGhostPause.turnBackOn(context);
         // A save that didn't land leaves the switch where it was, and the row says so.
         boolean notSaved = BaseSettings.SAFE_MODE.savedValue() || BaseSettings.PAUSED.savedValue();
         Preference row = findPreference(BaseSettings.PAUSED.key);
         if (row instanceof TogglePreference) ((TogglePreference) row).setChecked(BaseSettings.PAUSED.savedValue());
         noteRestartPending(BaseSettings.PAUSED, pausedBefore);
         noteRestartPending(BaseSettings.SAFE_MODE, safeModeBefore);
-        if (turnedOn && TikTok GhostPause.reason() == TikTok GhostPause.Reason.MARKER_FILE) {
+        if (turnedOn && TikTokGhostPause.reason() == TikTokGhostPause.Reason.MARKER_FILE) {
             // The file is no setting, but the start it paused owes a restart all the same.
-            AbstractPreferenceFragment.restartPending.add(TikTok GhostPause.MARKER_FILE_NAME);
+            AbstractPreferenceFragment.restartPending.add(TikTokGhostPause.MARKER_FILE_NAME);
             refreshRestartPending();
         }
         refreshStatusCard();

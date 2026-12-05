@@ -13,7 +13,7 @@ import android.os.Bundle;
  * activity in Lite's manifest instead. The page itself is the same one TikTok shows.
  */
 @SuppressWarnings("deprecation")
-public final class TikTok GhostSettingsActivity extends Activity {
+public final class HushfeedSettingsActivity extends Activity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);

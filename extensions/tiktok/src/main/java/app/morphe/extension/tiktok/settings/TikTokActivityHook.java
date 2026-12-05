@@ -84,7 +84,7 @@ public class TikTokActivityHook {
     }
 
     /**
-     * Whether the page opens in TikTok Ghost's own {@link TikTok GhostSettingsActivity} rather than in
+     * Whether the page opens in TikTok Ghost's own {@link HushfeedSettingsActivity} rather than in
      * TikTok's ad personalisation screen. The Settings patch turns it on for TikTok Lite (#48),
      * which has no such screen.
      */
@@ -246,7 +246,7 @@ public class TikTokActivityHook {
         Context appContext = Utils.getContext();
         if (appContext != null) {
             Intent intent = new Intent(appContext,
-                    ownSettingsActivity() ? TikTok GhostSettingsActivity.class : AdPersonalizationActivity.class);
+                    ownSettingsActivity() ? HushfeedSettingsActivity.class : AdPersonalizationActivity.class);
             intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
             intent.setAction(SETTINGS_ACTION);
             intent.putExtra(SETTINGS_EXTRA, true);

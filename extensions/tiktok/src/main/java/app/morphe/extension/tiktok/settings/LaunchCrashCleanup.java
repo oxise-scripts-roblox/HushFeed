@@ -46,7 +46,7 @@ public final class LaunchCrashCleanup {
     }
 
     /** TikTok's keep-list with TikTok Ghost's files after it. */
-    public static String[] keepTikTok GhostFiles(String[] kept) {
+    public static String[] keepHushFeedFiles(String[] kept) {
         if (kept == null) return HUSHFEED_FILES.clone();
         String[] joined = Arrays.copyOf(kept, kept.length + HUSHFEED_FILES.length);
         System.arraycopy(HUSHFEED_FILES, 0, joined, kept.length, HUSHFEED_FILES.length);
