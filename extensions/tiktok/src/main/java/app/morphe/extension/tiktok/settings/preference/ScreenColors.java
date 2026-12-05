@@ -35,7 +35,7 @@ import androidx.annotation.ColorInt;
 import app.morphe.extension.shared.settings.preference.ImmediateAction;
 
 /**
- * The settings screen's colour roles, in TikTok's red and cyan: the black page by default and the
+ * The settings screen's colour roles, in muted sage and graphite: the dark page by default and the
  * light one when TikTok is light. Every role is a token from {@link SettingsUi}, which carries
  * each one's measured contrast beside it.
  */
@@ -195,29 +195,35 @@ public final class ScreenColors {
         paintSurface(row, preference, overview, first, last);
     }
 
-    /** A row's icon at [size] in the heading colour, in a 38 dp frame that ends 14 dp before the text. */
+    /** A row icon in a compact matte tile, with a sage glyph and a quiet outline. */
     void paintIcon(ImageView icon, int size) {
+        int tile = dp(icon, 38);
         ViewGroup.LayoutParams params = icon.getLayoutParams();
-        if (params != null && (params.width != size || params.height != size)) {
-            params.width = size;
-            params.height = size;
+        if (params != null && (params.width != tile || params.height != tile)) {
+            params.width = tile;
+            params.height = tile;
             icon.setLayoutParams(params);
         }
-        icon.setPadding(0, 0, 0, 0);
+        int inset = dp(icon, 7);
+        icon.setPadding(inset, inset, inset, inset);
         icon.setScaleType(ImageView.ScaleType.CENTER_INSIDE);
         icon.setImageTintList(dimmedWhenDisabled(heading));
-        icon.setBackground(null);
+        GradientDrawable tileBackground = new GradientDrawable();
+        tileBackground.setColor(iconSurface);
+        tileBackground.setCornerRadius(dp(icon, 12));
+        tileBackground.setStroke(dp(icon, 1), outline);
+        icon.setBackground(tileBackground);
         if (!(icon.getParent() instanceof View)) return;
         View frame = (View) icon.getParent();
-        frame.setPaddingRelative(0, 0, dp(icon, 14), 0);
+        frame.setPaddingRelative(0, 0, dp(icon, 12), 0);
         frame.setMinimumWidth(0);
         ViewGroup.LayoutParams room = frame.getLayoutParams();
         if (room == null) return;
-        // Android's own row pulls its frame 4 dp toward the edge, off the line the text starts on.
         boolean pulled = room instanceof ViewGroup.MarginLayoutParams
                 && ((ViewGroup.MarginLayoutParams) room).getMarginStart() != 0;
-        if (room.width != size + dp(icon, 14) || pulled) {
-            room.width = size + dp(icon, 14);
+        int width = tile + dp(icon, 12);
+        if (room.width != width || pulled) {
+            room.width = width;
             if (pulled) ((ViewGroup.MarginLayoutParams) room).setMarginStart(0);
             frame.setLayoutParams(room);
         }
@@ -227,9 +233,8 @@ public final class ScreenColors {
     private static final int TAG_SURFACE = 0x7f7f4007;
 
     /**
-     * The row's card: full bleed with no corners on the main page, its side and top edges pushed
-     * a pixel out of sight so rows meet on one hairline; inset 18 dp in a section, rounded where
-     * the card opens and closes, with 4 dp of air outside each end.
+     * The row's card: each overview item is a separate rounded surface; rows inside an open section
+     * share one inset card, rounded only where that group opens and closes.
      */
     void paintSurface(View row, Preference preference, boolean overview, boolean first, boolean last) {
         boolean selectable = preference.isSelectable();
@@ -238,28 +243,28 @@ public final class ScreenColors {
         Integer look = (light ? 1 : 0) | (overview ? 2 : 0) | (first ? 4 : 0) | (last ? 8 : 0)
                 | (selectable ? 16 : 0);
         if (!look.equals(row.getTag(TAG_SURFACE)) || row.getBackground() == null) {
-            float radius = overview ? 0 : dp(row, SettingsUi.RADIUS_CARD);
+            float radius = dp(row, overview ? SettingsUi.RADIUS_SETTINGS_CARD : SettingsUi.RADIUS_CARD);
             GradientDrawable surface = new GradientDrawable();
             surface.setColor(card);
             surface.setStroke(dp(row, 1), selectable ? interactionOutline(outline) : ColorStateList.valueOf(outline));
             float top = first ? radius : 0;
             float bottom = last ? radius : 0;
             surface.setCornerRadii(new float[]{top, top, top, top, bottom, bottom, bottom, bottom});
-            int side = overview ? -dp(row, 1) : dp(row, 18);
+            int side = dp(row, overview ? 14 : 18);
             Drawable inset = new InsetDrawable(surface, side,
-                    overview ? -dp(row, 1) : first ? dp(row, 4) : -dp(row, 1), side,
-                    !overview && last ? dp(row, 4) : 0);
+                    overview ? dp(row, 3) : first ? dp(row, 4) : -dp(row, 1), side,
+                    overview ? dp(row, 3) : last ? dp(row, 4) : -dp(row, 1));
             row.setBackground(selectable ? new RippleDrawable(interactionRipple(heading), inset, null).mutate() : inset);
             row.setTag(TAG_SURFACE, look);
         }
         // After the background: a view takes its background's padding, and an InsetDrawable's is
         // its insets.
-        int horizontal = overview ? 20 : 30;
-        int vertical = overview ? 6 : 10;
+        int horizontal = overview ? 16 : 30;
+        int vertical = overview ? 9 : 10;
         row.setPaddingRelative(dp(row, horizontal), dp(row, vertical + (!overview && first ? 4 : 0)),
                 dp(row, horizontal), dp(row, vertical + (!overview && last ? 4 : 0)));
         row.setMinimumHeight(dp(row, SettingsViewTogglePreference.KEY.equals(preference.getKey()) ? 48
-                : overview ? 52 : 64));
+                : overview ? 64 : 64));
     }
 
     /** A section's heading: small capitals in the heading colour, lined up with the cards under it. */
@@ -267,12 +272,12 @@ public final class ScreenColors {
         TextView title = row.findViewById(android.R.id.title);
         if (title != null) {
             title.setTextColor(heading);
-            title.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
+            title.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11);
             title.setTypeface(Typeface.create("sans-serif-medium", Typeface.NORMAL));
-            title.setLetterSpacing(0.055f);
+            title.setLetterSpacing(0.09f);
             title.setAllCaps(true);
         }
-        row.setPaddingRelative(dp(row, 22), dp(row, 20), dp(row, 22), dp(row, 8));
+        row.setPaddingRelative(dp(row, 20), dp(row, 22), dp(row, 20), dp(row, 10));
     }
 
     /** The tag the chevron wears in a row's widget frame. */
