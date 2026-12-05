@@ -23,9 +23,8 @@ import app.morphe.extension.shared.diagnostics.BuildDetails;
 import app.morphe.extension.tiktok.settings.L10n;
 
 /**
- * The top of the main page: Hushfeed's icon, its name in TikTok's cyan and red and the version
- * line, centred over the rows. Nothing on it can be tapped. The bar above the list leaves the name
- * off while this one shows it.
+ * The top of the main page: the Ghost Matte mark, product name and version, centred over the
+ * settings cards. Its quiet graphite-and-sage treatment stays consistent with the rest of the UI.
  */
 @SuppressWarnings("deprecation")
 public final class SettingsHeader extends Preference {
@@ -63,20 +62,23 @@ public final class SettingsHeader extends Preference {
         icon.setTag(ICON);
         icon.setImageDrawable(icon(context, colors, Utils.getBuildMetadata()));
         icon.setScaleType(ImageView.ScaleType.FIT_CENTER);
+        icon.setPadding(Math.round(9 * density), Math.round(9 * density),
+                Math.round(9 * density), Math.round(9 * density));
+        icon.setBackground(SettingsUi.borderedSurface(context, 20, true));
         // The name under it says the same.
         icon.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
-        int size = Math.round(64 * density);
+        int size = Math.round(72 * density);
         column.addView(icon, new LinearLayout.LayoutParams(size, size));
 
         TextView name = new TextView(context);
         name.setTag(NAME);
         name.setText(NAME_TEXT);
-        name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 32);
+        name.setTextSize(TypedValue.COMPLEX_UNIT_SP, 30);
+        name.setLetterSpacing(0.015f);
         name.setTypeface(Typeface.create("sans-serif-medium", Typeface.NORMAL));
         name.setGravity(Gravity.CENTER);
         name.setTextColor(colors.title);
         SettingsUi.markHeading(name);
-        ShimmerTitle.wear(name);
         LinearLayout.LayoutParams nameSpace = new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
         nameSpace.topMargin = Math.round(12 * density);
@@ -88,7 +90,7 @@ public final class SettingsHeader extends Preference {
         version.setText(line);
         // An unpatched build has no bundle version to name, and an empty line would only add a gap.
         version.setVisibility(line.length() == 0 ? View.GONE : View.VISIBLE);
-        version.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
+        version.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
         version.setTextColor(colors.summary);
         version.setGravity(Gravity.CENTER);
         LinearLayout.LayoutParams versionSpace = new LinearLayout.LayoutParams(
@@ -114,7 +116,7 @@ public final class SettingsHeader extends Preference {
 
     /**
      * The app's own launcher icon when this build has the launcher icon patch, which makes it
-     * Hushfeed's, or the patched mark in the heading colour.
+     * TikTok Ghost's, or the patched mark in the heading colour.
      */
     static Drawable icon(Context context, ScreenColors colors, String metadata) {
         if (BuildDetails.resourcePatchApplied(metadata, LAUNCHER_ICON_PATCH)) {
