@@ -60,7 +60,7 @@ public final class SettingsUi {
      * measures every pair in both themes, so a change here that breaks one fails there.
      */
 
-    /** TikTok's red: 5.71:1 on the black page and card, 5.12:1 on the dark surface, 4.66:1 lifted. */
+    /** Muted sage accent used across the Ghost Matte settings experience. */
         public static final @ColorInt int ACCENT = Color.rgb(113, 134, 117);
     public static final @ColorInt int DARK_BACKGROUND = Color.rgb(41, 46, 43);
     public static final @ColorInt int DARK_SURFACE = Color.rgb(52, 58, 54);
@@ -99,7 +99,6 @@ public final class SettingsUi {
 
     static final @ColorInt int DARK_SWITCH_TRACK_OFF = Color.rgb(105, 118, 106);
     static final @ColorInt int LIGHT_SWITCH_TRACK_OFF = Color.rgb(116, 130, 117);
-    static final @ColorInt int SWITCH_THUMB = Color.WHITE;
     /** An unchecked switch's thumb in either theme. */
     static final @ColorInt int SWITCH_THUMB = Color.WHITE;
 
@@ -132,13 +131,13 @@ public final class SettingsUi {
 
     public static final int RADIUS_SQUARE = 0;
     public static final int RADIUS_BADGE = 4;
-    public static final int RADIUS_CONTROL = 6;
-    public static final int RADIUS_FIELD = 8;
-    public static final int RADIUS_CARD = 10;
+    public static final int RADIUS_CONTROL = 10;
+    public static final int RADIUS_FIELD = 12;
+    public static final int RADIUS_CARD = 14;
 
     /** Settings geometry stays independent of the controls drawn over a playing video. */
-    public static final int RADIUS_SETTINGS_CARD = 12;
-    public static final int RADIUS_SETTINGS_FIELD = 12;
+    public static final int RADIUS_SETTINGS_CARD = 16;
+    public static final int RADIUS_SETTINGS_FIELD = 14;
     /** Taller than any bar TikTok draws, so a pill's ends stay round at whatever height it's given. */
     public static final int RADIUS_ROUND_ENDS = 100;
 
