@@ -1870,7 +1870,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
         // Detailed state and recovery, with Turn TikTok Ghost back on while paused.
         SettingsStatusPreference status = new SettingsStatusPreference(context,
                 Section.DIAGNOSTICS.isAvailable() ? () -> openSection(Section.DIAGNOSTICS) : null);
-        status.setTurnBackOnAction(this::turnTikTok GhostBackOn);
+        status.setTurnBackOnAction(this::turnHushFeedBackOn);
         screen.addPreference(status);
         screen.addPreference(pauseRow(context));
         screen.addPreference(themeRow(context));
@@ -2246,7 +2246,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
     }
 
     /** The paused status card's action: safe mode, the switch and the marker file all go. */
-    private void turnTikTok GhostBackOn() {
+    private void turnHushFeedBackOn() {
         Context context = getActivity();
         if (context == null) return;
         boolean pausedBefore = BaseSettings.PAUSED.savedValue();
