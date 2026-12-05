@@ -100,15 +100,16 @@ public final class SettingsHeaderPreference extends Preference {
                 SettingsUi.textSecondary(), 0);
         statusView.setTag("hushfeed_compact_status");
         statusView.setGravity(Gravity.CENTER_VERTICAL | Gravity.END);
-        statusView.setMinimumHeight(SettingsUi.dp(context, 48));
-        statusView.setMinimumWidth(SettingsUi.dp(context, 48));
-        statusView.setPaddingRelative(SettingsUi.dp(context, 8), 0, 0, 0);
+        statusView.setMinimumHeight(SettingsUi.dp(context, 34));
+        statusView.setMinimumWidth(SettingsUi.dp(context, 72));
+        statusView.setPaddingRelative(SettingsUi.dp(context, 11), 0, SettingsUi.dp(context, 11), 0);
+        statusView.setBackground(SettingsUi.borderedSurface(context, SettingsUi.RADIUS_ROUND_ENDS, true));
         if (statusAction != null) {
             SettingsUi.markAsButton(statusView);
             statusView.setFocusable(true);
             statusView.setBackground(SettingsUi.pressAndFocusOver(context,
-                    SettingsUi.RADIUS_CONTROL, new android.graphics.drawable.ColorDrawable(
-                            SettingsUi.background())));
+                    SettingsUi.RADIUS_ROUND_ENDS,
+                    SettingsUi.borderedSurface(context, SettingsUi.RADIUS_ROUND_ENDS, true)));
             statusView.setOnClickListener(view -> statusAction.run());
         }
         if (context.getResources().getConfiguration().fontScale >= 1.3f) {
@@ -189,7 +190,7 @@ public final class SettingsHeaderPreference extends Preference {
         LinearLayout header = new LinearLayout(context);
         header.setTag("hushfeed_page_header");
         header.setOrientation(LinearLayout.VERTICAL);
-        header.setPaddingRelative(0, SettingsUi.dp(context, 4), 0, SettingsUi.dp(context, 4));
+        header.setPaddingRelative(0, SettingsUi.dp(context, 6), 0, SettingsUi.dp(context, 8));
         header.setBackgroundColor(SettingsUi.background());
         LinearLayout toolbar = new LinearLayout(context);
         toolbar.setTag("hushfeed_toolbar");
@@ -202,7 +203,7 @@ public final class SettingsHeaderPreference extends Preference {
         back.setOnClickListener(view -> { if (onBack != null) onBack.run(); });
         back.setFocusable(true);
         android.graphics.drawable.LayerDrawable backSurface = new android.graphics.drawable.LayerDrawable(
-                new Drawable[]{new android.graphics.drawable.ColorDrawable(SettingsUi.background()),
+                new Drawable[]{SettingsUi.borderedSurface(context, SettingsUi.RADIUS_CONTROL, true),
                         SettingsUi.focusRing(context, SettingsUi.RADIUS_CONTROL)});
         back.setBackground(SettingsUi.pressAndFocusOver(context, SettingsUi.RADIUS_CONTROL, backSurface));
         toolbar.addView(back, new LinearLayout.LayoutParams(SettingsUi.dp(context, 48), SettingsUi.dp(context, 48)));
@@ -210,9 +211,9 @@ public final class SettingsHeaderPreference extends Preference {
                 SettingsUi.textPrimary(), 1);
         heading.setTag("hushfeed_page_title");
         heading.setGravity(Gravity.START | Gravity.CENTER_VERTICAL);
+        heading.setLetterSpacing(0.005f);
         heading.setHyphenationFrequency(android.text.Layout.HYPHENATION_FREQUENCY_NONE);
         SettingsUi.markHeading(heading);
-        ShimmerTitle.wear(heading);
         boolean stacked = !compact && context.getResources().getConfiguration().fontScale >= 1.3f;
         if (!stacked) {
             LinearLayout.LayoutParams titleParams = new LinearLayout.LayoutParams(0, -2, 1);
