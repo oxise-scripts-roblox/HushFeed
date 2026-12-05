@@ -70,7 +70,7 @@ import app.morphe.extension.tiktok.wellbeing.SessionLockOverlay;
 @SuppressWarnings("deprecation")
 public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
     private static final String FEATURE_GATE_LAB_KEY = "action_feature_gate_lab";
-    private static final String PAUSE_SUMMARY = "Pause Hushfeed's switches after TikTok restarts. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay.";
+    private static final String PAUSE_SUMMARY = "Pause TikTok Ghost's switches after TikTok restarts. Your settings stay saved. Changes made when you patched, like the app's name or icon, stay.";
     /** A switch from a patch left unticked in the Manager is on no page and in no index, and
      *  nothing else on the screen says so (#29 looked for Fill without its patch). */
     private static final String NO_MATCHES_SUMMARY = "Try a different word or clear the search. "
@@ -223,7 +223,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
      * are gone, and a restart marker naming one of those opens the home page.
      */
     private enum Hub {
-        ABOUT("About Hushfeed", "Version, changes and licenses");
+        ABOUT("About TikTok Ghost", "Version, changes and licenses");
 
         final String title;
         final String description;
@@ -1527,8 +1527,8 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
         // categories walked above, so each is indexed by hand. Their category line names where
         // a reader finds them, the home heading or the page; it said "Settings" for all of
         // them, which is no page.
-        String homeTitle = "Hushfeed";
-        String hushfeed = L10n.t(context, "Hushfeed");
+        String homeTitle = "TikTok Ghost";
+        String hushfeed = L10n.t(context, "TikTok Ghost");
         String about = L10n.t(context, Hub.ABOUT.title);
         // Without an explicit entry, the Lab's title and summary returned zero results on a
         // patched phone even though the row was visible.
@@ -1547,7 +1547,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
         results.add(new SearchResult(
                 null,
                 BaseSettings.PAUSED.key,
-                L10n.t(context, "Pause Hushfeed"),
+                L10n.t(context, "Pause TikTok Ghost"),
                 L10n.t(context, PAUSE_SUMMARY),
                 hushfeed
         ));
@@ -1555,7 +1555,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
         results.add(new SearchResult(
                 null,
                 MorpheTikTokAboutPreference.KEY,
-                "Hushfeed",
+                "TikTok Ghost",
                 MorpheTikTokAboutPreference.currentSummary(context).toString(),
                 about
         ));
@@ -1866,7 +1866,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
         }
         if (FeatureGateLabRuntime.isInstalled()) addFeatureGateLab(screen);
 
-        screen.addPreference(SectionHeadingPreference.compact(context, "Hushfeed"));
+        screen.addPreference(SectionHeadingPreference.compact(context, "Ghost Matte"));
         // Detailed state and recovery, with Turn Hushfeed back on while paused.
         SettingsStatusPreference status = new SettingsStatusPreference(context,
                 Section.DIAGNOSTICS.isAvailable() ? () -> openSection(Section.DIAGNOSTICS) : null);
@@ -1939,7 +1939,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
 
     /** The last row of the home page: the Ko-fi page, under its title alone. */
     private void addSupport(PreferenceScreen screen) {
-        SettingsMenuPreference row = new SettingsMenuPreference(getActivity(), "Support Hushfeed",
+        SettingsMenuPreference row = new SettingsMenuPreference(getActivity(), "Support TikTok Ghost",
                 "", SettingsMenuPreference.Icon.SUPPORT, preference -> {
                     openWebPage(getActivity(), SUPPORT_URL);
                     return true;
@@ -2142,7 +2142,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
      * budget would be gone without waiting for anything.
      */
     private TogglePreference pauseRow(Context context) {
-        TogglePreference pause = new TogglePreference(context, "Pause Hushfeed", PAUSE_SUMMARY,
+        TogglePreference pause = new TogglePreference(context, "Pause TikTok Ghost", PAUSE_SUMMARY,
                 BaseSettings.PAUSED);
         mark(pause, SettingsIcons.PAUSE);
         pause.setOnPreferenceChangeListener((preference, value) -> {
@@ -2232,7 +2232,7 @@ public class TikTokPreferenceFragment extends AbstractPreferenceFragment {
      * one picked here whatever TikTok shows. The page is built again so every row reads the pick.
      */
     private ChoicePreference languageRow(Context context) {
-        ChoicePreference language = new ChoicePreference(context, "Hushfeed language", Settings.HUSHFEED_LANGUAGE,
+        ChoicePreference language = new ChoicePreference(context, "TikTok Ghost language", Settings.HUSHFEED_LANGUAGE,
                 L10n.PICK_LABELS, L10n.PICK_VALUES)
                 .withNote("For Hushfeed's settings and messages. TikTok keeps its own language.");
         language.setIcon(SettingsMenuPreference.lineIconDrawable(context, SettingsMenuPreference.Icon.REGION));
